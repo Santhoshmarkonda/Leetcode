@@ -6,9 +6,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0054-spiral-matrix) |
 | [0134-gas-station](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0134-gas-station) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0134-gas-station) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
