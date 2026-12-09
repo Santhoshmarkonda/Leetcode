@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0031-next-permutation) |
 | [0054-spiral-matrix](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0054-spiral-matrix) |
 | [0134-gas-station](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0134-gas-station) |
 ## Greedy
@@ -20,4 +21,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0054-spiral-matrix) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/Santhoshmarkonda/Leetcode/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
