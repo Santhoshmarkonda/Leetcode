@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T10:27:03.896Z",
+  "updatedAt": "2026-12-14T10:27:15.224Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1344,6 +1344,26 @@
           "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.java",
           "sha": "84b836f24c91d053f168d5b4c148cd8bfe89fac0",
           "lastSyncedAt": "2026-12-14T10:05:56.479Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3518",
+      "title": "Smallest Palindromic Rearrangement II",
+      "slug": "smallest-palindromic-rearrangement-ii",
+      "problemName": "3518-smallest-palindromic-rearrangement-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/",
+      "folderPath": "3518-smallest-palindromic-rearrangement-ii/",
+      "readmePath": "3518-smallest-palindromic-rearrangement-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3518-smallest-palindromic-rearrangement-ii.java",
+          "path": "3518-smallest-palindromic-rearrangement-ii/3518-smallest-palindromic-rearrangement-ii.java",
+          "sha": "52d7ac41b3a095db77e85f08dc669e2ae6fb1416",
+          "lastSyncedAt": "2026-12-14T10:27:15.224Z"
         }
       ]
     },
