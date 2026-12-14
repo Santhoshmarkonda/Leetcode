@@ -5,8 +5,28 @@
     "name": "Minimax",
     "tagId": "35"
   },
-  "updatedAt": "2026-12-14T10:18:20.110Z",
+  "updatedAt": "2026-12-14T10:22:10.780Z",
   "problems": [
+    {
+      "frontendId": "1510",
+      "title": "Stone Game IV",
+      "slug": "stone-game-iv",
+      "problemName": "1510-stone-game-iv",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iv/",
+      "folderPath": "1510-stone-game-iv/",
+      "readmePath": "1510-stone-game-iv/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1510-stone-game-iv.java",
+          "path": "1510-stone-game-iv/1510-stone-game-iv.java",
+          "sha": "85fcefbd61355fd91d81541dcb2fbf2cec6ec6c2",
+          "lastSyncedAt": "2026-12-14T10:22:10.780Z"
+        }
+      ]
+    },
     {
       "frontendId": "1872",
       "title": "Stone Game VIII",
