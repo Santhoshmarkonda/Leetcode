@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:02:15.730Z",
+  "updatedAt": "2026-12-14T08:03:58.035Z",
   "problems": [
     {
       "frontendId": "69",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "7466c4dbe3c75a5f43d69c890541431acf86c402",
           "lastSyncedAt": "2026-12-14T07:58:33.654Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "Leetcode/1512-number-of-good-pairs/",
+      "readmePath": "Leetcode/1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1512-number-of-good-pairs.java",
+          "path": "Leetcode/1512-number-of-good-pairs/1512-number-of-good-pairs.java",
+          "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
+          "lastSyncedAt": "2026-12-14T08:03:58.035Z"
         }
       ]
     },
