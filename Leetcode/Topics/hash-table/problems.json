@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:03:44.519Z",
+  "updatedAt": "2026-12-14T08:03:58.035Z",
   "problems": [
     {
       "frontendId": "49",
@@ -124,6 +124,26 @@
           "path": "Leetcode/1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "sha": "6bf7d84abe06d3d0c657de0aadee394ff94da264",
           "lastSyncedAt": "2026-12-14T07:59:51.039Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "Leetcode/1512-number-of-good-pairs/",
+      "readmePath": "Leetcode/1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1512-number-of-good-pairs.java",
+          "path": "Leetcode/1512-number-of-good-pairs/1512-number-of-good-pairs.java",
+          "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
+          "lastSyncedAt": "2026-12-14T08:03:58.035Z"
         }
       ]
     }
