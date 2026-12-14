@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T10:22:36.280Z",
+  "updatedAt": "2026-12-14T10:24:21.325Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1204,6 +1204,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "e368349ef75ab1f28a57078b3143a866280c2d5f",
           "lastSyncedAt": "2026-12-14T10:02:04.781Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1695",
+      "title": "Maximum Erasure Value",
+      "slug": "maximum-erasure-value",
+      "problemName": "1695-maximum-erasure-value",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-erasure-value/",
+      "folderPath": "1695-maximum-erasure-value/",
+      "readmePath": "1695-maximum-erasure-value/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1695-maximum-erasure-value.java",
+          "path": "1695-maximum-erasure-value/1695-maximum-erasure-value.java",
+          "sha": "9a672ad2d9b6ce9736813abc26a069e0b59724f9",
+          "lastSyncedAt": "2026-12-14T10:24:21.325Z"
         }
       ]
     },
