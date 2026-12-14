@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T10:04:52.074Z",
+  "updatedAt": "2026-12-14T10:05:01.803Z",
   "problems": [
     {
       "frontendId": "37",
@@ -304,6 +304,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
           "lastSyncedAt": "2026-12-14T09:54:46.782Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1658",
+      "title": "Minimum Operations to Reduce X to Zero",
+      "slug": "minimum-operations-to-reduce-x-to-zero",
+      "problemName": "1658-minimum-operations-to-reduce-x-to-zero",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/",
+      "folderPath": "1658-minimum-operations-to-reduce-x-to-zero/",
+      "readmePath": "1658-minimum-operations-to-reduce-x-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1658-minimum-operations-to-reduce-x-to-zero.java",
+          "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.java",
+          "sha": "d1bafcfc47643eca9413b2f08206fe5491eb57f7",
+          "lastSyncedAt": "2026-12-14T10:05:01.803Z"
         }
       ]
     },
