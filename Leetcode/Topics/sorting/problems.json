@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-12-14T07:58:52.363Z",
+  "problems": [
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "Leetcode/0455-assign-cookies/",
+      "readmePath": "Leetcode/0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0455-assign-cookies.java",
+          "path": "Leetcode/0455-assign-cookies/0455-assign-cookies.java",
+          "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
+          "lastSyncedAt": "2026-12-14T07:58:52.363Z"
+        }
+      ]
+    }
+  ]
+}
