@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-14T10:26:23.603Z",
+  "updatedAt": "2026-12-14T10:27:15.224Z",
   "problems": [
     {
       "frontendId": "383",
@@ -144,6 +144,26 @@
           "path": "3016-minimum-number-of-pushes-to-type-word-ii/3016-minimum-number-of-pushes-to-type-word-ii.java",
           "sha": "9b4fd18494b6007fbfa1d3b4687c366028116ccf",
           "lastSyncedAt": "2026-12-14T10:26:23.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3518",
+      "title": "Smallest Palindromic Rearrangement II",
+      "slug": "smallest-palindromic-rearrangement-ii",
+      "problemName": "3518-smallest-palindromic-rearrangement-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/",
+      "folderPath": "3518-smallest-palindromic-rearrangement-ii/",
+      "readmePath": "3518-smallest-palindromic-rearrangement-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3518-smallest-palindromic-rearrangement-ii.java",
+          "path": "3518-smallest-palindromic-rearrangement-ii/3518-smallest-palindromic-rearrangement-ii.java",
+          "sha": "52d7ac41b3a095db77e85f08dc669e2ae6fb1416",
+          "lastSyncedAt": "2026-12-14T10:27:15.224Z"
         }
       ]
     },
