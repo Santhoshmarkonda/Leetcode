@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:00:13.328Z",
+  "updatedAt": "2026-12-14T09:00:54.179Z",
   "problems": [
     {
       "frontendId": "2",
@@ -224,6 +224,26 @@
           "path": "Leetcode/0836-rectangle-overlap/0836-rectangle-overlap.java",
           "sha": "bacbbf37da77f026ae026fc839ab6a4f17bf84be",
           "lastSyncedAt": "2026-12-14T08:50:18.579Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "989",
+      "title": "Add to Array-Form of Integer",
+      "slug": "add-to-array-form-of-integer",
+      "problemName": "0989-add-to-array-form-of-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-to-array-form-of-integer/",
+      "folderPath": "Leetcode/0989-add-to-array-form-of-integer/",
+      "readmePath": "Leetcode/0989-add-to-array-form-of-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0989-add-to-array-form-of-integer.java",
+          "path": "Leetcode/0989-add-to-array-form-of-integer/0989-add-to-array-form-of-integer.java",
+          "sha": "09bc1a977a6cd78c88047017cae386a325a0cc58",
+          "lastSyncedAt": "2026-12-14T09:00:54.179Z"
         }
       ]
     },
