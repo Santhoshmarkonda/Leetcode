@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T11:39:31.121Z",
+  "updatedAt": "2026-12-14T11:39:42.215Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1803,7 +1803,7 @@
           "filename": "2161-partition-array-according-to-given-pivot.java",
           "path": "2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.java",
           "sha": "191071b44b86a68f5e40b38282304fddec021bbc",
-          "lastSyncedAt": "2026-12-14T11:10:16.390Z"
+          "lastSyncedAt": "2026-12-14T11:39:42.215Z"
         }
       ]
     },
