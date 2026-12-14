@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T10:04:52.074Z",
+  "updatedAt": "2026-12-14T10:05:56.479Z",
   "problems": [
     {
       "frontendId": "20",
@@ -684,6 +684,26 @@
           "path": "3258-count-substrings-that-satisfy-k-constraint-i/3258-count-substrings-that-satisfy-k-constraint-i.java",
           "sha": "48f0a154c5201a7c654124debe47845dcc07a95e",
           "lastSyncedAt": "2026-12-14T09:55:14.520Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "problemName": "3498-reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-degree-of-a-string/",
+      "folderPath": "3498-reverse-degree-of-a-string/",
+      "readmePath": "3498-reverse-degree-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3498-reverse-degree-of-a-string.java",
+          "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.java",
+          "sha": "84b836f24c91d053f168d5b4c148cd8bfe89fac0",
+          "lastSyncedAt": "2026-12-14T10:05:56.479Z"
         }
       ]
     },
