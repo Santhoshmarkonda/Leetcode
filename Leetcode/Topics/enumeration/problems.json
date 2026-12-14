@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "enumeration",
+    "name": "Enumeration",
+    "tagId": "61066"
+  },
+  "updatedAt": "2026-12-14T08:19:36.253Z",
+  "problems": [
+    {
+      "frontendId": "1534",
+      "title": "Count Good Triplets",
+      "slug": "count-good-triplets",
+      "problemName": "1534-count-good-triplets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-triplets/",
+      "folderPath": "Leetcode/1534-count-good-triplets/",
+      "readmePath": "Leetcode/1534-count-good-triplets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1534-count-good-triplets.java",
+          "path": "Leetcode/1534-count-good-triplets/1534-count-good-triplets.java",
+          "sha": "90e35ca66111fd1fda22da9d8845883d8344b425",
+          "lastSyncedAt": "2026-12-14T08:19:36.253Z"
+        }
+      ]
+    }
+  ]
+}
