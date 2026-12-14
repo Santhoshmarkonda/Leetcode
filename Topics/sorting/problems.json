@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T09:47:12.444Z",
+  "updatedAt": "2026-12-14T09:48:59.238Z",
   "problems": [
     {
       "frontendId": "16",
@@ -164,6 +164,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.java",
           "sha": "1c5fe9ec7061773da7dc363c493e30eb97dadb12",
           "lastSyncedAt": "2026-12-14T09:36:41.054Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1096",
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "problemName": "1096-brace-expansion-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/brace-expansion-ii/",
+      "folderPath": "1096-brace-expansion-ii/",
+      "readmePath": "1096-brace-expansion-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1096-brace-expansion-ii.java",
+          "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.java",
+          "sha": "5276744aa403a6799c9234bf32c81f1c0571b0ef",
+          "lastSyncedAt": "2026-12-14T09:48:59.238Z"
         }
       ]
     },
