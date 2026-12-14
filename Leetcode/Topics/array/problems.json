@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:14:56.561Z",
+  "updatedAt": "2026-12-14T09:15:05.174Z",
   "problems": [
     {
       "frontendId": "1",
@@ -864,6 +864,26 @@
           "path": "Leetcode/0845-longest-mountain-in-array/0845-longest-mountain-in-array.java",
           "sha": "7ffc7c9d45d27e615385ab3a499f3765de9022e7",
           "lastSyncedAt": "2026-12-14T09:14:41.259Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "875",
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "problemName": "0875-koko-eating-bananas",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+      "folderPath": "Leetcode/0875-koko-eating-bananas/",
+      "readmePath": "Leetcode/0875-koko-eating-bananas/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0875-koko-eating-bananas.java",
+          "path": "Leetcode/0875-koko-eating-bananas/0875-koko-eating-bananas.java",
+          "sha": "10efb3b0560dd4c6d033a0809334306c7e005b34",
+          "lastSyncedAt": "2026-12-14T09:15:05.174Z"
         }
       ]
     },
