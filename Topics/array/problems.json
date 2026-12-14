@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T10:01:32.747Z",
+  "updatedAt": "2026-12-14T10:02:04.781Z",
   "problems": [
     {
       "frontendId": "11",
@@ -723,7 +723,7 @@
           "filename": "1662-check-if-two-string-arrays-are-equivalent.java",
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "e368349ef75ab1f28a57078b3143a866280c2d5f",
-          "lastSyncedAt": "2026-12-14T09:46:36.829Z"
+          "lastSyncedAt": "2026-12-14T10:02:04.781Z"
         }
       ]
     },
