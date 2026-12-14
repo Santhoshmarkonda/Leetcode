@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:21:51.743Z",
+  "updatedAt": "2026-12-14T08:22:09.824Z",
   "problems": [
     {
       "frontendId": "11",
@@ -564,6 +564,26 @@
           "path": "Leetcode/2176-count-equal-and-divisible-pairs-in-an-array/2176-count-equal-and-divisible-pairs-in-an-array.java",
           "sha": "e02e58bfa1c1585490393b3d378802528ba01833",
           "lastSyncedAt": "2026-12-14T08:19:30.187Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "problemName": "2574-left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences/",
+      "folderPath": "Leetcode/2574-left-and-right-sum-differences/",
+      "readmePath": "Leetcode/2574-left-and-right-sum-differences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2574-left-and-right-sum-differences.java",
+          "path": "Leetcode/2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.java",
+          "sha": "bd1e8a56ffcf02b24d2ddd1781c22be8a5d3c8cd",
+          "lastSyncedAt": "2026-12-14T08:22:09.824Z"
         }
       ]
     },
