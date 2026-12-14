@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T07:24:52.837Z",
+  "updatedAt": "2026-12-14T07:25:04.206Z",
   "problems": [
     {
       "frontendId": "424",
@@ -64,6 +64,26 @@
           "path": "2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
           "sha": "1333761bc1d440562fb8b2781bd3ed3888b13eac",
           "lastSyncedAt": "2026-12-14T07:24:52.837Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2760",
+      "title": "Longest Even Odd Subarray With Threshold",
+      "slug": "longest-even-odd-subarray-with-threshold",
+      "problemName": "2760-longest-even-odd-subarray-with-threshold",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-even-odd-subarray-with-threshold/",
+      "folderPath": "2760-longest-even-odd-subarray-with-threshold/",
+      "readmePath": "2760-longest-even-odd-subarray-with-threshold/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2760-longest-even-odd-subarray-with-threshold.java",
+          "path": "2760-longest-even-odd-subarray-with-threshold/2760-longest-even-odd-subarray-with-threshold.java",
+          "sha": "baa567806ac1d4e2a9f7809949741b5098fbf265",
+          "lastSyncedAt": "2026-12-14T07:25:04.206Z"
         }
       ]
     }
