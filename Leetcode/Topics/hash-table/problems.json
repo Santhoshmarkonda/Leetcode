@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T07:59:51.039Z",
+  "updatedAt": "2026-12-14T08:00:43.259Z",
   "problems": [
+    {
+      "frontendId": "1365",
+      "title": "How Many Numbers Are Smaller Than the Current Number",
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "problemName": "1365-how-many-numbers-are-smaller-than-the-current-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+      "folderPath": "Leetcode/1365-how-many-numbers-are-smaller-than-the-current-number/",
+      "readmePath": "Leetcode/1365-how-many-numbers-are-smaller-than-the-current-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.java",
+          "path": "Leetcode/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
+          "sha": "6a0862517b665b96b675371b3dacd74c606bc166",
+          "lastSyncedAt": "2026-12-14T08:00:43.259Z"
+        }
+      ]
+    },
     {
       "frontendId": "1460",
       "title": "Make Two Arrays Equal by Reversing Subarrays",
