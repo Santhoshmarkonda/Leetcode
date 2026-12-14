@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T11:58:39.772Z",
+  "updatedAt": "2026-12-14T11:58:54.513Z",
   "problems": [
     {
       "frontendId": "15",
@@ -83,7 +83,7 @@
           "filename": "0049-group-anagrams.java",
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "e79e6caeaa8fb1221e64f287de2061de8765be63",
-          "lastSyncedAt": "2026-12-14T11:44:04.716Z"
+          "lastSyncedAt": "2026-12-14T11:58:54.513Z"
         }
       ]
     },
