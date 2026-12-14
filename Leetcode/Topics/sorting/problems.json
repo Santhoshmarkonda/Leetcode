@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T08:34:06.961Z",
+  "updatedAt": "2026-12-14T08:37:09.058Z",
   "problems": [
     {
       "frontendId": "16",
@@ -223,7 +223,7 @@
           "filename": "2089-find-target-indices-after-sorting-array.java",
           "path": "Leetcode/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "5463b2112faa3ef5d41024ed07fc280835c5f2d3",
-          "lastSyncedAt": "2026-12-14T08:23:11.917Z"
+          "lastSyncedAt": "2026-12-14T08:37:09.058Z"
         }
       ]
     },
