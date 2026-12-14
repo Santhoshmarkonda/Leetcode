@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T09:04:20.630Z",
+  "updatedAt": "2026-12-14T09:04:32.317Z",
   "problems": [
     {
       "frontendId": "20",
@@ -364,6 +364,26 @@
           "path": "Leetcode/1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.java",
           "sha": "3f6cafd16743001bb267c20e6084d3acc75f4c16",
           "lastSyncedAt": "2026-12-14T08:39:47.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1544",
+      "title": "Make The String Great",
+      "slug": "make-the-string-great",
+      "problemName": "1544-make-the-string-great",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-the-string-great/",
+      "folderPath": "Leetcode/1544-make-the-string-great/",
+      "readmePath": "Leetcode/1544-make-the-string-great/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1544-make-the-string-great.java",
+          "path": "Leetcode/1544-make-the-string-great/1544-make-the-string-great.java",
+          "sha": "e83ae31fa1e183fb751f9c5a9619c6344bcf4b38",
+          "lastSyncedAt": "2026-12-14T09:04:32.317Z"
         }
       ]
     },
