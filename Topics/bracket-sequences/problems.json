@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-14T11:53:34.409Z",
+  "updatedAt": "2026-12-14T11:54:16.194Z",
   "problems": [
     {
       "frontendId": "20",
@@ -143,7 +143,7 @@
           "filename": "1021-remove-outermost-parentheses.java",
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.java",
           "sha": "cfc3315057eda1debab5c2b16e7429b04760fbd7",
-          "lastSyncedAt": "2026-12-14T11:13:04.414Z"
+          "lastSyncedAt": "2026-12-14T11:54:16.194Z"
         }
       ]
     },
