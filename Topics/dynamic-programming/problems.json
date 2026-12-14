@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T11:18:15.117Z",
+  "updatedAt": "2026-12-14T11:18:53.085Z",
   "problems": [
     {
       "frontendId": "5",
@@ -303,7 +303,7 @@
           "filename": "0647-palindromic-substrings.java",
           "path": "0647-palindromic-substrings/0647-palindromic-substrings.java",
           "sha": "8f87bc589817b9291ee93f601ec314c0ff445c42",
-          "lastSyncedAt": "2026-12-14T10:06:27.244Z"
+          "lastSyncedAt": "2026-12-14T11:18:53.085Z"
         }
       ]
     },
