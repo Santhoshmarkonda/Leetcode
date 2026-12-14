@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T10:19:08.018Z",
+  "updatedAt": "2026-12-14T10:19:22.727Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
           "lastSyncedAt": "2026-12-14T10:02:51.969Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "0070-climbing-stairs/",
+      "readmePath": "0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0070-climbing-stairs.java",
+          "path": "0070-climbing-stairs/0070-climbing-stairs.java",
+          "sha": "99feacd69c5ace1db38f88e6b946e2dd6a8d1519",
+          "lastSyncedAt": "2026-12-14T10:19:22.727Z"
         }
       ]
     },
