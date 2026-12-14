@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:22:41.839Z",
+  "updatedAt": "2026-12-14T08:22:53.179Z",
   "problems": [
     {
       "frontendId": "11",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0455-assign-cookies/0455-assign-cookies.java",
           "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
           "lastSyncedAt": "2026-12-14T07:58:52.363Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1089",
+      "title": "Duplicate Zeros",
+      "slug": "duplicate-zeros",
+      "problemName": "1089-duplicate-zeros",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/duplicate-zeros/",
+      "folderPath": "Leetcode/1089-duplicate-zeros/",
+      "readmePath": "Leetcode/1089-duplicate-zeros/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1089-duplicate-zeros.java",
+          "path": "Leetcode/1089-duplicate-zeros/1089-duplicate-zeros.java",
+          "sha": "eaf0b5c0fdce0ee18a5c0402f82b9111747e07e5",
+          "lastSyncedAt": "2026-12-14T08:22:53.179Z"
         }
       ]
     },
