@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:37:50.833Z",
+  "updatedAt": "2026-12-14T08:39:47.866Z",
   "problems": [
     {
       "frontendId": "49",
@@ -144,6 +144,26 @@
           "path": "Leetcode/1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.js",
           "sha": "5f8076fe690693e9c35b993471b4648518cdfe27",
           "lastSyncedAt": "2026-12-14T08:31:56.005Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1541",
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "problemName": "1541-minimum-insertions-to-balance-a-parentheses-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/",
+      "folderPath": "Leetcode/1541-minimum-insertions-to-balance-a-parentheses-string/",
+      "readmePath": "Leetcode/1541-minimum-insertions-to-balance-a-parentheses-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1541-minimum-insertions-to-balance-a-parentheses-string.java",
+          "path": "Leetcode/1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.java",
+          "sha": "3f6cafd16743001bb267c20e6084d3acc75f4c16",
+          "lastSyncedAt": "2026-12-14T08:39:47.866Z"
         }
       ]
     },
