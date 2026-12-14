@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T09:13:56.367Z",
+  "updatedAt": "2026-12-14T09:14:28.006Z",
   "problems": [
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "Leetcode/0015-3sum/",
+      "readmePath": "Leetcode/0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0015-3sum.java",
+          "path": "Leetcode/0015-3sum/0015-3sum.java",
+          "sha": "bfcbb8218ab304bf64af3b58b8ea6628545cfd4a",
+          "lastSyncedAt": "2026-12-14T09:14:28.006Z"
+        }
+      ]
+    },
     {
       "frontendId": "16",
       "title": "3Sum Closest",
