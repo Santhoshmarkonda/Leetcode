@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T10:20:16.510Z",
+  "updatedAt": "2026-12-14T10:20:24.811Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1024,6 +1024,26 @@
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "sha": "55399bc6c9c13176d7df3f443cd9438ab45a5f7a",
           "lastSyncedAt": "2026-12-14T10:07:44.236Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2696",
+      "title": "Minimum String Length After Removing Substrings",
+      "slug": "minimum-string-length-after-removing-substrings",
+      "problemName": "2696-minimum-string-length-after-removing-substrings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-string-length-after-removing-substrings/",
+      "folderPath": "2696-minimum-string-length-after-removing-substrings/",
+      "readmePath": "2696-minimum-string-length-after-removing-substrings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2696-minimum-string-length-after-removing-substrings.java",
+          "path": "2696-minimum-string-length-after-removing-substrings/2696-minimum-string-length-after-removing-substrings.java",
+          "sha": "e5baa63c3bf027cfc75d03486f3c514367d03003",
+          "lastSyncedAt": "2026-12-14T10:20:24.811Z"
         }
       ]
     },
