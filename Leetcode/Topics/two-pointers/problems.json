@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T09:21:15.875Z",
+  "updatedAt": "2026-12-14T09:21:39.839Z",
   "problems": [
     {
       "frontendId": "5",
@@ -364,6 +364,26 @@
           "path": "Leetcode/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "f0abb6f04707bb335a3f92d322bcb6ad72e88b4a",
           "lastSyncedAt": "2026-12-14T09:12:07.609Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "Leetcode/0189-rotate-array/",
+      "readmePath": "Leetcode/0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "Leetcode/0189-rotate-array/0189-rotate-array.java",
+          "sha": "d3acede9b4a874028c1fea98fb50b6d64298d7dc",
+          "lastSyncedAt": "2026-12-14T09:21:39.839Z"
         }
       ]
     },
