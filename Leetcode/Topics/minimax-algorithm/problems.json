@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "minimax-algorithm",
+    "name": "Minimax",
+    "tagId": "35"
+  },
+  "updatedAt": "2026-12-14T08:55:41.252Z",
+  "problems": [
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "Leetcode/1872-stone-game-viii/",
+      "readmePath": "Leetcode/1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1872-stone-game-viii.java",
+          "path": "Leetcode/1872-stone-game-viii/1872-stone-game-viii.java",
+          "sha": "e3be03d5273ca8212aade18c4d3973b0a982e697",
+          "lastSyncedAt": "2026-12-14T08:55:41.252Z"
+        }
+      ]
+    }
+  ]
+}
