@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:21:15.875Z",
+  "updatedAt": "2026-12-14T09:21:32.773Z",
   "problems": [
     {
       "frontendId": "1",
@@ -804,6 +804,26 @@
           "path": "Leetcode/0455-assign-cookies/0455-assign-cookies.java",
           "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
           "lastSyncedAt": "2026-12-14T08:29:16.276Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "problemName": "0485-max-consecutive-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "Leetcode/0485-max-consecutive-ones/",
+      "readmePath": "Leetcode/0485-max-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0485-max-consecutive-ones.java",
+          "path": "Leetcode/0485-max-consecutive-ones/0485-max-consecutive-ones.java",
+          "sha": "45e79308ace8ec1075b27d81b22ce42d58b92b64",
+          "lastSyncedAt": "2026-12-14T09:21:32.773Z"
         }
       ]
     },
