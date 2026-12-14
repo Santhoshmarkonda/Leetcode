@@ -5,8 +5,28 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-14T07:35:01.113Z",
+  "updatedAt": "2026-12-14T07:35:13.399Z",
   "problems": [
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0856-score-of-parentheses.java",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.java",
+          "sha": "933feb7a3d11758fc82983673e6e07fd9f95f3fb",
+          "lastSyncedAt": "2026-12-14T07:35:13.399Z"
+        }
+      ]
+    },
     {
       "frontendId": "921",
       "title": "Minimum Add to Make Parentheses Valid",
