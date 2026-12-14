@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:09:05.149Z",
+  "updatedAt": "2026-12-14T09:10:07.789Z",
   "problems": [
     {
       "frontendId": "2",
@@ -304,6 +304,26 @@
           "path": "Leetcode/0836-rectangle-overlap/0836-rectangle-overlap.java",
           "sha": "bacbbf37da77f026ae026fc839ab6a4f17bf84be",
           "lastSyncedAt": "2026-12-14T08:50:18.579Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "Leetcode/0877-stone-game/",
+      "readmePath": "Leetcode/0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0877-stone-game.java",
+          "path": "Leetcode/0877-stone-game/0877-stone-game.java",
+          "sha": "f58319ce981893e8dbd119b9be5aa4bb18c16870",
+          "lastSyncedAt": "2026-12-14T09:10:07.789Z"
         }
       ]
     },
