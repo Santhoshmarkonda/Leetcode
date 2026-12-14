@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T09:11:43.626Z",
+  "updatedAt": "2026-12-14T09:13:56.367Z",
   "problems": [
     {
       "frontendId": "16",
@@ -284,6 +284,26 @@
           "path": "Leetcode/1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "sha": "6bf7d84abe06d3d0c657de0aadee394ff94da264",
           "lastSyncedAt": "2026-12-14T08:29:50.829Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1464",
+      "title": "Maximum Product of Two Elements in an Array",
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "problemName": "1464-maximum-product-of-two-elements-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/",
+      "folderPath": "Leetcode/1464-maximum-product-of-two-elements-in-an-array/",
+      "readmePath": "Leetcode/1464-maximum-product-of-two-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1464-maximum-product-of-two-elements-in-an-array.java",
+          "path": "Leetcode/1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
+          "sha": "74ed5fdb4ec72a1685e6a72179ca09eaf293c9b7",
+          "lastSyncedAt": "2026-12-14T09:13:56.367Z"
         }
       ]
     },
