@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T10:18:09.611Z",
+  "updatedAt": "2026-12-14T10:19:47.025Z",
   "problems": [
     {
       "frontendId": "20",
@@ -144,6 +144,26 @@
           "path": "0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "9dba959144215cf735135d9f04de87ef919041aa",
           "lastSyncedAt": "2026-12-14T09:52:14.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "problemName": "0394-decode-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-string/",
+      "folderPath": "0394-decode-string/",
+      "readmePath": "0394-decode-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0394-decode-string.java",
+          "path": "0394-decode-string/0394-decode-string.java",
+          "sha": "3ca264969895b5ddbbb23d7bff7aae284c281390",
+          "lastSyncedAt": "2026-12-14T10:19:47.025Z"
         }
       ]
     },
