@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T09:15:14.999Z",
+  "updatedAt": "2026-12-14T09:15:25.453Z",
   "problems": [
     {
       "frontendId": "4",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
           "sha": "b2568304bcd2c2c0681b44650a8c24c185d75f63",
           "lastSyncedAt": "2026-12-14T09:15:14.999Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "162",
+      "title": "Find Peak Element",
+      "slug": "find-peak-element",
+      "problemName": "0162-find-peak-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-peak-element/",
+      "folderPath": "Leetcode/0162-find-peak-element/",
+      "readmePath": "Leetcode/0162-find-peak-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0162-find-peak-element.java",
+          "path": "Leetcode/0162-find-peak-element/0162-find-peak-element.java",
+          "sha": "868ddc5eda8795f29c1930ee6917b38db39f1981",
+          "lastSyncedAt": "2026-12-14T09:15:25.453Z"
         }
       ]
     },
