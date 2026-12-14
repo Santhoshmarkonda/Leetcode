@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:38:53.219Z",
+  "updatedAt": "2026-12-14T08:39:03.039Z",
   "problems": [
     {
       "frontendId": "11",
@@ -783,7 +783,7 @@
           "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
           "path": "Leetcode/2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
           "sha": "e9845c81d71afad5c2388bcf777e0c32e150af06",
-          "lastSyncedAt": "2026-12-14T08:25:29.349Z"
+          "lastSyncedAt": "2026-12-14T08:39:03.039Z"
         }
       ]
     },
