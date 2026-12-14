@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:53:30.578Z",
+  "updatedAt": "2026-12-14T08:54:35.403Z",
   "problems": [
     {
       "frontendId": "13",
@@ -524,6 +524,26 @@
           "path": "Leetcode/3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.java",
           "sha": "0a9c6fe064096bf837f50e858567a41285e0b64d",
           "lastSyncedAt": "2026-12-14T08:35:14.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3720",
+      "title": "Lexicographically Smallest Permutation Greater Than Target",
+      "slug": "lexicographically-smallest-permutation-greater-than-target",
+      "problemName": "3720-lexicographically-smallest-permutation-greater-than-target",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/",
+      "folderPath": "Leetcode/3720-lexicographically-smallest-permutation-greater-than-target/",
+      "readmePath": "Leetcode/3720-lexicographically-smallest-permutation-greater-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3720-lexicographically-smallest-permutation-greater-than-target.java",
+          "path": "Leetcode/3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.java",
+          "sha": "300ea5279cf0a0916eba61c7cc606308733b753d",
+          "lastSyncedAt": "2026-12-14T08:54:35.403Z"
         }
       ]
     }
