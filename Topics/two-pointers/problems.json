@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T10:14:56.100Z",
+  "updatedAt": "2026-12-14T10:15:25.453Z",
   "problems": [
     {
       "frontendId": "5",
@@ -584,6 +584,26 @@
           "path": "2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
           "sha": "8f0d9b0b6a798daf2ae6fd5ff2db0be87dc0860e",
           "lastSyncedAt": "2026-12-14T09:58:07.193Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3069",
+      "title": "Distribute Elements Into Two Arrays I",
+      "slug": "distribute-elements-into-two-arrays-i",
+      "problemName": "3069-distribute-elements-into-two-arrays-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-elements-into-two-arrays-i/",
+      "folderPath": "3069-distribute-elements-into-two-arrays-i/",
+      "readmePath": "3069-distribute-elements-into-two-arrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3069-distribute-elements-into-two-arrays-i.java",
+          "path": "3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.java",
+          "sha": "527fc7321e95e2e743054488473ca62be3b459aa",
+          "lastSyncedAt": "2026-12-14T10:15:25.453Z"
         }
       ]
     },
