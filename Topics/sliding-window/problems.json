@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T07:32:39.161Z",
+  "updatedAt": "2026-12-14T07:34:11.031Z",
   "problems": [
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "0219-contains-duplicate-ii/",
+      "readmePath": "0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "5a41d8dfd66f764cf9df85029b3b8427836d15bb",
+          "lastSyncedAt": "2026-12-14T07:34:11.031Z"
+        }
+      ]
+    },
     {
       "frontendId": "424",
       "title": "Longest Repeating Character Replacement",
