@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:19:52.069Z",
+  "updatedAt": "2026-12-14T07:20:42.451Z",
   "problems": [
     {
       "frontendId": "31",
@@ -84,6 +84,26 @@
           "path": "0455-assign-cookies/0455-assign-cookies.java",
           "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
           "lastSyncedAt": "2026-12-14T07:19:52.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1502",
+      "title": "Can Make Arithmetic Progression From Sequence",
+      "slug": "can-make-arithmetic-progression-from-sequence",
+      "problemName": "1502-can-make-arithmetic-progression-from-sequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/",
+      "folderPath": "1502-can-make-arithmetic-progression-from-sequence/",
+      "readmePath": "1502-can-make-arithmetic-progression-from-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1502-can-make-arithmetic-progression-from-sequence.java",
+          "path": "1502-can-make-arithmetic-progression-from-sequence/1502-can-make-arithmetic-progression-from-sequence.java",
+          "sha": "656d8d36978dd847ee0a8d3f03816e9bd5cc2c4d",
+          "lastSyncedAt": "2026-12-14T07:20:42.451Z"
         }
       ]
     }
