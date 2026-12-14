@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:11:14.764Z",
+  "updatedAt": "2026-12-14T09:11:25.813Z",
   "problems": [
     {
       "frontendId": "2",
@@ -764,6 +764,26 @@
           "path": "Leetcode/3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "627e13e72f8a7fe0be82e8e189d418fd433b9a04",
           "lastSyncedAt": "2026-12-14T08:31:13.646Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3518",
+      "title": "Smallest Palindromic Rearrangement II",
+      "slug": "smallest-palindromic-rearrangement-ii",
+      "problemName": "3518-smallest-palindromic-rearrangement-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/",
+      "folderPath": "Leetcode/3518-smallest-palindromic-rearrangement-ii/",
+      "readmePath": "Leetcode/3518-smallest-palindromic-rearrangement-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3518-smallest-palindromic-rearrangement-ii.java",
+          "path": "Leetcode/3518-smallest-palindromic-rearrangement-ii/3518-smallest-palindromic-rearrangement-ii.java",
+          "sha": "52d7ac41b3a095db77e85f08dc669e2ae6fb1416",
+          "lastSyncedAt": "2026-12-14T09:11:25.813Z"
         }
       ]
     },
