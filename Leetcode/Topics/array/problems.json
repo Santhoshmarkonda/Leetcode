@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:58:38.365Z",
+  "updatedAt": "2026-12-14T08:58:54.370Z",
   "problems": [
     {
       "frontendId": "4",
@@ -1404,6 +1404,26 @@
           "path": "Leetcode/2948-make-lexicographically-smallest-array-by-swapping-elements/2948-make-lexicographically-smallest-array-by-swapping-elements.java",
           "sha": "f90a9152ea731d93acdf2144bff8bc82b337e32c",
           "lastSyncedAt": "2026-12-14T08:54:07.763Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3069",
+      "title": "Distribute Elements Into Two Arrays I",
+      "slug": "distribute-elements-into-two-arrays-i",
+      "problemName": "3069-distribute-elements-into-two-arrays-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-elements-into-two-arrays-i/",
+      "folderPath": "Leetcode/3069-distribute-elements-into-two-arrays-i/",
+      "readmePath": "Leetcode/3069-distribute-elements-into-two-arrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3069-distribute-elements-into-two-arrays-i.java",
+          "path": "Leetcode/3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.java",
+          "sha": "527fc7321e95e2e743054488473ca62be3b459aa",
+          "lastSyncedAt": "2026-12-14T08:58:54.370Z"
         }
       ]
     },
