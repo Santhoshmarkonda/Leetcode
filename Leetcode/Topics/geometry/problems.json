@@ -5,8 +5,28 @@
     "name": "Geometry",
     "tagId": "38"
   },
-  "updatedAt": "2026-12-14T08:47:48.958Z",
+  "updatedAt": "2026-12-14T08:50:18.579Z",
   "problems": [
+    {
+      "frontendId": "836",
+      "title": "Rectangle Overlap",
+      "slug": "rectangle-overlap",
+      "problemName": "0836-rectangle-overlap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rectangle-overlap/",
+      "folderPath": "Leetcode/0836-rectangle-overlap/",
+      "readmePath": "Leetcode/0836-rectangle-overlap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0836-rectangle-overlap.java",
+          "path": "Leetcode/0836-rectangle-overlap/0836-rectangle-overlap.java",
+          "sha": "bacbbf37da77f026ae026fc839ab6a4f17bf84be",
+          "lastSyncedAt": "2026-12-14T08:50:18.579Z"
+        }
+      ]
+    },
     {
       "frontendId": "1401",
       "title": "Circle and Rectangle Overlapping",
