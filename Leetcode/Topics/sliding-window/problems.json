@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T09:08:39.943Z",
+  "updatedAt": "2026-12-14T09:09:27.865Z",
   "problems": [
     {
       "frontendId": "219",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0904-fruit-into-baskets/0904-fruit-into-baskets.java",
           "sha": "875dc7f2bda75f3380f13b5b0d2d0e397397e75f",
           "lastSyncedAt": "2026-12-14T09:08:39.943Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "Leetcode/1004-max-consecutive-ones-iii/",
+      "readmePath": "Leetcode/1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1004-max-consecutive-ones-iii.java",
+          "path": "Leetcode/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
+          "sha": "f041ea8ebbca5e687b9979fadebace328a3d9179",
+          "lastSyncedAt": "2026-12-14T09:09:27.865Z"
         }
       ]
     },
