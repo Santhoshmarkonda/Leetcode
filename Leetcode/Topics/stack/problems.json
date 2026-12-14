@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T09:12:48.157Z",
+  "updatedAt": "2026-12-14T09:25:48.784Z",
   "problems": [
     {
       "frontendId": "20",
@@ -184,6 +184,26 @@
           "path": "Leetcode/0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "9dba959144215cf735135d9f04de87ef919041aa",
           "lastSyncedAt": "2026-12-14T08:29:28.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "Leetcode/0234-palindrome-linked-list/",
+      "readmePath": "Leetcode/0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0234-palindrome-linked-list.java",
+          "path": "Leetcode/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
+          "sha": "3ddb53a176b874e6f99427e440f271ba4f6cdf73",
+          "lastSyncedAt": "2026-12-14T09:25:48.784Z"
         }
       ]
     },
