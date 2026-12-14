@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:03:58.035Z",
+  "updatedAt": "2026-12-14T08:04:25.983Z",
   "problems": [
     {
       "frontendId": "31",
@@ -304,6 +304,26 @@
           "path": "Leetcode/1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
           "lastSyncedAt": "2026-12-14T08:03:58.035Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2760",
+      "title": "Longest Even Odd Subarray With Threshold",
+      "slug": "longest-even-odd-subarray-with-threshold",
+      "problemName": "2760-longest-even-odd-subarray-with-threshold",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-even-odd-subarray-with-threshold/",
+      "folderPath": "Leetcode/2760-longest-even-odd-subarray-with-threshold/",
+      "readmePath": "Leetcode/2760-longest-even-odd-subarray-with-threshold/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2760-longest-even-odd-subarray-with-threshold.java",
+          "path": "Leetcode/2760-longest-even-odd-subarray-with-threshold/2760-longest-even-odd-subarray-with-threshold.java",
+          "sha": "baa567806ac1d4e2a9f7809949741b5098fbf265",
+          "lastSyncedAt": "2026-12-14T08:04:25.983Z"
         }
       ]
     }
