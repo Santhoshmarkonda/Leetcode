@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "database",
+    "name": "Database",
+    "tagId": "61043"
+  },
+  "updatedAt": "2026-12-14T08:19:56.844Z",
+  "problems": [
+    {
+      "frontendId": "182",
+      "title": "Duplicate Emails",
+      "slug": "duplicate-emails",
+      "problemName": "0182-duplicate-emails",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/duplicate-emails/",
+      "folderPath": "Leetcode/0182-duplicate-emails/",
+      "readmePath": "Leetcode/0182-duplicate-emails/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0182-duplicate-emails.sql",
+          "path": "Leetcode/0182-duplicate-emails/0182-duplicate-emails.sql",
+          "sha": "a61d9cf6b785e45f9b220585867ad9ee47f14149",
+          "lastSyncedAt": "2026-12-14T08:19:56.844Z"
+        }
+      ]
+    }
+  ]
+}
