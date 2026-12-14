@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T07:30:47.048Z",
+  "updatedAt": "2026-12-14T07:52:42.445Z",
   "problems": [
     {
       "frontendId": "238",
@@ -83,7 +83,7 @@
           "filename": "1248-count-number-of-nice-subarrays.java",
           "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "e50b2191beaaacb11b30583aad78a4935f09c834",
-          "lastSyncedAt": "2026-12-14T07:26:31.444Z"
+          "lastSyncedAt": "2026-12-14T07:52:42.445Z"
         }
       ]
     },
