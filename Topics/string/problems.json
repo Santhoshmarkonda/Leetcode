@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:23:22.504Z",
+  "updatedAt": "2026-12-14T07:23:59.380Z",
   "problems": [
     {
       "frontendId": "49",
@@ -24,6 +24,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "e79e6caeaa8fb1221e64f287de2061de8765be63",
           "lastSyncedAt": "2026-12-14T07:22:16.809Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0383-ransom-note.java",
+          "path": "0383-ransom-note/0383-ransom-note.java",
+          "sha": "993f2d795f9439763d6a77af04f9d6fed5c891af",
+          "lastSyncedAt": "2026-12-14T07:23:59.380Z"
         }
       ]
     },
