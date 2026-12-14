@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:44:29.285Z",
+  "updatedAt": "2026-12-14T08:47:05.344Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
           "lastSyncedAt": "2026-12-14T08:43:35.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "416",
+      "title": "Partition Equal Subset Sum",
+      "slug": "partition-equal-subset-sum",
+      "problemName": "0416-partition-equal-subset-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/",
+      "folderPath": "Leetcode/0416-partition-equal-subset-sum/",
+      "readmePath": "Leetcode/0416-partition-equal-subset-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0416-partition-equal-subset-sum.java",
+          "path": "Leetcode/0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java",
+          "sha": "5a39c44bbedcda6f48dd997641b3e0b7bb221cb6",
+          "lastSyncedAt": "2026-12-14T08:47:05.344Z"
         }
       ]
     },
