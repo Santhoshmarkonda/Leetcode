@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-14T07:58:18.885Z",
+  "problems": [
+    {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "problemName": "0054-spiral-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+      "folderPath": "Leetcode/0054-spiral-matrix/",
+      "readmePath": "Leetcode/0054-spiral-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0054-spiral-matrix.java",
+          "path": "Leetcode/0054-spiral-matrix/0054-spiral-matrix.java",
+          "sha": "463ced179ecfb3a4f4e7e4b7bf75a5a2da29d75f",
+          "lastSyncedAt": "2026-12-14T07:58:18.885Z"
+        }
+      ]
+    }
+  ]
+}
