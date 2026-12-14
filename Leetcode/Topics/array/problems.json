@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:20:33.724Z",
+  "updatedAt": "2026-12-14T08:20:43.843Z",
   "problems": [
     {
       "frontendId": "11",
@@ -504,6 +504,26 @@
           "path": "Leetcode/2760-longest-even-odd-subarray-with-threshold/2760-longest-even-odd-subarray-with-threshold.java",
           "sha": "baa567806ac1d4e2a9f7809949741b5098fbf265",
           "lastSyncedAt": "2026-12-14T08:04:25.983Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "Leetcode/3719-longest-balanced-subarray-i/",
+      "readmePath": "Leetcode/3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3719-longest-balanced-subarray-i.java",
+          "path": "Leetcode/3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.java",
+          "sha": "0a9c6fe064096bf837f50e858567a41285e0b64d",
+          "lastSyncedAt": "2026-12-14T08:20:43.843Z"
         }
       ]
     }
