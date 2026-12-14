@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:27:04.926Z",
+  "updatedAt": "2026-12-14T07:27:10.765Z",
   "problems": [
     {
       "frontendId": "11",
@@ -424,6 +424,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
           "lastSyncedAt": "2026-12-14T07:24:37.474Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1534",
+      "title": "Count Good Triplets",
+      "slug": "count-good-triplets",
+      "problemName": "1534-count-good-triplets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-triplets/",
+      "folderPath": "1534-count-good-triplets/",
+      "readmePath": "1534-count-good-triplets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1534-count-good-triplets.java",
+          "path": "1534-count-good-triplets/1534-count-good-triplets.java",
+          "sha": "90e35ca66111fd1fda22da9d8845883d8344b425",
+          "lastSyncedAt": "2026-12-14T07:27:10.765Z"
         }
       ]
     },
