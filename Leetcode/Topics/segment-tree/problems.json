@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-14T08:38:02.196Z",
+  "updatedAt": "2026-12-14T08:46:52.740Z",
   "problems": [
     {
       "frontendId": "2913",
@@ -24,6 +24,26 @@
           "path": "Leetcode/2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.java",
           "sha": "7d31800e522861ecf56d8079a068704f66cbe920",
           "lastSyncedAt": "2026-12-14T08:38:02.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3525",
+      "title": "Find X Value of Array II",
+      "slug": "find-x-value-of-array-ii",
+      "problemName": "3525-find-x-value-of-array-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-value-of-array-ii/",
+      "folderPath": "Leetcode/3525-find-x-value-of-array-ii/",
+      "readmePath": "Leetcode/3525-find-x-value-of-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3525-find-x-value-of-array-ii.java",
+          "path": "Leetcode/3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.java",
+          "sha": "9f78472cae2869e632de77e88d9193e21cc03277",
+          "lastSyncedAt": "2026-12-14T08:46:52.740Z"
         }
       ]
     },
