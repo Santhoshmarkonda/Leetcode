@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T11:36:44.922Z",
+  "updatedAt": "2026-12-14T11:37:40.221Z",
   "problems": [
     {
       "frontendId": "5",
@@ -163,7 +163,7 @@
           "filename": "0067-add-binary.java",
           "path": "0067-add-binary/0067-add-binary.java",
           "sha": "5314781de3f4451169268fca6f204b8901400f98",
-          "lastSyncedAt": "2026-12-14T11:08:11.959Z"
+          "lastSyncedAt": "2026-12-14T11:37:40.221Z"
         }
       ]
     },
