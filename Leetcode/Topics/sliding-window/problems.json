@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T08:24:24.719Z",
+  "updatedAt": "2026-12-14T08:25:13.565Z",
   "problems": [
     {
       "frontendId": "424",
@@ -84,6 +84,26 @@
           "path": "Leetcode/1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.js",
           "sha": "5f8076fe690693e9c35b993471b4648518cdfe27",
           "lastSyncedAt": "2026-12-14T08:03:31.617Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1493",
+      "title": "Longest Subarray of 1's After Deleting One Element",
+      "slug": "longest-subarray-of-1s-after-deleting-one-element",
+      "problemName": "1493-longest-subarray-of-1s-after-deleting-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/",
+      "folderPath": "Leetcode/1493-longest-subarray-of-1s-after-deleting-one-element/",
+      "readmePath": "Leetcode/1493-longest-subarray-of-1s-after-deleting-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1493-longest-subarray-of-1s-after-deleting-one-element.java",
+          "path": "Leetcode/1493-longest-subarray-of-1s-after-deleting-one-element/1493-longest-subarray-of-1s-after-deleting-one-element.java",
+          "sha": "ae742970380ab4a7e62113ca2e3ecffb702e2861",
+          "lastSyncedAt": "2026-12-14T08:25:13.565Z"
         }
       ]
     },
