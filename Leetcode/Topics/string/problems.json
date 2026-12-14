@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T09:01:25.858Z",
+  "updatedAt": "2026-12-14T09:03:25.342Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1004,6 +1004,26 @@
           "path": "Leetcode/2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
           "sha": "8f0d9b0b6a798daf2ae6fd5ff2db0be87dc0860e",
           "lastSyncedAt": "2026-12-14T08:36:33.111Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3090",
+      "title": "Maximum Length Substring With Two Occurrences",
+      "slug": "maximum-length-substring-with-two-occurrences",
+      "problemName": "3090-maximum-length-substring-with-two-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/",
+      "folderPath": "Leetcode/3090-maximum-length-substring-with-two-occurrences/",
+      "readmePath": "Leetcode/3090-maximum-length-substring-with-two-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3090-maximum-length-substring-with-two-occurrences.java",
+          "path": "Leetcode/3090-maximum-length-substring-with-two-occurrences/3090-maximum-length-substring-with-two-occurrences.java",
+          "sha": "28d44625c39880c8ea79ba766f5ccdd3c0bb38e0",
+          "lastSyncedAt": "2026-12-14T09:03:25.342Z"
         }
       ]
     },
