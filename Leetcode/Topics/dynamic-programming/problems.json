@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:43:35.529Z",
+  "updatedAt": "2026-12-14T08:43:52.103Z",
   "problems": [
+    {
+      "frontendId": "22",
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "problemName": "0022-generate-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+      "folderPath": "Leetcode/0022-generate-parentheses/",
+      "readmePath": "Leetcode/0022-generate-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0022-generate-parentheses.java",
+          "path": "Leetcode/0022-generate-parentheses/0022-generate-parentheses.java",
+          "sha": "142d14420b182412c7d268a10bfd1ee77d3e70f0",
+          "lastSyncedAt": "2026-12-14T08:43:52.103Z"
+        }
+      ]
+    },
     {
       "frontendId": "32",
       "title": "Longest Valid Parentheses",
