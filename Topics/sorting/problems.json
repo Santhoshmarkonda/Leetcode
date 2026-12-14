@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T10:04:07.115Z",
+  "updatedAt": "2026-12-14T10:04:52.074Z",
   "problems": [
     {
       "frontendId": "16",
@@ -104,6 +104,26 @@
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.java",
           "sha": "a8ec19249935a124d3e134b81981b026ce39ea56",
           "lastSyncedAt": "2026-12-14T09:53:46.707Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "0242-valid-anagram/",
+      "readmePath": "0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0242-valid-anagram.js",
+          "path": "0242-valid-anagram/0242-valid-anagram.js",
+          "sha": "8fef081e58d2d0050a98fce89e3611d8a4233607",
+          "lastSyncedAt": "2026-12-14T10:04:52.074Z"
         }
       ]
     },
