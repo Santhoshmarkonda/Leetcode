@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T11:46:44.288Z",
+  "updatedAt": "2026-12-14T11:46:52.269Z",
   "problems": [
     {
       "frontendId": "5",
@@ -783,7 +783,7 @@
           "filename": "1385-find-the-distance-value-between-two-arrays.java",
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "f36bfa545fa8b20f2e856d256314a42a066aff9b",
-          "lastSyncedAt": "2026-12-14T11:35:27.512Z"
+          "lastSyncedAt": "2026-12-14T11:46:52.269Z"
         }
       ]
     },
