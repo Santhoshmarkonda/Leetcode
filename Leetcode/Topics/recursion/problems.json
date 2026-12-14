@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-14T08:51:05.271Z",
+  "updatedAt": "2026-12-14T08:59:13.729Z",
   "problems": [
+    {
+      "frontendId": "2",
+      "title": "Add Two Numbers",
+      "slug": "add-two-numbers",
+      "problemName": "0002-add-two-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
+      "folderPath": "Leetcode/0002-add-two-numbers/",
+      "readmePath": "Leetcode/0002-add-two-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0002-add-two-numbers.java",
+          "path": "Leetcode/0002-add-two-numbers/0002-add-two-numbers.java",
+          "sha": "5b6af22fd6f003fb59ee15f76b7cd7a5b65b9adc",
+          "lastSyncedAt": "2026-12-14T08:59:13.729Z"
+        }
+      ]
+    },
     {
       "frontendId": "3483",
       "title": "Unique 3-Digit Even Numbers",
