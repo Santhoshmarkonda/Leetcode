@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T08:20:43.843Z",
+  "updatedAt": "2026-12-14T08:21:19.782Z",
   "problems": [
     {
       "frontendId": "238",
@@ -44,6 +44,26 @@
           "path": "Leetcode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "e50b2191beaaacb11b30583aad78a4935f09c834",
           "lastSyncedAt": "2026-12-14T08:18:54.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1991",
+      "title": "Find the Middle Index in Array",
+      "slug": "find-the-middle-index-in-array",
+      "problemName": "1991-find-the-middle-index-in-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-middle-index-in-array/",
+      "folderPath": "Leetcode/1991-find-the-middle-index-in-array/",
+      "readmePath": "Leetcode/1991-find-the-middle-index-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1991-find-the-middle-index-in-array.java",
+          "path": "Leetcode/1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.java",
+          "sha": "05c3ff45a935624efcc5fb170820e2c68ce19482",
+          "lastSyncedAt": "2026-12-14T08:21:19.782Z"
         }
       ]
     },
