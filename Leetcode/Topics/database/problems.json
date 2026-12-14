@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-14T08:20:27.255Z",
+  "updatedAt": "2026-12-14T08:34:44.045Z",
   "problems": [
     {
       "frontendId": "175",
@@ -63,7 +63,7 @@
           "filename": "0182-duplicate-emails.sql",
           "path": "Leetcode/0182-duplicate-emails/0182-duplicate-emails.sql",
           "sha": "a61d9cf6b785e45f9b220585867ad9ee47f14149",
-          "lastSyncedAt": "2026-12-14T08:19:56.844Z"
+          "lastSyncedAt": "2026-12-14T08:34:44.045Z"
         }
       ]
     }
