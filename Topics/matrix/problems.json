@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-14T10:03:32.318Z",
+  "updatedAt": "2026-12-14T10:08:19.541Z",
   "problems": [
     {
       "frontendId": "37",
@@ -44,6 +44,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.java",
           "sha": "463ced179ecfb3a4f4e7e4b7bf75a5a2da29d75f",
           "lastSyncedAt": "2026-12-14T09:51:40.894Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "835",
+      "title": "Image Overlap",
+      "slug": "image-overlap",
+      "problemName": "0835-image-overlap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/image-overlap/",
+      "folderPath": "0835-image-overlap/",
+      "readmePath": "0835-image-overlap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0835-image-overlap.java",
+          "path": "0835-image-overlap/0835-image-overlap.java",
+          "sha": "0d72438e9f6a712c2a8b63f5a780d64aff989395",
+          "lastSyncedAt": "2026-12-14T10:08:19.541Z"
         }
       ]
     },
