@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:48:26.451Z",
+  "updatedAt": "2026-12-14T08:50:07.224Z",
   "problems": [
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "Leetcode/0013-roman-to-integer/",
+      "readmePath": "Leetcode/0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0013-roman-to-integer.java",
+          "path": "Leetcode/0013-roman-to-integer/0013-roman-to-integer.java",
+          "sha": "4fb117ae0711ccf4e48438fd2f928d3e2f3e7de7",
+          "lastSyncedAt": "2026-12-14T08:50:07.224Z"
+        }
+      ]
+    },
     {
       "frontendId": "37",
       "title": "Sudoku Solver",
