@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T11:48:13.849Z",
+  "updatedAt": "2026-12-14T11:48:21.006Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1783,7 +1783,7 @@
           "filename": "2114-maximum-number-of-words-found-in-sentences.java",
           "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.java",
           "sha": "09a60e99d94f01e3541f6c1ecebb8470be486724",
-          "lastSyncedAt": "2026-12-14T11:36:44.922Z"
+          "lastSyncedAt": "2026-12-14T11:48:21.006Z"
         }
       ]
     },
