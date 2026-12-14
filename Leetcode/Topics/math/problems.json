@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:03:58.035Z",
+  "updatedAt": "2026-12-14T08:04:14.325Z",
   "problems": [
     {
       "frontendId": "69",
@@ -64,6 +64,26 @@
           "path": "Leetcode/1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
           "lastSyncedAt": "2026-12-14T08:03:58.035Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2269",
+      "title": "Find the K-Beauty of a Number",
+      "slug": "find-the-k-beauty-of-a-number",
+      "problemName": "2269-find-the-k-beauty-of-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-beauty-of-a-number/",
+      "folderPath": "Leetcode/2269-find-the-k-beauty-of-a-number/",
+      "readmePath": "Leetcode/2269-find-the-k-beauty-of-a-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2269-find-the-k-beauty-of-a-number.java",
+          "path": "Leetcode/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
+          "sha": "1333761bc1d440562fb8b2781bd3ed3888b13eac",
+          "lastSyncedAt": "2026-12-14T08:04:14.325Z"
         }
       ]
     },
