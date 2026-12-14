@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:47:12.444Z",
+  "updatedAt": "2026-12-14T09:47:34.270Z",
   "problems": [
     {
       "frontendId": "11",
@@ -144,6 +144,26 @@
           "path": "0037-sudoku-solver/0037-sudoku-solver.java",
           "sha": "93de9955d9a8fc935813f94e83b6ea2c1785dac2",
           "lastSyncedAt": "2026-12-14T09:40:02.624Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "0042-trapping-rain-water/",
+      "readmePath": "0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0042-trapping-rain-water.java",
+          "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
+          "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
+          "lastSyncedAt": "2026-12-14T09:47:34.270Z"
         }
       ]
     },
