@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-14T10:00:19.354Z",
+  "updatedAt": "2026-12-14T10:08:50.614Z",
   "problems": [
     {
       "frontendId": "1534",
@@ -44,6 +44,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "cefe7e8ee363995ba70f7183813da8cb78bd56ef",
           "lastSyncedAt": "2026-12-14T10:00:19.354Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "3483-unique-3-digit-even-numbers/",
+      "readmePath": "3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3483-unique-3-digit-even-numbers.java",
+          "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.java",
+          "sha": "7dae028ef847fadcf065be84ad745fc5d29723c2",
+          "lastSyncedAt": "2026-12-14T10:08:50.614Z"
         }
       ]
     }
