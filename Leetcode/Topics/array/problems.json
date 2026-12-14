@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:28:02.110Z",
+  "updatedAt": "2026-12-14T09:28:17.475Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "Leetcode/0031-next-permutation/0031-next-permutation.java",
           "sha": "055e76e921b1e9cc4a35ae9f5eb7167993696a17",
           "lastSyncedAt": "2026-12-14T08:28:51.811Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "Leetcode/0033-search-in-rotated-sorted-array/",
+      "readmePath": "Leetcode/0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0033-search-in-rotated-sorted-array.java",
+          "path": "Leetcode/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
+          "sha": "898921e123613e06f2921cd699b67404a83f6da4",
+          "lastSyncedAt": "2026-12-14T09:28:17.475Z"
         }
       ]
     },
