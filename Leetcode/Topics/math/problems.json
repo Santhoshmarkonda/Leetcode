@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:21:39.839Z",
+  "updatedAt": "2026-12-14T09:21:54.907Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0013-roman-to-integer/0013-roman-to-integer.java",
           "sha": "4fb117ae0711ccf4e48438fd2f928d3e2f3e7de7",
           "lastSyncedAt": "2026-12-14T08:50:07.224Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "Leetcode/0050-powx-n/",
+      "readmePath": "Leetcode/0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0050-powx-n.java",
+          "path": "Leetcode/0050-powx-n/0050-powx-n.java",
+          "sha": "1d7326aee1a416044d63414d9b6d2ac0f34f33bf",
+          "lastSyncedAt": "2026-12-14T09:21:54.907Z"
         }
       ]
     },
