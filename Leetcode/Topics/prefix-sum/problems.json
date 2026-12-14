@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T08:21:41.155Z",
+  "updatedAt": "2026-12-14T08:21:51.743Z",
   "problems": [
     {
       "frontendId": "238",
@@ -64,6 +64,26 @@
           "path": "Leetcode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "e50b2191beaaacb11b30583aad78a4935f09c834",
           "lastSyncedAt": "2026-12-14T08:18:54.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "Leetcode/1480-running-sum-of-1d-array/",
+      "readmePath": "Leetcode/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1480-running-sum-of-1d-array.java",
+          "path": "Leetcode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+          "sha": "f574f63711e6cefd19620b41cdfb0c4d2b429314",
+          "lastSyncedAt": "2026-12-14T08:21:51.743Z"
         }
       ]
     },
