@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:20:43.843Z",
+  "updatedAt": "2026-12-14T08:21:19.782Z",
   "problems": [
     {
       "frontendId": "11",
@@ -444,6 +444,26 @@
           "path": "Leetcode/1534-count-good-triplets/1534-count-good-triplets.java",
           "sha": "90e35ca66111fd1fda22da9d8845883d8344b425",
           "lastSyncedAt": "2026-12-14T08:19:36.253Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1991",
+      "title": "Find the Middle Index in Array",
+      "slug": "find-the-middle-index-in-array",
+      "problemName": "1991-find-the-middle-index-in-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-middle-index-in-array/",
+      "folderPath": "Leetcode/1991-find-the-middle-index-in-array/",
+      "readmePath": "Leetcode/1991-find-the-middle-index-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1991-find-the-middle-index-in-array.java",
+          "path": "Leetcode/1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.java",
+          "sha": "05c3ff45a935624efcc5fb170820e2c68ce19482",
+          "lastSyncedAt": "2026-12-14T08:21:19.782Z"
         }
       ]
     },
