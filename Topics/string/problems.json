@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T11:54:16.194Z",
+  "updatedAt": "2026-12-14T11:54:25.038Z",
   "problems": [
     {
       "frontendId": "5",
@@ -263,7 +263,7 @@
           "filename": "0301-remove-invalid-parentheses.java",
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.java",
           "sha": "15f42cb6920aac4fa8c024703a2333eb55ed338c",
-          "lastSyncedAt": "2026-12-14T11:13:13.010Z"
+          "lastSyncedAt": "2026-12-14T11:54:25.038Z"
         }
       ]
     },
