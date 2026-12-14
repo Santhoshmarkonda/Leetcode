@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:49:37.104Z",
+  "updatedAt": "2026-12-14T08:50:29.022Z",
   "problems": [
     {
       "frontendId": "11",
@@ -484,6 +484,26 @@
           "path": "Leetcode/0724-find-pivot-index/0724-find-pivot-index.java",
           "sha": "06d6e6dfdbaf0efedd5a1559615c94487a76494c",
           "lastSyncedAt": "2026-12-14T08:35:48.577Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "835",
+      "title": "Image Overlap",
+      "slug": "image-overlap",
+      "problemName": "0835-image-overlap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/image-overlap/",
+      "folderPath": "Leetcode/0835-image-overlap/",
+      "readmePath": "Leetcode/0835-image-overlap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0835-image-overlap.java",
+          "path": "Leetcode/0835-image-overlap/0835-image-overlap.java",
+          "sha": "0d72438e9f6a712c2a8b63f5a780d64aff989395",
+          "lastSyncedAt": "2026-12-14T08:50:29.022Z"
         }
       ]
     },
