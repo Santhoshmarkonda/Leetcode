@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T07:59:27.392Z",
+  "updatedAt": "2026-12-14T08:02:45.844Z",
   "problems": [
     {
       "frontendId": "225",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "9dba959144215cf735135d9f04de87ef919041aa",
           "lastSyncedAt": "2026-12-14T07:59:10.187Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "Leetcode/0496-next-greater-element-i/",
+      "readmePath": "Leetcode/0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0496-next-greater-element-i.java",
+          "path": "Leetcode/0496-next-greater-element-i/0496-next-greater-element-i.java",
+          "sha": "d682daf2a4fa13646852c820966826bea6855aa5",
+          "lastSyncedAt": "2026-12-14T08:02:45.844Z"
         }
       ]
     }
