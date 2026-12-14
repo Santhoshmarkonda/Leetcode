@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:48:15.070Z",
+  "updatedAt": "2026-12-14T08:48:26.451Z",
   "problems": [
     {
       "frontendId": "22",
@@ -124,6 +124,26 @@
           "path": "Leetcode/0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
           "sha": "284141d9abefe89e63f3573c0dfab7d7dc66848b",
           "lastSyncedAt": "2026-12-14T08:42:22.096Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1477",
+      "title": "Find Two Non-overlapping Sub-arrays Each With Target Sum",
+      "slug": "find-two-non-overlapping-sub-arrays-each-with-target-sum",
+      "problemName": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/",
+      "folderPath": "Leetcode/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/",
+      "readmePath": "Leetcode/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java",
+          "path": "Leetcode/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java",
+          "sha": "cd0c8e18386377b2e9e582e7ef4ea2b606bfeec6",
+          "lastSyncedAt": "2026-12-14T08:48:26.451Z"
         }
       ]
     },
