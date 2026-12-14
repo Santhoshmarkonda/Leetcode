@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:55:27.633Z",
+  "updatedAt": "2026-12-14T08:56:13.698Z",
   "problems": [
     {
       "frontendId": "5",
@@ -684,6 +684,26 @@
           "path": "Leetcode/1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "0e258f3ec7a9e57be315e912b34f44cb8f829b2e",
           "lastSyncedAt": "2026-12-14T08:32:37.785Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1927",
+      "title": "Sum Game",
+      "slug": "sum-game",
+      "problemName": "1927-sum-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-game/",
+      "folderPath": "Leetcode/1927-sum-game/",
+      "readmePath": "Leetcode/1927-sum-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1927-sum-game.java",
+          "path": "Leetcode/1927-sum-game/1927-sum-game.java",
+          "sha": "d0513e507e80e44ff5f50c7a53eb4da954622a2a",
+          "lastSyncedAt": "2026-12-14T08:56:13.698Z"
         }
       ]
     },
