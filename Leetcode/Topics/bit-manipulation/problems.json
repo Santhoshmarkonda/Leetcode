@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-14T09:22:18.861Z",
+  "updatedAt": "2026-12-14T09:22:34.716Z",
   "problems": [
     {
       "frontendId": "67",
@@ -124,6 +124,26 @@
           "path": "Leetcode/0461-hamming-distance/0461-hamming-distance.java",
           "sha": "3fd6634b8acb1f4792ac71fb6663fb9086ece3bc",
           "lastSyncedAt": "2026-12-14T09:22:05.640Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1009",
+      "title": "Complement of Base 10 Integer",
+      "slug": "complement-of-base-10-integer",
+      "problemName": "1009-complement-of-base-10-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/complement-of-base-10-integer/",
+      "folderPath": "Leetcode/1009-complement-of-base-10-integer/",
+      "readmePath": "Leetcode/1009-complement-of-base-10-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1009-complement-of-base-10-integer.java",
+          "path": "Leetcode/1009-complement-of-base-10-integer/1009-complement-of-base-10-integer.java",
+          "sha": "6659399298002a92ba098ef12c3901b33d54737c",
+          "lastSyncedAt": "2026-12-14T09:22:34.716Z"
         }
       ]
     },
