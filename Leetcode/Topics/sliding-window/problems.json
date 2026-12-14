@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T08:54:53.398Z",
+  "updatedAt": "2026-12-14T09:03:25.342Z",
   "problems": [
     {
       "frontendId": "219",
@@ -284,6 +284,26 @@
           "path": "Leetcode/2904-shortest-and-lexicographically-smallest-beautiful-string/2904-shortest-and-lexicographically-smallest-beautiful-string.java",
           "sha": "caa522e8ff77311e806e4a65fe6e38fb30dc753f",
           "lastSyncedAt": "2026-12-14T08:54:53.398Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3090",
+      "title": "Maximum Length Substring With Two Occurrences",
+      "slug": "maximum-length-substring-with-two-occurrences",
+      "problemName": "3090-maximum-length-substring-with-two-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/",
+      "folderPath": "Leetcode/3090-maximum-length-substring-with-two-occurrences/",
+      "readmePath": "Leetcode/3090-maximum-length-substring-with-two-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3090-maximum-length-substring-with-two-occurrences.java",
+          "path": "Leetcode/3090-maximum-length-substring-with-two-occurrences/3090-maximum-length-substring-with-two-occurrences.java",
+          "sha": "28d44625c39880c8ea79ba766f5ccdd3c0bb38e0",
+          "lastSyncedAt": "2026-12-14T09:03:25.342Z"
         }
       ]
     },
