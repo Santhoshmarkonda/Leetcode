@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-14T08:47:38.531Z",
+  "updatedAt": "2026-12-14T08:56:27.829Z",
   "problems": [
     {
       "frontendId": "54",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0067-add-binary/0067-add-binary.java",
           "sha": "5314781de3f4451169268fca6f204b8901400f98",
           "lastSyncedAt": "2026-12-14T08:35:29.636Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "Leetcode/0412-fizz-buzz/",
+      "readmePath": "Leetcode/0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0412-fizz-buzz.js",
+          "path": "Leetcode/0412-fizz-buzz/0412-fizz-buzz.js",
+          "sha": "1d13b0d7c8f0a0607a24da6eaafafbe59be78a62",
+          "lastSyncedAt": "2026-12-14T08:56:27.829Z"
         }
       ]
     },
