@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T10:23:41.396Z",
+  "updatedAt": "2026-12-14T10:24:21.325Z",
   "problems": [
     {
       "frontendId": "219",
@@ -224,6 +224,26 @@
           "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.java",
           "sha": "d1bafcfc47643eca9413b2f08206fe5491eb57f7",
           "lastSyncedAt": "2026-12-14T10:05:01.803Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1695",
+      "title": "Maximum Erasure Value",
+      "slug": "maximum-erasure-value",
+      "problemName": "1695-maximum-erasure-value",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-erasure-value/",
+      "folderPath": "1695-maximum-erasure-value/",
+      "readmePath": "1695-maximum-erasure-value/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1695-maximum-erasure-value.java",
+          "path": "1695-maximum-erasure-value/1695-maximum-erasure-value.java",
+          "sha": "9a672ad2d9b6ce9736813abc26a069e0b59724f9",
+          "lastSyncedAt": "2026-12-14T10:24:21.325Z"
         }
       ]
     },
