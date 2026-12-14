@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T10:22:10.780Z",
+  "updatedAt": "2026-12-14T10:22:36.280Z",
   "problems": [
     {
       "frontendId": "2",
@@ -344,6 +344,26 @@
           "path": "1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.java",
           "sha": "6aee634d0994e8431146e168b6f7d34d1074da39",
           "lastSyncedAt": "2026-12-14T10:19:08.018Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1140",
+      "title": "Stone Game II",
+      "slug": "stone-game-ii",
+      "problemName": "1140-stone-game-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ii/",
+      "folderPath": "1140-stone-game-ii/",
+      "readmePath": "1140-stone-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1140-stone-game-ii.java",
+          "path": "1140-stone-game-ii/1140-stone-game-ii.java",
+          "sha": "8167493b1c891281c71a05d1234634630640ea12",
+          "lastSyncedAt": "2026-12-14T10:22:36.280Z"
         }
       ]
     },
