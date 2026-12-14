@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:42:07.367Z",
+  "updatedAt": "2026-12-14T08:43:06.641Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0016-3sum-closest/0016-3sum-closest.java",
           "sha": "7f59218a87d0285ecee1865432f1fb45f94617cc",
           "lastSyncedAt": "2026-12-14T08:34:06.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "18",
+      "title": "4Sum",
+      "slug": "4sum",
+      "problemName": "0018-4sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/4sum/",
+      "folderPath": "Leetcode/0018-4sum/",
+      "readmePath": "Leetcode/0018-4sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0018-4sum.java",
+          "path": "Leetcode/0018-4sum/0018-4sum.java",
+          "sha": "39ec7016f2398f5d6caf39f24e10ff816dfb4a79",
+          "lastSyncedAt": "2026-12-14T08:43:06.641Z"
         }
       ]
     },
