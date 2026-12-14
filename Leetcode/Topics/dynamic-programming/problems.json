@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:50:40.121Z",
+  "updatedAt": "2026-12-14T08:51:39.674Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
           "sha": "284141d9abefe89e63f3573c0dfab7d7dc66848b",
           "lastSyncedAt": "2026-12-14T08:42:22.096Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "746",
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "problemName": "0746-min-cost-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "folderPath": "Leetcode/0746-min-cost-climbing-stairs/",
+      "readmePath": "Leetcode/0746-min-cost-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0746-min-cost-climbing-stairs.java",
+          "path": "Leetcode/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.java",
+          "sha": "88986b7d8fdf568274036869b503ef8b8fa03b84",
+          "lastSyncedAt": "2026-12-14T08:51:39.674Z"
         }
       ]
     },
