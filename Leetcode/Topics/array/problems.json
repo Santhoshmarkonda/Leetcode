@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:21:41.155Z",
+  "updatedAt": "2026-12-14T08:21:51.743Z",
   "problems": [
     {
       "frontendId": "11",
@@ -404,6 +404,26 @@
           "path": "Leetcode/1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "sha": "6bf7d84abe06d3d0c657de0aadee394ff94da264",
           "lastSyncedAt": "2026-12-14T07:59:51.039Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "Leetcode/1480-running-sum-of-1d-array/",
+      "readmePath": "Leetcode/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1480-running-sum-of-1d-array.java",
+          "path": "Leetcode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+          "sha": "f574f63711e6cefd19620b41cdfb0c4d2b429314",
+          "lastSyncedAt": "2026-12-14T08:21:51.743Z"
         }
       ]
     },
