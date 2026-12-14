@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T11:43:34.118Z",
+  "updatedAt": "2026-12-14T11:44:04.716Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "0049-group-anagrams.java",
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "e79e6caeaa8fb1221e64f287de2061de8765be63",
-          "lastSyncedAt": "2026-12-14T11:33:20.020Z"
+          "lastSyncedAt": "2026-12-14T11:44:04.716Z"
         }
       ]
     },
