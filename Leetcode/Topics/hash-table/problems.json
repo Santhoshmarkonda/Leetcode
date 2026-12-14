@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:57:45.242Z",
+  "updatedAt": "2026-12-14T08:58:38.365Z",
   "problems": [
     {
       "frontendId": "13",
@@ -464,6 +464,26 @@
           "path": "Leetcode/1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "0e258f3ec7a9e57be315e912b34f44cb8f829b2e",
           "lastSyncedAt": "2026-12-14T08:32:37.785Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2206",
+      "title": "Divide Array Into Equal Pairs",
+      "slug": "divide-array-into-equal-pairs",
+      "problemName": "2206-divide-array-into-equal-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-array-into-equal-pairs/",
+      "folderPath": "Leetcode/2206-divide-array-into-equal-pairs/",
+      "readmePath": "Leetcode/2206-divide-array-into-equal-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2206-divide-array-into-equal-pairs.java",
+          "path": "Leetcode/2206-divide-array-into-equal-pairs/2206-divide-array-into-equal-pairs.java",
+          "sha": "a81c01c04d7fa32facd25bd8f576a389bc9c27d4",
+          "lastSyncedAt": "2026-12-14T08:58:38.365Z"
         }
       ]
     },
