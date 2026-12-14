@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:30:26.769Z",
+  "updatedAt": "2026-12-14T07:31:12.534Z",
   "problems": [
     {
       "frontendId": "49",
@@ -304,6 +304,26 @@
           "path": "3775-reverse-words-with-same-vowel-count/3775-reverse-words-with-same-vowel-count.java",
           "sha": "0736270f8788a57909296fa6cdaf20ffc3b993da",
           "lastSyncedAt": "2026-12-14T07:30:06.790Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
+          "sha": "abf714043a1785c8b00c80cb39a0bf66f8140d3c",
+          "lastSyncedAt": "2026-12-14T07:31:12.534Z"
         }
       ]
     }
