@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T10:17:12.787Z",
+  "updatedAt": "2026-12-14T10:17:32.429Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1604,6 +1604,26 @@
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.java",
           "sha": "bed2a010a9c0e5c0c4dc38b51aee6df9f699d267",
           "lastSyncedAt": "2026-12-14T10:08:28.245Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3471",
+      "title": "Find the Largest Almost Missing Integer",
+      "slug": "find-the-largest-almost-missing-integer",
+      "problemName": "3471-find-the-largest-almost-missing-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-largest-almost-missing-integer/",
+      "folderPath": "3471-find-the-largest-almost-missing-integer/",
+      "readmePath": "3471-find-the-largest-almost-missing-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3471-find-the-largest-almost-missing-integer.java",
+          "path": "3471-find-the-largest-almost-missing-integer/3471-find-the-largest-almost-missing-integer.java",
+          "sha": "9e227696c2f8b0398ec7803b562247df78d95947",
+          "lastSyncedAt": "2026-12-14T10:17:32.429Z"
         }
       ]
     },
