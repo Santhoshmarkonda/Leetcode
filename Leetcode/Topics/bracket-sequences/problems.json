@@ -5,8 +5,28 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-14T08:42:22.096Z",
+  "updatedAt": "2026-12-14T08:43:19.534Z",
   "problems": [
+    {
+      "frontendId": "32",
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "problemName": "0032-longest-valid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+      "folderPath": "Leetcode/0032-longest-valid-parentheses/",
+      "readmePath": "Leetcode/0032-longest-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0032-longest-valid-parentheses.java",
+          "path": "Leetcode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java",
+          "sha": "9b81faa165bcb1782761187b75fc0a915a0030ed",
+          "lastSyncedAt": "2026-12-14T08:43:19.534Z"
+        }
+      ]
+    },
     {
       "frontendId": "678",
       "title": "Valid Parenthesis String",
