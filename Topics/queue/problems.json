@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-14T09:52:24.068Z",
+  "updatedAt": "2026-12-14T10:14:06.949Z",
   "problems": [
     {
       "frontendId": "225",
@@ -44,6 +44,26 @@
           "path": "0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "9dba959144215cf735135d9f04de87ef919041aa",
           "lastSyncedAt": "2026-12-14T09:52:14.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "problemName": "0387-first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "folderPath": "0387-first-unique-character-in-a-string/",
+      "readmePath": "0387-first-unique-character-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0387-first-unique-character-in-a-string.js",
+          "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.js",
+          "sha": "39f19264ab45d61616f55383eaf01712168158ac",
+          "lastSyncedAt": "2026-12-14T10:14:06.949Z"
         }
       ]
     }
