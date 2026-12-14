@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "two-pointers",
+    "name": "Two Pointers",
+    "tagId": "9"
+  },
+  "updatedAt": "2026-12-14T07:57:55.841Z",
+  "problems": [
+    {
+      "frontendId": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "problemName": "0443-string-compression",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+      "folderPath": "Leetcode/0443-string-compression/",
+      "readmePath": "Leetcode/0443-string-compression/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0443-string-compression.java",
+          "path": "Leetcode/0443-string-compression/0443-string-compression.java",
+          "sha": "751b74605c2847073663debe744a0e3675e9a709",
+          "lastSyncedAt": "2026-12-14T07:57:55.841Z"
+        }
+      ]
+    }
+  ]
+}
