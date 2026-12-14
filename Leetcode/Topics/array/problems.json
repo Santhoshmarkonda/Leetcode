@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:53:21.985Z",
+  "updatedAt": "2026-12-14T08:53:30.578Z",
   "problems": [
     {
       "frontendId": "4",
@@ -1344,6 +1344,26 @@
           "path": "Leetcode/3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.java",
           "sha": "9150f395e219f750c52df3e25aa96e9c4cccd839",
           "lastSyncedAt": "2026-12-14T08:45:54.674Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3568",
+      "title": "Minimum Moves to Clean the Classroom",
+      "slug": "minimum-moves-to-clean-the-classroom",
+      "problemName": "3568-minimum-moves-to-clean-the-classroom",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/",
+      "folderPath": "Leetcode/3568-minimum-moves-to-clean-the-classroom/",
+      "readmePath": "Leetcode/3568-minimum-moves-to-clean-the-classroom/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3568-minimum-moves-to-clean-the-classroom.java",
+          "path": "Leetcode/3568-minimum-moves-to-clean-the-classroom/3568-minimum-moves-to-clean-the-classroom.java",
+          "sha": "37ab6c1d5c337ad0acb10503390cb4b3ad36132f",
+          "lastSyncedAt": "2026-12-14T08:53:30.578Z"
         }
       ]
     },
