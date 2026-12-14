@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T09:07:33.578Z",
+  "updatedAt": "2026-12-14T09:07:46.474Z",
   "problems": [
     {
       "frontendId": "219",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java",
           "sha": "3949534be579b203e229e966704011d6745a0ede",
           "lastSyncedAt": "2026-12-14T09:07:33.578Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "Leetcode/0567-permutation-in-string/",
+      "readmePath": "Leetcode/0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0567-permutation-in-string.java",
+          "path": "Leetcode/0567-permutation-in-string/0567-permutation-in-string.java",
+          "sha": "77e2a027fc823cfe0aa930e4d4f832ed28af9295",
+          "lastSyncedAt": "2026-12-14T09:07:46.474Z"
         }
       ]
     },
