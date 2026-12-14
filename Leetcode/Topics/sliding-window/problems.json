@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T08:48:26.451Z",
+  "updatedAt": "2026-12-14T08:52:12.857Z",
   "problems": [
     {
       "frontendId": "219",
@@ -204,6 +204,26 @@
           "path": "Leetcode/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
           "sha": "1333761bc1d440562fb8b2781bd3ed3888b13eac",
           "lastSyncedAt": "2026-12-14T08:32:23.965Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2379",
+      "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+      "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+      "problemName": "2379-minimum-recolors-to-get-k-consecutive-black-blocks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "folderPath": "Leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "readmePath": "Leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
+          "path": "Leetcode/2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
+          "sha": "017c0921806403cb142561ce4300238b4257b68b",
+          "lastSyncedAt": "2026-12-14T08:52:12.857Z"
         }
       ]
     },
