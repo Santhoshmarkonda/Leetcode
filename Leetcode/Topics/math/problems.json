@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:20:18.207Z",
+  "updatedAt": "2026-12-14T09:20:38.398Z",
   "problems": [
     {
       "frontendId": "2",
@@ -304,6 +304,26 @@
           "path": "Leetcode/0486-predict-the-winner/0486-predict-the-winner.java",
           "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
           "lastSyncedAt": "2026-12-14T09:10:51.089Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "Leetcode/0509-fibonacci-number/",
+      "readmePath": "Leetcode/0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0509-fibonacci-number.java",
+          "path": "Leetcode/0509-fibonacci-number/0509-fibonacci-number.java",
+          "sha": "290f4fdf852c23da3cffeae5534ca8ccce3b1d15",
+          "lastSyncedAt": "2026-12-14T09:20:38.398Z"
         }
       ]
     },
