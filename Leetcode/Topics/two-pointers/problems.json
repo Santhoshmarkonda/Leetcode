@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:01:45.637Z",
+  "updatedAt": "2026-12-14T08:04:58.863Z",
   "problems": [
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "Leetcode/0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "Leetcode/0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0026-remove-duplicates-from-sorted-array.java",
+          "path": "Leetcode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
+          "sha": "0f2d5c105be06f079ff65e891450745aa04f7782",
+          "lastSyncedAt": "2026-12-14T08:04:58.863Z"
+        }
+      ]
+    },
     {
       "frontendId": "31",
       "title": "Next Permutation",
