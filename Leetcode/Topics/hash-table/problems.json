@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:25:29.349Z",
+  "updatedAt": "2026-12-14T08:27:53.018Z",
   "problems": [
     {
       "frontendId": "37",
@@ -203,7 +203,7 @@
           "filename": "1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "path": "Leetcode/1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "sha": "6bf7d84abe06d3d0c657de0aadee394ff94da264",
-          "lastSyncedAt": "2026-12-14T07:59:51.039Z"
+          "lastSyncedAt": "2026-12-14T08:27:53.018Z"
         }
       ]
     },
