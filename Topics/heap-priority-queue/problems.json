@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-14T09:52:46.945Z",
+  "updatedAt": "2026-12-14T10:00:25.791Z",
   "problems": [
     {
       "frontendId": "912",
@@ -43,7 +43,7 @@
           "filename": "2333-minimum-sum-of-squared-difference.java",
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.java",
           "sha": "61018333f3b333f71351ff1095f853c8b180f0d4",
-          "lastSyncedAt": "2026-12-14T09:44:58.420Z"
+          "lastSyncedAt": "2026-12-14T10:00:25.791Z"
         }
       ]
     }
