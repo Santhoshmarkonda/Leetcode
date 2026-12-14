@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:39:03.039Z",
+  "updatedAt": "2026-12-14T08:40:31.797Z",
   "problems": [
     {
       "frontendId": "37",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
           "sha": "1d0a0a54e4e19455fc5b3ae357fefb0134e5c2d2",
           "lastSyncedAt": "2026-12-14T08:38:23.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "Leetcode/0219-contains-duplicate-ii/",
+      "readmePath": "Leetcode/0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "Leetcode/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "5a41d8dfd66f764cf9df85029b3b8427836d15bb",
+          "lastSyncedAt": "2026-12-14T08:40:31.797Z"
         }
       ]
     },
