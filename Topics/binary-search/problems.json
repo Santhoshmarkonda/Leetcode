@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T10:30:53.328Z",
+  "updatedAt": "2026-12-14T10:31:01.851Z",
   "problems": [
     {
       "frontendId": "4",
@@ -164,6 +164,26 @@
           "path": "0367-valid-perfect-square/0367-valid-perfect-square.java",
           "sha": "0c9289680b6242ece87f2b063b2712b81845495a",
           "lastSyncedAt": "2026-12-14T09:56:38.501Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "374",
+      "title": "Guess Number Higher or Lower",
+      "slug": "guess-number-higher-or-lower",
+      "problemName": "0374-guess-number-higher-or-lower",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+      "folderPath": "0374-guess-number-higher-or-lower/",
+      "readmePath": "0374-guess-number-higher-or-lower/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0374-guess-number-higher-or-lower.java",
+          "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
+          "sha": "da4c9acef89fc15bfe795abbaf3301d23e656574",
+          "lastSyncedAt": "2026-12-14T10:31:01.851Z"
         }
       ]
     },
