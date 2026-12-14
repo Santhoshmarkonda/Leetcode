@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-14T08:53:30.578Z",
+  "updatedAt": "2026-12-14T09:14:12.377Z",
   "problems": [
     {
       "frontendId": "37",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0054-spiral-matrix/0054-spiral-matrix.java",
           "sha": "463ced179ecfb3a4f4e7e4b7bf75a5a2da29d75f",
           "lastSyncedAt": "2026-12-14T08:28:57.228Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "problemName": "0074-search-a-2d-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "folderPath": "Leetcode/0074-search-a-2d-matrix/",
+      "readmePath": "Leetcode/0074-search-a-2d-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0074-search-a-2d-matrix.java",
+          "path": "Leetcode/0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
+          "sha": "5def0d59f616ebb71b31ebbbaa79e112d62abfc0",
+          "lastSyncedAt": "2026-12-14T09:14:12.377Z"
         }
       ]
     },
