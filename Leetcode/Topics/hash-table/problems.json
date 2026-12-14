@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T09:18:14.718Z",
+  "updatedAt": "2026-12-14T09:19:51.852Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "Leetcode/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "f0abb6f04707bb335a3f92d322bcb6ad72e88b4a",
           "lastSyncedAt": "2026-12-14T09:12:07.609Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "Leetcode/0169-majority-element/",
+      "readmePath": "Leetcode/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "Leetcode/0169-majority-element/0169-majority-element.java",
+          "sha": "43bb4f68f683c0e9e47a907886d427c882dc7793",
+          "lastSyncedAt": "2026-12-14T09:19:51.852Z"
         }
       ]
     },
