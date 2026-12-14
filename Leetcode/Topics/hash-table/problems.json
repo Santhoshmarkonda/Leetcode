@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:00:43.259Z",
+  "updatedAt": "2026-12-14T08:01:20.129Z",
   "problems": [
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "Leetcode/0049-group-anagrams/",
+      "readmePath": "Leetcode/0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "Leetcode/0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "e79e6caeaa8fb1221e64f287de2061de8765be63",
+          "lastSyncedAt": "2026-12-14T08:01:20.129Z"
+        }
+      ]
+    },
     {
       "frontendId": "1365",
       "title": "How Many Numbers Are Smaller Than the Current Number",
