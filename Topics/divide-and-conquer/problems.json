@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-14T07:21:06.398Z",
+  "updatedAt": "2026-12-14T07:28:09.288Z",
   "problems": [
     {
       "frontendId": "912",
@@ -24,6 +24,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.java",
           "sha": "1c5fe9ec7061773da7dc363c493e30eb97dadb12",
           "lastSyncedAt": "2026-12-14T07:21:06.398Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3719-longest-balanced-subarray-i.java",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.java",
+          "sha": "0a9c6fe064096bf837f50e858567a41285e0b64d",
+          "lastSyncedAt": "2026-12-14T07:28:09.288Z"
         }
       ]
     }
