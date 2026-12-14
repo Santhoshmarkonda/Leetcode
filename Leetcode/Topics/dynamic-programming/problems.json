@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:47:24.694Z",
+  "updatedAt": "2026-12-14T08:48:15.070Z",
   "problems": [
     {
       "frontendId": "22",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java",
           "sha": "5a39c44bbedcda6f48dd997641b3e0b7bb221cb6",
           "lastSyncedAt": "2026-12-14T08:47:05.344Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "647",
+      "title": "Palindromic Substrings",
+      "slug": "palindromic-substrings",
+      "problemName": "0647-palindromic-substrings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-substrings/",
+      "folderPath": "Leetcode/0647-palindromic-substrings/",
+      "readmePath": "Leetcode/0647-palindromic-substrings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0647-palindromic-substrings.java",
+          "path": "Leetcode/0647-palindromic-substrings/0647-palindromic-substrings.java",
+          "sha": "8f87bc589817b9291ee93f601ec314c0ff445c42",
+          "lastSyncedAt": "2026-12-14T08:48:15.070Z"
         }
       ]
     },
