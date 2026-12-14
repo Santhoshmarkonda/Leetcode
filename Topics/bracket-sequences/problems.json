@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-14T07:35:13.399Z",
+  "updatedAt": "2026-12-14T09:45:10.483Z",
   "problems": [
     {
       "frontendId": "856",
@@ -83,7 +83,7 @@
           "filename": "1541-minimum-insertions-to-balance-a-parentheses-string.java",
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.java",
           "sha": "3f6cafd16743001bb267c20e6084d3acc75f4c16",
-          "lastSyncedAt": "2026-12-14T07:33:35.792Z"
+          "lastSyncedAt": "2026-12-14T09:45:10.483Z"
         }
       ]
     }
