@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:27:19.544Z",
+  "updatedAt": "2026-12-14T08:27:48.111Z",
   "problems": [
     {
       "frontendId": "11",
@@ -543,7 +543,7 @@
           "filename": "1502-can-make-arithmetic-progression-from-sequence.java",
           "path": "Leetcode/1502-can-make-arithmetic-progression-from-sequence/1502-can-make-arithmetic-progression-from-sequence.java",
           "sha": "656d8d36978dd847ee0a8d3f03816e9bd5cc2c4d",
-          "lastSyncedAt": "2026-12-14T07:59:39.677Z"
+          "lastSyncedAt": "2026-12-14T08:27:48.111Z"
         }
       ]
     },
