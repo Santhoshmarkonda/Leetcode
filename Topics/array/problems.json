@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:32:27.592Z",
+  "updatedAt": "2026-12-14T07:32:39.161Z",
   "problems": [
     {
       "frontendId": "11",
@@ -524,6 +524,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
           "sha": "f574f63711e6cefd19620b41cdfb0c4d2b429314",
           "lastSyncedAt": "2026-12-14T07:29:08.116Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1493",
+      "title": "Longest Subarray of 1's After Deleting One Element",
+      "slug": "longest-subarray-of-1s-after-deleting-one-element",
+      "problemName": "1493-longest-subarray-of-1s-after-deleting-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/",
+      "folderPath": "1493-longest-subarray-of-1s-after-deleting-one-element/",
+      "readmePath": "1493-longest-subarray-of-1s-after-deleting-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1493-longest-subarray-of-1s-after-deleting-one-element.java",
+          "path": "1493-longest-subarray-of-1s-after-deleting-one-element/1493-longest-subarray-of-1s-after-deleting-one-element.java",
+          "sha": "ae742970380ab4a7e62113ca2e3ecffb702e2861",
+          "lastSyncedAt": "2026-12-14T07:32:39.161Z"
         }
       ]
     },
