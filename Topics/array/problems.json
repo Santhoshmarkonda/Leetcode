@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:46:04.043Z",
+  "updatedAt": "2026-12-14T09:46:36.829Z",
   "problems": [
     {
       "frontendId": "11",
@@ -644,6 +644,26 @@
           "path": "1534-count-good-triplets/1534-count-good-triplets.java",
           "sha": "90e35ca66111fd1fda22da9d8845883d8344b425",
           "lastSyncedAt": "2026-12-14T09:40:48.611Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1662",
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "problemName": "1662-check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/",
+      "folderPath": "1662-check-if-two-string-arrays-are-equivalent/",
+      "readmePath": "1662-check-if-two-string-arrays-are-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1662-check-if-two-string-arrays-are-equivalent.java",
+          "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
+          "sha": "e368349ef75ab1f28a57078b3143a866280c2d5f",
+          "lastSyncedAt": "2026-12-14T09:46:36.829Z"
         }
       ]
     },
