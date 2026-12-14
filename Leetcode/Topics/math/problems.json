@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:03:12.147Z",
+  "updatedAt": "2026-12-14T09:06:06.938Z",
   "problems": [
     {
       "frontendId": "2",
@@ -384,6 +384,26 @@
           "path": "Leetcode/1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.java",
           "sha": "ec841a43c8f5ad20ff0f3c01136b6c4b51f44c2f",
           "lastSyncedAt": "2026-12-14T08:47:48.958Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1510",
+      "title": "Stone Game IV",
+      "slug": "stone-game-iv",
+      "problemName": "1510-stone-game-iv",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iv/",
+      "folderPath": "Leetcode/1510-stone-game-iv/",
+      "readmePath": "Leetcode/1510-stone-game-iv/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1510-stone-game-iv.java",
+          "path": "Leetcode/1510-stone-game-iv/1510-stone-game-iv.java",
+          "sha": "85fcefbd61355fd91d81541dcb2fbf2cec6ec6c2",
+          "lastSyncedAt": "2026-12-14T09:06:06.938Z"
         }
       ]
     },
