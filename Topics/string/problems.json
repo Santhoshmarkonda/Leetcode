@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:31:12.534Z",
+  "updatedAt": "2026-12-14T07:31:22.407Z",
   "problems": [
     {
       "frontendId": "49",
@@ -164,6 +164,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "0e258f3ec7a9e57be315e912b34f44cb8f829b2e",
           "lastSyncedAt": "2026-12-14T07:25:12.802Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2000",
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "problemName": "2000-reverse-prefix-of-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-prefix-of-word/",
+      "folderPath": "2000-reverse-prefix-of-word/",
+      "readmePath": "2000-reverse-prefix-of-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2000-reverse-prefix-of-word.java",
+          "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
+          "sha": "78607a851e51ae00bf0f2c54bac1c9cb63060791",
+          "lastSyncedAt": "2026-12-14T07:31:22.407Z"
         }
       ]
     },
