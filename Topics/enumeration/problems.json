@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-14T11:48:13.849Z",
+  "updatedAt": "2026-12-14T11:53:06.753Z",
   "problems": [
     {
       "frontendId": "204",
@@ -83,7 +83,7 @@
           "filename": "2778-sum-of-squares-of-special-elements.java",
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "cefe7e8ee363995ba70f7183813da8cb78bd56ef",
-          "lastSyncedAt": "2026-12-14T11:11:58.190Z"
+          "lastSyncedAt": "2026-12-14T11:53:06.753Z"
         }
       ]
     },
