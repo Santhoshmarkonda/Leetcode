@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:39:47.866Z",
+  "updatedAt": "2026-12-14T08:40:07.839Z",
   "problems": [
     {
       "frontendId": "49",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0443-string-compression/0443-string-compression.java",
           "sha": "751b74605c2847073663debe744a0e3675e9a709",
           "lastSyncedAt": "2026-12-14T08:28:44.940Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "557",
+      "title": "Reverse Words in a String III",
+      "slug": "reverse-words-in-a-string-iii",
+      "problemName": "0557-reverse-words-in-a-string-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+      "folderPath": "Leetcode/0557-reverse-words-in-a-string-iii/",
+      "readmePath": "Leetcode/0557-reverse-words-in-a-string-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0557-reverse-words-in-a-string-iii.java",
+          "path": "Leetcode/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
+          "sha": "de5180b446489fb86aac4ce98dfe4977fcb08220",
+          "lastSyncedAt": "2026-12-14T08:40:07.839Z"
         }
       ]
     },
