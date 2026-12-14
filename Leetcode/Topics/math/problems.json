@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:52:05.505Z",
+  "updatedAt": "2026-12-14T08:53:11.839Z",
   "problems": [
     {
       "frontendId": "7",
@@ -424,6 +424,26 @@
           "path": "Leetcode/3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.java",
           "sha": "6381eb985cc855c09f461e6dc04a16c9328381a2",
           "lastSyncedAt": "2026-12-14T08:51:57.823Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3876",
+      "title": "Construct Uniform Parity Array II",
+      "slug": "construct-uniform-parity-array-ii",
+      "problemName": "3876-construct-uniform-parity-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-ii/",
+      "folderPath": "Leetcode/3876-construct-uniform-parity-array-ii/",
+      "readmePath": "Leetcode/3876-construct-uniform-parity-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3876-construct-uniform-parity-array-ii.java",
+          "path": "Leetcode/3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.java",
+          "sha": "21f7e94ab1ad8f471f3d98d04e1e6777ac096dad",
+          "lastSyncedAt": "2026-12-14T08:53:11.839Z"
         }
       ]
     }
