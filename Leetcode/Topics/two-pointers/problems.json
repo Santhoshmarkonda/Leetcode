@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:36:22.368Z",
+  "updatedAt": "2026-12-14T08:36:33.111Z",
   "problems": [
     {
       "frontendId": "11",
@@ -303,7 +303,7 @@
           "filename": "2938-separate-black-and-white-balls.java",
           "path": "Leetcode/2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
           "sha": "8f0d9b0b6a798daf2ae6fd5ff2db0be87dc0860e",
-          "lastSyncedAt": "2026-12-14T08:22:29.777Z"
+          "lastSyncedAt": "2026-12-14T08:36:33.111Z"
         }
       ]
     },
