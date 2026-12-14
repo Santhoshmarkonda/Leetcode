@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T10:16:46.708Z",
+  "updatedAt": "2026-12-14T10:20:45.100Z",
   "problems": [
     {
       "frontendId": "5",
@@ -304,6 +304,26 @@
           "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.java",
           "sha": "0774ae6e793d9978b99fc6b657876eda8b08e29e",
           "lastSyncedAt": "2026-12-14T10:02:27.161Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0392-is-subsequence.java",
+          "path": "0392-is-subsequence/0392-is-subsequence.java",
+          "sha": "47049ee0b5cc8d5c532d36fc9272df55da4734f9",
+          "lastSyncedAt": "2026-12-14T10:20:45.100Z"
         }
       ]
     },
