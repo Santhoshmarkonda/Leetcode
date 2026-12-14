@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T10:02:11.124Z",
+  "updatedAt": "2026-12-14T10:02:41.960Z",
   "problems": [
     {
       "frontendId": "22",
@@ -43,7 +43,7 @@
           "filename": "0032-longest-valid-parentheses.java",
           "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.java",
           "sha": "9b81faa165bcb1782761187b75fc0a915a0030ed",
-          "lastSyncedAt": "2026-12-14T09:47:22.515Z"
+          "lastSyncedAt": "2026-12-14T10:02:41.960Z"
         }
       ]
     },
