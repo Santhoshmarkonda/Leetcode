@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:58:18.885Z",
+  "updatedAt": "2026-12-14T07:58:41.918Z",
   "problems": [
     {
       "frontendId": "31",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0054-spiral-matrix/0054-spiral-matrix.java",
           "sha": "463ced179ecfb3a4f4e7e4b7bf75a5a2da29d75f",
           "lastSyncedAt": "2026-12-14T07:58:18.885Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "134",
+      "title": "Gas Station",
+      "slug": "gas-station",
+      "problemName": "0134-gas-station",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gas-station/",
+      "folderPath": "Leetcode/0134-gas-station/",
+      "readmePath": "Leetcode/0134-gas-station/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0134-gas-station.java",
+          "path": "Leetcode/0134-gas-station/0134-gas-station.java",
+          "sha": "1257bfb82636d7555856d9b454dfc99988b0497b",
+          "lastSyncedAt": "2026-12-14T07:58:41.918Z"
         }
       ]
     }
