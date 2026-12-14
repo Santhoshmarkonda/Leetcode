@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:00:58.929Z",
+  "updatedAt": "2026-12-14T08:01:45.637Z",
   "problems": [
     {
       "frontendId": "31",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0075-sort-colors/0075-sort-colors.java",
           "sha": "4d7efa6a6ac5a0d26ef227ff73621c526ab3a7a1",
           "lastSyncedAt": "2026-12-14T08:00:58.929Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "Leetcode/0088-merge-sorted-array/",
+      "readmePath": "Leetcode/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0088-merge-sorted-array.java",
+          "path": "Leetcode/0088-merge-sorted-array/0088-merge-sorted-array.java",
+          "sha": "a8ec19249935a124d3e134b81981b026ce39ea56",
+          "lastSyncedAt": "2026-12-14T08:01:45.637Z"
         }
       ]
     },
