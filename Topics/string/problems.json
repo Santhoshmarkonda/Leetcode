@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T07:28:26.334Z",
+  "updatedAt": "2026-12-14T07:29:53.891Z",
   "problems": [
     {
       "frontendId": "49",
@@ -224,6 +224,26 @@
           "path": "2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
           "sha": "1333761bc1d440562fb8b2781bd3ed3888b13eac",
           "lastSyncedAt": "2026-12-14T07:24:52.837Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2938",
+      "title": "Separate Black and White Balls",
+      "slug": "separate-black-and-white-balls",
+      "problemName": "2938-separate-black-and-white-balls",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/separate-black-and-white-balls/",
+      "folderPath": "2938-separate-black-and-white-balls/",
+      "readmePath": "2938-separate-black-and-white-balls/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2938-separate-black-and-white-balls.java",
+          "path": "2938-separate-black-and-white-balls/2938-separate-black-and-white-balls.java",
+          "sha": "8f0d9b0b6a798daf2ae6fd5ff2db0be87dc0860e",
+          "lastSyncedAt": "2026-12-14T07:29:53.891Z"
         }
       ]
     },
