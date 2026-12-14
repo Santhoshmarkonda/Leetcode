@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T10:05:19.644Z",
+  "updatedAt": "2026-12-14T10:05:45.982Z",
   "problems": [
     {
       "frontendId": "7",
@@ -224,6 +224,26 @@
           "path": "3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "627e13e72f8a7fe0be82e8e189d418fd433b9a04",
           "lastSyncedAt": "2026-12-14T09:54:00.500Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3524",
+      "title": "Find X Value of Array I",
+      "slug": "find-x-value-of-array-i",
+      "problemName": "3524-find-x-value-of-array-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-value-of-array-i/",
+      "folderPath": "3524-find-x-value-of-array-i/",
+      "readmePath": "3524-find-x-value-of-array-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3524-find-x-value-of-array-i.java",
+          "path": "3524-find-x-value-of-array-i/3524-find-x-value-of-array-i.java",
+          "sha": "2b0e7b71909558e9d0d2b191b447f77a2d711a4c",
+          "lastSyncedAt": "2026-12-14T10:05:45.982Z"
         }
       ]
     },
