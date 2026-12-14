@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:43:52.103Z",
+  "updatedAt": "2026-12-14T08:44:07.161Z",
   "problems": [
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "Leetcode/0020-valid-parentheses/",
+      "readmePath": "Leetcode/0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0020-valid-parentheses.java",
+          "path": "Leetcode/0020-valid-parentheses/0020-valid-parentheses.java",
+          "sha": "a6daceac2984474edb7f443028d7707518e6c1bf",
+          "lastSyncedAt": "2026-12-14T08:44:07.161Z"
+        }
+      ]
+    },
     {
       "frontendId": "22",
       "title": "Generate Parentheses",
