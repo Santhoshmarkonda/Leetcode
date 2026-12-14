@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T07:24:24.558Z",
+  "updatedAt": "2026-12-14T07:24:52.837Z",
   "problems": [
     {
       "frontendId": "424",
@@ -44,6 +44,26 @@
           "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.js",
           "sha": "5f8076fe690693e9c35b993471b4648518cdfe27",
           "lastSyncedAt": "2026-12-14T07:24:13.189Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2269",
+      "title": "Find the K-Beauty of a Number",
+      "slug": "find-the-k-beauty-of-a-number",
+      "problemName": "2269-find-the-k-beauty-of-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-beauty-of-a-number/",
+      "folderPath": "2269-find-the-k-beauty-of-a-number/",
+      "readmePath": "2269-find-the-k-beauty-of-a-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2269-find-the-k-beauty-of-a-number.java",
+          "path": "2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
+          "sha": "1333761bc1d440562fb8b2781bd3ed3888b13eac",
+          "lastSyncedAt": "2026-12-14T07:24:52.837Z"
         }
       ]
     }
