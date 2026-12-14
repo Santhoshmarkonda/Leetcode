@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T10:12:02.718Z",
+  "updatedAt": "2026-12-14T10:12:35.038Z",
   "problems": [
     {
       "frontendId": "5",
@@ -984,6 +984,26 @@
           "path": "3775-reverse-words-with-same-vowel-count/3775-reverse-words-with-same-vowel-count.java",
           "sha": "0736270f8788a57909296fa6cdaf20ffc3b993da",
           "lastSyncedAt": "2026-12-14T09:58:16.679Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3794",
+      "title": "Reverse String Prefix",
+      "slug": "reverse-string-prefix",
+      "problemName": "3794-reverse-string-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string-prefix/",
+      "folderPath": "3794-reverse-string-prefix/",
+      "readmePath": "3794-reverse-string-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3794-reverse-string-prefix.java",
+          "path": "3794-reverse-string-prefix/3794-reverse-string-prefix.java",
+          "sha": "976a13f19aa0b17f1924673cef33388c7bcc9e83",
+          "lastSyncedAt": "2026-12-14T10:12:35.038Z"
         }
       ]
     },
