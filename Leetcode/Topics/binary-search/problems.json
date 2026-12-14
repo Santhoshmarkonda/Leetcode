@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T09:15:05.174Z",
+  "updatedAt": "2026-12-14T09:15:14.999Z",
   "problems": [
     {
       "frontendId": "4",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
           "sha": "5def0d59f616ebb71b31ebbbaa79e112d62abfc0",
           "lastSyncedAt": "2026-12-14T09:14:12.377Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "problemName": "0153-find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "folderPath": "Leetcode/0153-find-minimum-in-rotated-sorted-array/",
+      "readmePath": "Leetcode/0153-find-minimum-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0153-find-minimum-in-rotated-sorted-array.java",
+          "path": "Leetcode/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
+          "sha": "b2568304bcd2c2c0681b44650a8c24c185d75f63",
+          "lastSyncedAt": "2026-12-14T09:15:14.999Z"
         }
       ]
     },
