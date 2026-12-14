@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T09:05:45.122Z",
+  "updatedAt": "2026-12-14T09:12:48.157Z",
   "problems": [
     {
       "frontendId": "20",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
           "lastSyncedAt": "2026-12-14T08:43:35.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "Leetcode/0143-reorder-list/",
+      "readmePath": "Leetcode/0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0143-reorder-list.java",
+          "path": "Leetcode/0143-reorder-list/0143-reorder-list.java",
+          "sha": "b060fe677e95323d75cf39bf5c7e698dd871a69c",
+          "lastSyncedAt": "2026-12-14T09:12:48.157Z"
         }
       ]
     },
