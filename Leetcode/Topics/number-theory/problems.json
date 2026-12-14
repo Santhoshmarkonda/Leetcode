@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-14T09:07:15.449Z",
+  "updatedAt": "2026-12-14T09:18:14.718Z",
   "problems": [
     {
       "frontendId": "204",
@@ -44,6 +44,26 @@
           "path": "Leetcode/3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.java",
           "sha": "3d4305fee6941590f3a5bdab27e543af8c7fc610",
           "lastSyncedAt": "2026-12-14T08:57:57.543Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3312",
+      "title": "Sorted GCD Pair Queries",
+      "slug": "sorted-gcd-pair-queries",
+      "problemName": "3312-sorted-gcd-pair-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sorted-gcd-pair-queries/",
+      "folderPath": "Leetcode/3312-sorted-gcd-pair-queries/",
+      "readmePath": "Leetcode/3312-sorted-gcd-pair-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3312-sorted-gcd-pair-queries.java",
+          "path": "Leetcode/3312-sorted-gcd-pair-queries/3312-sorted-gcd-pair-queries.java",
+          "sha": "29cfd9b414445ce80d20bb17e48079594705dfea",
+          "lastSyncedAt": "2026-12-14T09:18:14.718Z"
         }
       ]
     },
