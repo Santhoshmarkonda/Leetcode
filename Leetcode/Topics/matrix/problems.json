@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-14T08:33:27.872Z",
+  "updatedAt": "2026-12-14T08:44:29.285Z",
   "problems": [
     {
       "frontendId": "37",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0054-spiral-matrix/0054-spiral-matrix.java",
           "sha": "463ced179ecfb3a4f4e7e4b7bf75a5a2da29d75f",
           "lastSyncedAt": "2026-12-14T08:28:57.228Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2267",
+      "title": " Check if There Is a Valid Parentheses String Path",
+      "slug": "check-if-there-is-a-valid-parentheses-string-path",
+      "problemName": "2267-check-if-there-is-a-valid-parentheses-string-path",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/",
+      "folderPath": "Leetcode/2267-check-if-there-is-a-valid-parentheses-string-path/",
+      "readmePath": "Leetcode/2267-check-if-there-is-a-valid-parentheses-string-path/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2267-check-if-there-is-a-valid-parentheses-string-path.java",
+          "path": "Leetcode/2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.java",
+          "sha": "d6855e86f55ea538209c132e8f7ab2204777467c",
+          "lastSyncedAt": "2026-12-14T08:44:29.285Z"
         }
       ]
     }
