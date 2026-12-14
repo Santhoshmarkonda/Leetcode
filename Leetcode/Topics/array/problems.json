@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:10:07.789Z",
+  "updatedAt": "2026-12-14T09:10:51.089Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "Leetcode/0455-assign-cookies/0455-assign-cookies.java",
           "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
           "lastSyncedAt": "2026-12-14T08:29:16.276Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "486",
+      "title": "Predict the Winner",
+      "slug": "predict-the-winner",
+      "problemName": "0486-predict-the-winner",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/predict-the-winner/",
+      "folderPath": "Leetcode/0486-predict-the-winner/",
+      "readmePath": "Leetcode/0486-predict-the-winner/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0486-predict-the-winner.java",
+          "path": "Leetcode/0486-predict-the-winner/0486-predict-the-winner.java",
+          "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
+          "lastSyncedAt": "2026-12-14T09:10:51.089Z"
         }
       ]
     },
