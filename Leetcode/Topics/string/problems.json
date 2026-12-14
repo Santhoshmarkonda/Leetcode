@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:44:55.699Z",
+  "updatedAt": "2026-12-14T08:45:05.839Z",
   "problems": [
     {
       "frontendId": "20",
@@ -444,6 +444,26 @@
           "path": "Leetcode/1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "e368349ef75ab1f28a57078b3143a866280c2d5f",
           "lastSyncedAt": "2026-12-14T08:42:07.367Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1807",
+      "title": "Evaluate the Bracket Pairs of a String",
+      "slug": "evaluate-the-bracket-pairs-of-a-string",
+      "problemName": "1807-evaluate-the-bracket-pairs-of-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/",
+      "folderPath": "Leetcode/1807-evaluate-the-bracket-pairs-of-a-string/",
+      "readmePath": "Leetcode/1807-evaluate-the-bracket-pairs-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1807-evaluate-the-bracket-pairs-of-a-string.java",
+          "path": "Leetcode/1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.java",
+          "sha": "76ee87d1542a18759c30f3b1fdfabd55f901fcf1",
+          "lastSyncedAt": "2026-12-14T08:45:05.839Z"
         }
       ]
     },
