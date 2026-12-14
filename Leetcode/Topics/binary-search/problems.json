@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T09:14:56.561Z",
+  "updatedAt": "2026-12-14T09:15:05.174Z",
   "problems": [
     {
       "frontendId": "4",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.java",
           "sha": "30c1cc61f4caeb4ef86b50e42b1f44b498d39975",
           "lastSyncedAt": "2026-12-14T09:09:43.536Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "875",
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "problemName": "0875-koko-eating-bananas",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+      "folderPath": "Leetcode/0875-koko-eating-bananas/",
+      "readmePath": "Leetcode/0875-koko-eating-bananas/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0875-koko-eating-bananas.java",
+          "path": "Leetcode/0875-koko-eating-bananas/0875-koko-eating-bananas.java",
+          "sha": "10efb3b0560dd4c6d033a0809334306c7e005b34",
+          "lastSyncedAt": "2026-12-14T09:15:05.174Z"
         }
       ]
     },
