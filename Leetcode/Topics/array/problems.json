@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:19:14.137Z",
+  "updatedAt": "2026-12-14T08:19:30.187Z",
   "problems": [
     {
       "frontendId": "11",
@@ -404,6 +404,26 @@
           "path": "Leetcode/1512-number-of-good-pairs/1512-number-of-good-pairs.java",
           "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
           "lastSyncedAt": "2026-12-14T08:03:58.035Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2176",
+      "title": "Count Equal and Divisible Pairs in an Array",
+      "slug": "count-equal-and-divisible-pairs-in-an-array",
+      "problemName": "2176-count-equal-and-divisible-pairs-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/",
+      "folderPath": "Leetcode/2176-count-equal-and-divisible-pairs-in-an-array/",
+      "readmePath": "Leetcode/2176-count-equal-and-divisible-pairs-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2176-count-equal-and-divisible-pairs-in-an-array.java",
+          "path": "Leetcode/2176-count-equal-and-divisible-pairs-in-an-array/2176-count-equal-and-divisible-pairs-in-an-array.java",
+          "sha": "e02e58bfa1c1585490393b3d378802528ba01833",
+          "lastSyncedAt": "2026-12-14T08:19:30.187Z"
         }
       ]
     },
