@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T10:14:06.949Z",
+  "updatedAt": "2026-12-14T10:17:05.103Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.java",
           "sha": "e79e6caeaa8fb1221e64f287de2061de8765be63",
           "lastSyncedAt": "2026-12-14T09:53:30.910Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "problemName": "0058-length-of-last-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+      "folderPath": "0058-length-of-last-word/",
+      "readmePath": "0058-length-of-last-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0058-length-of-last-word.java",
+          "path": "0058-length-of-last-word/0058-length-of-last-word.java",
+          "sha": "4e57f94a303444a1cd6c9c8a05f73b403afa441f",
+          "lastSyncedAt": "2026-12-14T10:17:05.103Z"
         }
       ]
     },
