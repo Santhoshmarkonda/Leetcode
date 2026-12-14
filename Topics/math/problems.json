@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T10:26:42.646Z",
+  "updatedAt": "2026-12-14T10:27:03.896Z",
   "problems": [
     {
       "frontendId": "2",
@@ -664,6 +664,26 @@
           "path": "2485-find-the-pivot-integer/2485-find-the-pivot-integer.java",
           "sha": "329d9af519f41a4f0a943476dea450ee597c85d1",
           "lastSyncedAt": "2026-12-14T09:57:47.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3014",
+      "title": "Minimum Number of Pushes to Type Word I",
+      "slug": "minimum-number-of-pushes-to-type-word-i",
+      "problemName": "3014-minimum-number-of-pushes-to-type-word-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/",
+      "folderPath": "3014-minimum-number-of-pushes-to-type-word-i/",
+      "readmePath": "3014-minimum-number-of-pushes-to-type-word-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3014-minimum-number-of-pushes-to-type-word-i.java",
+          "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.java",
+          "sha": "a23d9a23c4c7d6bb04329e3d25231fe4b0ad51a0",
+          "lastSyncedAt": "2026-12-14T10:27:03.896Z"
         }
       ]
     },
