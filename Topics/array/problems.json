@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T11:44:17.073Z",
+  "updatedAt": "2026-12-14T11:44:24.743Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0088-merge-sorted-array.java",
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.java",
           "sha": "a8ec19249935a124d3e134b81981b026ce39ea56",
-          "lastSyncedAt": "2026-12-14T11:33:35.994Z"
+          "lastSyncedAt": "2026-12-14T11:44:24.743Z"
         }
       ]
     },
