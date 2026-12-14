@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-14T10:13:41.589Z",
+  "updatedAt": "2026-12-14T10:23:54.920Z",
   "problems": [
     {
       "frontendId": "204",
@@ -64,6 +64,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "cefe7e8ee363995ba70f7183813da8cb78bd56ef",
           "lastSyncedAt": "2026-12-14T10:00:19.354Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3345",
+      "title": "Smallest Divisible Digit Product I",
+      "slug": "smallest-divisible-digit-product-i",
+      "problemName": "3345-smallest-divisible-digit-product-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-divisible-digit-product-i/",
+      "folderPath": "3345-smallest-divisible-digit-product-i/",
+      "readmePath": "3345-smallest-divisible-digit-product-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3345-smallest-divisible-digit-product-i.java",
+          "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.java",
+          "sha": "a3e22a1a935b022227e8ae4b7b78d17242dbbf0f",
+          "lastSyncedAt": "2026-12-14T10:23:54.920Z"
         }
       ]
     },
