@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-14T08:59:13.729Z",
+  "updatedAt": "2026-12-14T08:59:36.461Z",
   "problems": [
     {
       "frontendId": "2",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0002-add-two-numbers/0002-add-two-numbers.java",
           "sha": "5b6af22fd6f003fb59ee15f76b7cd7a5b65b9adc",
           "lastSyncedAt": "2026-12-14T08:59:13.729Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "Leetcode/0021-merge-two-sorted-lists/",
+      "readmePath": "Leetcode/0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0021-merge-two-sorted-lists.java",
+          "path": "Leetcode/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
+          "sha": "c62e2cb369d29d79e39c9cbf8d1c63dc001ed80b",
+          "lastSyncedAt": "2026-12-14T08:59:36.461Z"
         }
       ]
     },
