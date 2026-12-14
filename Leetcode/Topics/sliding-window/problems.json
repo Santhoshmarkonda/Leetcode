@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T08:32:30.949Z",
+  "updatedAt": "2026-12-14T08:32:37.785Z",
   "problems": [
     {
       "frontendId": "424",
@@ -123,7 +123,7 @@
           "filename": "1876-substrings-of-size-three-with-distinct-characters.java",
           "path": "Leetcode/1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "0e258f3ec7a9e57be315e912b34f44cb8f829b2e",
-          "lastSyncedAt": "2026-12-14T08:04:35.822Z"
+          "lastSyncedAt": "2026-12-14T08:32:37.785Z"
         }
       ]
     },
