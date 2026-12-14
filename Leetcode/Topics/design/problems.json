@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-14T08:27:41.354Z",
+  "updatedAt": "2026-12-14T08:29:28.564Z",
   "problems": [
     {
       "frontendId": "225",
@@ -43,7 +43,7 @@
           "filename": "0232-implement-queue-using-stacks.java",
           "path": "Leetcode/0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "9dba959144215cf735135d9f04de87ef919041aa",
-          "lastSyncedAt": "2026-12-14T08:27:30.602Z"
+          "lastSyncedAt": "2026-12-14T08:29:28.564Z"
         }
       ]
     }
