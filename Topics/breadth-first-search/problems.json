@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-14T10:10:53.982Z",
+  "updatedAt": "2026-12-14T10:24:05.668Z",
   "problems": [
     {
       "frontendId": "301",
@@ -44,6 +44,26 @@
           "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.java",
           "sha": "5276744aa403a6799c9234bf32c81f1c0571b0ef",
           "lastSyncedAt": "2026-12-14T10:04:07.115Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3310",
+      "title": "Remove Methods From Project",
+      "slug": "remove-methods-from-project",
+      "problemName": "3310-remove-methods-from-project",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-methods-from-project/",
+      "folderPath": "3310-remove-methods-from-project/",
+      "readmePath": "3310-remove-methods-from-project/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3310-remove-methods-from-project.java",
+          "path": "3310-remove-methods-from-project/3310-remove-methods-from-project.java",
+          "sha": "7f818ece73fa34d1517bcc80b68f140f3ad52ed7",
+          "lastSyncedAt": "2026-12-14T10:24:05.668Z"
         }
       ]
     },
