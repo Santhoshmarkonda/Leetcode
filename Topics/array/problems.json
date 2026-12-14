@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T11:52:44.740Z",
+  "updatedAt": "2026-12-14T11:52:54.649Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2003,7 +2003,7 @@
           "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
           "path": "2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
           "sha": "e9845c81d71afad5c2388bcf777e0c32e150af06",
-          "lastSyncedAt": "2026-12-14T11:11:44.863Z"
+          "lastSyncedAt": "2026-12-14T11:52:54.649Z"
         }
       ]
     },
