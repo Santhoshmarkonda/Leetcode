@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:59:13.729Z",
+  "updatedAt": "2026-12-14T09:00:13.328Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0013-roman-to-integer/0013-roman-to-integer.java",
           "sha": "4fb117ae0711ccf4e48438fd2f928d3e2f3e7de7",
           "lastSyncedAt": "2026-12-14T08:50:07.224Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "Leetcode/0066-plus-one/",
+      "readmePath": "Leetcode/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0066-plus-one.js",
+          "path": "Leetcode/0066-plus-one/0066-plus-one.js",
+          "sha": "bf33418e8d1c4687d5b8ebaa0c9c60a33a49dbff",
+          "lastSyncedAt": "2026-12-14T09:00:13.328Z"
         }
       ]
     },
