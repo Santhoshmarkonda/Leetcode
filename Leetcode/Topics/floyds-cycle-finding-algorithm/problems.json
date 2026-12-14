@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "floyds-cycle-finding-algorithm",
+    "name": "Floyd's Cycle Finding Algorithm",
+    "tagId": "122033"
+  },
+  "updatedAt": "2026-12-14T09:12:21.418Z",
+  "problems": [
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "Leetcode/0287-find-the-duplicate-number/",
+      "readmePath": "Leetcode/0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0287-find-the-duplicate-number.java",
+          "path": "Leetcode/0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
+          "sha": "9d02ff6cd77cfa05740e9da406ed28269d64898e",
+          "lastSyncedAt": "2026-12-14T09:12:21.418Z"
+        }
+      ]
+    }
+  ]
+}
