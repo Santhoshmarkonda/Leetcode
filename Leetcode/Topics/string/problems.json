@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:41:35.084Z",
+  "updatedAt": "2026-12-14T08:41:51.065Z",
   "problems": [
     {
       "frontendId": "49",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
           "sha": "de5180b446489fb86aac4ce98dfe4977fcb08220",
           "lastSyncedAt": "2026-12-14T08:40:07.839Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "Leetcode/0856-score-of-parentheses/",
+      "readmePath": "Leetcode/0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0856-score-of-parentheses.java",
+          "path": "Leetcode/0856-score-of-parentheses/0856-score-of-parentheses.java",
+          "sha": "933feb7a3d11758fc82983673e6e07fd9f95f3fb",
+          "lastSyncedAt": "2026-12-14T08:41:51.065Z"
         }
       ]
     },
