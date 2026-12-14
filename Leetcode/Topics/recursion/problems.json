@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-14T08:59:36.461Z",
+  "updatedAt": "2026-12-14T09:03:38.562Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
           "sha": "c62e2cb369d29d79e39c9cbf8d1c63dc001ed80b",
           "lastSyncedAt": "2026-12-14T08:59:36.461Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "problemName": "0394-decode-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-string/",
+      "folderPath": "Leetcode/0394-decode-string/",
+      "readmePath": "Leetcode/0394-decode-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0394-decode-string.java",
+          "path": "Leetcode/0394-decode-string/0394-decode-string.java",
+          "sha": "3ca264969895b5ddbbb23d7bff7aae284c281390",
+          "lastSyncedAt": "2026-12-14T09:03:38.562Z"
         }
       ]
     },
