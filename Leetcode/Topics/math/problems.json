@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:11:25.813Z",
+  "updatedAt": "2026-12-14T09:13:03.211Z",
   "problems": [
     {
       "frontendId": "2",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "7f41e22e5b895c8d58b4dfa3330c5549a8c6ed4e",
           "lastSyncedAt": "2026-12-14T09:01:53.174Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "Leetcode/0202-happy-number/",
+      "readmePath": "Leetcode/0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0202-happy-number.java",
+          "path": "Leetcode/0202-happy-number/0202-happy-number.java",
+          "sha": "b56829574b80cc4863bf153aae2e82447365d506",
+          "lastSyncedAt": "2026-12-14T09:13:03.211Z"
         }
       ]
     },
