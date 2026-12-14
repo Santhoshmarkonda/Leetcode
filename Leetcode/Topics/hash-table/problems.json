@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T09:07:33.578Z",
+  "updatedAt": "2026-12-14T09:07:46.474Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "Leetcode/0525-contiguous-array/0525-contiguous-array.java",
           "sha": "4e62eb5a19a5782857378674ce1a779414e77893",
           "lastSyncedAt": "2026-12-14T08:37:20.423Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "Leetcode/0567-permutation-in-string/",
+      "readmePath": "Leetcode/0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0567-permutation-in-string.java",
+          "path": "Leetcode/0567-permutation-in-string/0567-permutation-in-string.java",
+          "sha": "77e2a027fc823cfe0aa930e4d4f832ed28af9295",
+          "lastSyncedAt": "2026-12-14T09:07:46.474Z"
         }
       ]
     },
