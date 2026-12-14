@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:52:33.136Z",
+  "updatedAt": "2026-12-14T08:55:41.252Z",
   "problems": [
     {
       "frontendId": "5",
@@ -304,6 +304,26 @@
           "path": "Leetcode/1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.java",
           "sha": "bc37a8d041c21907cc8e0887e1afcedc0844caf0",
           "lastSyncedAt": "2026-12-14T08:49:18.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "Leetcode/1872-stone-game-viii/",
+      "readmePath": "Leetcode/1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1872-stone-game-viii.java",
+          "path": "Leetcode/1872-stone-game-viii/1872-stone-game-viii.java",
+          "sha": "e3be03d5273ca8212aade18c4d3973b0a982e697",
+          "lastSyncedAt": "2026-12-14T08:55:41.252Z"
         }
       ]
     },
