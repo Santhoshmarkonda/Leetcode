@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T11:17:48.599Z",
+  "updatedAt": "2026-12-14T11:17:59.335Z",
   "problems": [
     {
       "frontendId": "1",
@@ -703,7 +703,7 @@
           "filename": "0416-partition-equal-subset-sum.java",
           "path": "0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java",
           "sha": "5a39c44bbedcda6f48dd997641b3e0b7bb221cb6",
-          "lastSyncedAt": "2026-12-14T10:05:30.479Z"
+          "lastSyncedAt": "2026-12-14T11:17:59.335Z"
         }
       ]
     },
