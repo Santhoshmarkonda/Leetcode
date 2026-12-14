@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:19:36.253Z",
+  "updatedAt": "2026-12-14T08:19:47.921Z",
   "problems": [
     {
       "frontendId": "11",
@@ -424,6 +424,26 @@
           "path": "Leetcode/1534-count-good-triplets/1534-count-good-triplets.java",
           "sha": "90e35ca66111fd1fda22da9d8845883d8344b425",
           "lastSyncedAt": "2026-12-14T08:19:36.253Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2114",
+      "title": "Maximum Number of Words Found in Sentences",
+      "slug": "maximum-number-of-words-found-in-sentences",
+      "problemName": "2114-maximum-number-of-words-found-in-sentences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/",
+      "folderPath": "Leetcode/2114-maximum-number-of-words-found-in-sentences/",
+      "readmePath": "Leetcode/2114-maximum-number-of-words-found-in-sentences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2114-maximum-number-of-words-found-in-sentences.java",
+          "path": "Leetcode/2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.java",
+          "sha": "09a60e99d94f01e3541f6c1ecebb8470be486724",
+          "lastSyncedAt": "2026-12-14T08:19:47.921Z"
         }
       ]
     },
