@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:33:50.438Z",
+  "updatedAt": "2026-12-14T07:33:59.440Z",
   "problems": [
     {
       "frontendId": "11",
@@ -264,6 +264,26 @@
           "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
           "sha": "78607a851e51ae00bf0f2c54bac1c9cb63060791",
           "lastSyncedAt": "2026-12-14T07:31:22.407Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2108",
+      "title": "Find First Palindromic String in the Array",
+      "slug": "find-first-palindromic-string-in-the-array",
+      "problemName": "2108-find-first-palindromic-string-in-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-first-palindromic-string-in-the-array/",
+      "folderPath": "2108-find-first-palindromic-string-in-the-array/",
+      "readmePath": "2108-find-first-palindromic-string-in-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2108-find-first-palindromic-string-in-the-array.java",
+          "path": "2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.java",
+          "sha": "ffaa727e1758ef3a07e217ed0b45dec1652711d8",
+          "lastSyncedAt": "2026-12-14T07:33:59.440Z"
         }
       ]
     },
