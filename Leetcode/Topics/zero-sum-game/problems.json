@@ -5,7 +5,7 @@
     "name": "Zero-Sum Game",
     "tagId": "122082"
   },
-  "updatedAt": "2026-12-14T08:55:41.252Z",
+  "updatedAt": "2026-12-14T09:02:03.919Z",
   "problems": [
     {
       "frontendId": "1872",
@@ -24,6 +24,26 @@
           "path": "Leetcode/1872-stone-game-viii/1872-stone-game-viii.java",
           "sha": "e3be03d5273ca8212aade18c4d3973b0a982e697",
           "lastSyncedAt": "2026-12-14T08:55:41.252Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2029",
+      "title": "Stone Game IX",
+      "slug": "stone-game-ix",
+      "problemName": "2029-stone-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ix/",
+      "folderPath": "Leetcode/2029-stone-game-ix/",
+      "readmePath": "Leetcode/2029-stone-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2029-stone-game-ix.java",
+          "path": "Leetcode/2029-stone-game-ix/2029-stone-game-ix.java",
+          "sha": "512700272385c08d317ff96e05631919f6407e9b",
+          "lastSyncedAt": "2026-12-14T09:02:03.919Z"
         }
       ]
     }
