@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T11:48:35.486Z",
+  "updatedAt": "2026-12-14T11:49:18.811Z",
   "problems": [
     {
       "frontendId": "2",
@@ -103,7 +103,7 @@
           "filename": "0067-add-binary.java",
           "path": "0067-add-binary/0067-add-binary.java",
           "sha": "5314781de3f4451169268fca6f204b8901400f98",
-          "lastSyncedAt": "2026-12-14T11:37:40.221Z"
+          "lastSyncedAt": "2026-12-14T11:49:18.811Z"
         }
       ]
     },
