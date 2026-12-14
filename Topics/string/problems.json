@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T10:19:33.788Z",
+  "updatedAt": "2026-12-14T10:19:47.025Z",
   "problems": [
     {
       "frontendId": "5",
@@ -344,6 +344,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.js",
           "sha": "39f19264ab45d61616f55383eaf01712168158ac",
           "lastSyncedAt": "2026-12-14T10:14:06.949Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "problemName": "0394-decode-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-string/",
+      "folderPath": "0394-decode-string/",
+      "readmePath": "0394-decode-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0394-decode-string.java",
+          "path": "0394-decode-string/0394-decode-string.java",
+          "sha": "3ca264969895b5ddbbb23d7bff7aae284c281390",
+          "lastSyncedAt": "2026-12-14T10:19:47.025Z"
         }
       ]
     },
