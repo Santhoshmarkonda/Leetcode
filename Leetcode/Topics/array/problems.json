@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:23:11.917Z",
+  "updatedAt": "2026-12-14T08:23:23.893Z",
   "problems": [
     {
       "frontendId": "11",
@@ -284,6 +284,26 @@
           "path": "Leetcode/0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "d682daf2a4fa13646852c820966826bea6855aa5",
           "lastSyncedAt": "2026-12-14T08:02:45.844Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "525",
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "problemName": "0525-contiguous-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/contiguous-array/",
+      "folderPath": "Leetcode/0525-contiguous-array/",
+      "readmePath": "Leetcode/0525-contiguous-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0525-contiguous-array.java",
+          "path": "Leetcode/0525-contiguous-array/0525-contiguous-array.java",
+          "sha": "4e62eb5a19a5782857378674ce1a779414e77893",
+          "lastSyncedAt": "2026-12-14T08:23:23.893Z"
         }
       ]
     },
