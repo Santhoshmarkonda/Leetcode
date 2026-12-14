@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-14T09:02:31.588Z",
+  "updatedAt": "2026-12-14T09:02:45.093Z",
   "problems": [
     {
       "frontendId": "67",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0136-single-number/0136-single-number.java",
           "sha": "3080683c883c643a1e54434328fdac625761d0a9",
           "lastSyncedAt": "2026-12-14T08:30:51.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "338",
+      "title": "Counting Bits",
+      "slug": "counting-bits",
+      "problemName": "0338-counting-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/counting-bits/",
+      "folderPath": "Leetcode/0338-counting-bits/",
+      "readmePath": "Leetcode/0338-counting-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0338-counting-bits.java",
+          "path": "Leetcode/0338-counting-bits/0338-counting-bits.java",
+          "sha": "020f247d2d0bb683ca500879325d53ce28ea2c7d",
+          "lastSyncedAt": "2026-12-14T09:02:45.093Z"
         }
       ]
     },
