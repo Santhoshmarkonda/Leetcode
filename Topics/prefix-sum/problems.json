@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T11:37:23.937Z",
+  "updatedAt": "2026-12-14T11:37:53.213Z",
   "problems": [
     {
       "frontendId": "238",
@@ -263,7 +263,7 @@
           "filename": "1991-find-the-middle-index-in-array.java",
           "path": "1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.java",
           "sha": "05c3ff45a935624efcc5fb170820e2c68ce19482",
-          "lastSyncedAt": "2026-12-14T11:08:25.167Z"
+          "lastSyncedAt": "2026-12-14T11:37:53.213Z"
         }
       ]
     },
