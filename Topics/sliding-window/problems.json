@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T11:36:04.691Z",
+  "updatedAt": "2026-12-14T11:40:24.569Z",
   "problems": [
     {
       "frontendId": "219",
@@ -203,7 +203,7 @@
           "filename": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java",
           "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java",
           "sha": "7fbfc527b97dc30797e0a5384481db46da85d102",
-          "lastSyncedAt": "2026-12-14T11:10:58.778Z"
+          "lastSyncedAt": "2026-12-14T11:40:24.569Z"
         }
       ]
     },
