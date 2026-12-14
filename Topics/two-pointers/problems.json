@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:26:48.342Z",
+  "updatedAt": "2026-12-14T07:29:37.138Z",
   "problems": [
     {
       "frontendId": "11",
@@ -184,6 +184,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "f36bfa545fa8b20f2e856d256314a42a066aff9b",
           "lastSyncedAt": "2026-12-14T07:25:42.622Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2396",
+      "title": "Strictly Palindromic Number",
+      "slug": "strictly-palindromic-number",
+      "problemName": "2396-strictly-palindromic-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/strictly-palindromic-number/",
+      "folderPath": "2396-strictly-palindromic-number/",
+      "readmePath": "2396-strictly-palindromic-number/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2396-strictly-palindromic-number.js",
+          "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.js",
+          "sha": "6d5f5398c320c5a43857042e1be00fe589509407",
+          "lastSyncedAt": "2026-12-14T07:29:37.138Z"
         }
       ]
     }
