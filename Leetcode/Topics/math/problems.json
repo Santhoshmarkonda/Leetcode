@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T09:01:04.020Z",
+  "updatedAt": "2026-12-14T09:01:25.858Z",
   "problems": [
     {
       "frontendId": "2",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0204-count-primes/0204-count-primes.js",
           "sha": "aa69f3c9895f6e1aac7a746dce159b54def053b0",
           "lastSyncedAt": "2026-12-14T08:56:51.183Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "227",
+      "title": "Basic Calculator II",
+      "slug": "basic-calculator-ii",
+      "problemName": "0227-basic-calculator-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/basic-calculator-ii/",
+      "folderPath": "Leetcode/0227-basic-calculator-ii/",
+      "readmePath": "Leetcode/0227-basic-calculator-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0227-basic-calculator-ii.java",
+          "path": "Leetcode/0227-basic-calculator-ii/0227-basic-calculator-ii.java",
+          "sha": "1b7d18297fc3262454ad50857f86a880212ad4d0",
+          "lastSyncedAt": "2026-12-14T09:01:25.858Z"
         }
       ]
     },
