@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T07:20:42.451Z",
+  "updatedAt": "2026-12-14T07:20:52.596Z",
   "problems": [
     {
       "frontendId": "455",
@@ -24,6 +24,26 @@
           "path": "0455-assign-cookies/0455-assign-cookies.java",
           "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
           "lastSyncedAt": "2026-12-14T07:19:52.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1460",
+      "title": "Make Two Arrays Equal by Reversing Subarrays",
+      "slug": "make-two-arrays-equal-by-reversing-subarrays",
+      "problemName": "1460-make-two-arrays-equal-by-reversing-subarrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/",
+      "folderPath": "1460-make-two-arrays-equal-by-reversing-subarrays/",
+      "readmePath": "1460-make-two-arrays-equal-by-reversing-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1460-make-two-arrays-equal-by-reversing-subarrays.java",
+          "path": "1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
+          "sha": "6bf7d84abe06d3d0c657de0aadee394ff94da264",
+          "lastSyncedAt": "2026-12-14T07:20:52.596Z"
         }
       ]
     },
