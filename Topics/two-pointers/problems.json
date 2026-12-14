@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T11:36:20.352Z",
+  "updatedAt": "2026-12-14T11:38:37.702Z",
   "problems": [
     {
       "frontendId": "5",
@@ -883,7 +883,7 @@
           "filename": "2396-strictly-palindromic-number.js",
           "path": "2396-strictly-palindromic-number/2396-strictly-palindromic-number.js",
           "sha": "6d5f5398c320c5a43857042e1be00fe589509407",
-          "lastSyncedAt": "2026-12-14T11:09:07.876Z"
+          "lastSyncedAt": "2026-12-14T11:38:37.702Z"
         }
       ]
     },
