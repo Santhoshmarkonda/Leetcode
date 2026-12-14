@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-14T08:50:53.602Z",
+  "updatedAt": "2026-12-14T08:58:19.364Z",
   "problems": [
     {
       "frontendId": "4",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.java",
           "sha": "c13e16154b118dcb6e35571d11d674c857d015e8",
           "lastSyncedAt": "2026-12-14T08:50:53.602Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "Leetcode/0148-sort-list/",
+      "readmePath": "Leetcode/0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0148-sort-list.java",
+          "path": "Leetcode/0148-sort-list/0148-sort-list.java",
+          "sha": "9c85cbe18ca572647e801adf1dd368140dd75a45",
+          "lastSyncedAt": "2026-12-14T08:58:19.364Z"
         }
       ]
     },
