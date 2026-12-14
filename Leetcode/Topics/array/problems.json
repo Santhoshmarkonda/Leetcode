@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:44:29.285Z",
+  "updatedAt": "2026-12-14T08:45:05.839Z",
   "problems": [
     {
       "frontendId": "11",
@@ -724,6 +724,26 @@
           "path": "Leetcode/1732-find-the-highest-altitude/1732-find-the-highest-altitude.java",
           "sha": "f20e5d1fe2560626ff4bd03a8ee6ab6468b7ef15",
           "lastSyncedAt": "2026-12-14T08:35:55.013Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1807",
+      "title": "Evaluate the Bracket Pairs of a String",
+      "slug": "evaluate-the-bracket-pairs-of-a-string",
+      "problemName": "1807-evaluate-the-bracket-pairs-of-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/",
+      "folderPath": "Leetcode/1807-evaluate-the-bracket-pairs-of-a-string/",
+      "readmePath": "Leetcode/1807-evaluate-the-bracket-pairs-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1807-evaluate-the-bracket-pairs-of-a-string.java",
+          "path": "Leetcode/1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.java",
+          "sha": "76ee87d1542a18759c30f3b1fdfabd55f901fcf1",
+          "lastSyncedAt": "2026-12-14T08:45:05.839Z"
         }
       ]
     },
