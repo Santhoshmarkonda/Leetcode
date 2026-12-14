@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:30:47.048Z",
+  "updatedAt": "2026-12-14T07:31:00.241Z",
   "problems": [
     {
       "frontendId": "11",
@@ -624,6 +624,26 @@
           "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.java",
           "sha": "09a60e99d94f01e3541f6c1ecebb8470be486724",
           "lastSyncedAt": "2026-12-14T07:27:21.823Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2161",
+      "title": "Partition Array According to Given Pivot",
+      "slug": "partition-array-according-to-given-pivot",
+      "problemName": "2161-partition-array-according-to-given-pivot",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-according-to-given-pivot/",
+      "folderPath": "2161-partition-array-according-to-given-pivot/",
+      "readmePath": "2161-partition-array-according-to-given-pivot/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2161-partition-array-according-to-given-pivot.java",
+          "path": "2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.java",
+          "sha": "191071b44b86a68f5e40b38282304fddec021bbc",
+          "lastSyncedAt": "2026-12-14T07:31:00.241Z"
         }
       ]
     },
