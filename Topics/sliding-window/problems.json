@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T11:29:43.688Z",
+  "updatedAt": "2026-12-14T11:30:25.013Z",
   "problems": [
     {
       "frontendId": "219",
@@ -223,7 +223,7 @@
           "filename": "1456-maximum-number-of-vowels-in-a-substring-of-given-length.js",
           "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.js",
           "sha": "5f8076fe690693e9c35b993471b4648518cdfe27",
-          "lastSyncedAt": "2026-12-14T11:27:43.283Z"
+          "lastSyncedAt": "2026-12-14T11:30:25.013Z"
         }
       ]
     },
