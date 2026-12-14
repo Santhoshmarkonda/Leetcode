@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:21:39.839Z",
+  "updatedAt": "2026-12-14T09:23:14.159Z",
   "problems": [
     {
       "frontendId": "1",
@@ -904,6 +904,26 @@
           "path": "Leetcode/0525-contiguous-array/0525-contiguous-array.java",
           "sha": "4e62eb5a19a5782857378674ce1a779414e77893",
           "lastSyncedAt": "2026-12-14T08:37:20.423Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "575",
+      "title": "Distribute Candies",
+      "slug": "distribute-candies",
+      "problemName": "0575-distribute-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-candies/",
+      "folderPath": "Leetcode/0575-distribute-candies/",
+      "readmePath": "Leetcode/0575-distribute-candies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0575-distribute-candies.java",
+          "path": "Leetcode/0575-distribute-candies/0575-distribute-candies.java",
+          "sha": "aec550c7190f1304d2403e5173803e7fd64a58df",
+          "lastSyncedAt": "2026-12-14T09:23:14.159Z"
         }
       ]
     },
