@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T07:24:52.837Z",
+  "updatedAt": "2026-12-14T07:26:31.444Z",
   "problems": [
     {
       "frontendId": "69",
@@ -44,6 +44,26 @@
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "7466c4dbe3c75a5f43d69c890541431acf86c402",
           "lastSyncedAt": "2026-12-14T07:19:33.024Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1248",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "problemName": "1248-count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+      "folderPath": "1248-count-number-of-nice-subarrays/",
+      "readmePath": "1248-count-number-of-nice-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1248-count-number-of-nice-subarrays.java",
+          "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
+          "sha": "e50b2191beaaacb11b30583aad78a4935f09c834",
+          "lastSyncedAt": "2026-12-14T07:26:31.444Z"
         }
       ]
     },
