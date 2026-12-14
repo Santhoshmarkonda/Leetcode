@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T10:30:12.489Z",
+  "updatedAt": "2026-12-14T10:31:23.753Z",
   "problems": [
     {
       "frontendId": "5",
@@ -664,6 +664,26 @@
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.java",
           "sha": "80aa79e6d723aa870a1458cbb196ebbc8addeb33",
           "lastSyncedAt": "2026-12-14T09:58:32.524Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "922",
+      "title": "Sort Array By Parity II",
+      "slug": "sort-array-by-parity-ii",
+      "problemName": "0922-sort-array-by-parity-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity-ii/",
+      "folderPath": "0922-sort-array-by-parity-ii/",
+      "readmePath": "0922-sort-array-by-parity-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0922-sort-array-by-parity-ii.java",
+          "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
+          "sha": "0b21ff840e61441f236c8ee57f5334fe47fd1da5",
+          "lastSyncedAt": "2026-12-14T10:31:23.753Z"
         }
       ]
     },
