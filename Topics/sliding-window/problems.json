@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-14T07:25:12.802Z",
+  "updatedAt": "2026-12-14T07:25:25.856Z",
   "problems": [
     {
       "frontendId": "424",
@@ -104,6 +104,26 @@
           "path": "2760-longest-even-odd-subarray-with-threshold/2760-longest-even-odd-subarray-with-threshold.java",
           "sha": "baa567806ac1d4e2a9f7809949741b5098fbf265",
           "lastSyncedAt": "2026-12-14T07:25:04.206Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3258",
+      "title": "Count Substrings That Satisfy K-Constraint I",
+      "slug": "count-substrings-that-satisfy-k-constraint-i",
+      "problemName": "3258-count-substrings-that-satisfy-k-constraint-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-substrings-that-satisfy-k-constraint-i/",
+      "folderPath": "3258-count-substrings-that-satisfy-k-constraint-i/",
+      "readmePath": "3258-count-substrings-that-satisfy-k-constraint-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3258-count-substrings-that-satisfy-k-constraint-i.java",
+          "path": "3258-count-substrings-that-satisfy-k-constraint-i/3258-count-substrings-that-satisfy-k-constraint-i.java",
+          "sha": "48f0a154c5201a7c654124debe47845dcc07a95e",
+          "lastSyncedAt": "2026-12-14T07:25:25.856Z"
         }
       ]
     }
