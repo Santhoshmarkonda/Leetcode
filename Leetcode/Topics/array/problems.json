@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:46:04.212Z",
+  "updatedAt": "2026-12-14T08:46:11.884Z",
   "problems": [
     {
       "frontendId": "11",
@@ -784,6 +784,26 @@
           "path": "Leetcode/1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.java",
           "sha": "76ee87d1542a18759c30f3b1fdfabd55f901fcf1",
           "lastSyncedAt": "2026-12-14T08:45:05.839Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "Leetcode/1929-concatenation-of-array/",
+      "readmePath": "Leetcode/1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1929-concatenation-of-array.java",
+          "path": "Leetcode/1929-concatenation-of-array/1929-concatenation-of-array.java",
+          "sha": "ad9cd62865c8c8749a6299b8e4ad04f615786718",
+          "lastSyncedAt": "2026-12-14T08:46:11.884Z"
         }
       ]
     },
