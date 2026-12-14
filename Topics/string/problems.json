@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T09:46:28.192Z",
+  "updatedAt": "2026-12-14T09:46:36.829Z",
   "problems": [
     {
       "frontendId": "49",
@@ -264,6 +264,26 @@
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.java",
           "sha": "3f6cafd16743001bb267c20e6084d3acc75f4c16",
           "lastSyncedAt": "2026-12-14T09:45:10.483Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1662",
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "problemName": "1662-check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/",
+      "folderPath": "1662-check-if-two-string-arrays-are-equivalent/",
+      "readmePath": "1662-check-if-two-string-arrays-are-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1662-check-if-two-string-arrays-are-equivalent.java",
+          "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
+          "sha": "e368349ef75ab1f28a57078b3143a866280c2d5f",
+          "lastSyncedAt": "2026-12-14T09:46:36.829Z"
         }
       ]
     },
