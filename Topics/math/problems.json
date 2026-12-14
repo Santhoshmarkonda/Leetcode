@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T07:41:53.711Z",
+  "updatedAt": "2026-12-14T07:43:42.215Z",
   "problems": [
     {
       "frontendId": "67",
@@ -83,7 +83,7 @@
           "filename": "0728-self-dividing-numbers.java",
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "7466c4dbe3c75a5f43d69c890541431acf86c402",
-          "lastSyncedAt": "2026-12-14T07:38:34.074Z"
+          "lastSyncedAt": "2026-12-14T07:43:42.215Z"
         }
       ]
     },
