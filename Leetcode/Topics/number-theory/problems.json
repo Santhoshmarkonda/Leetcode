@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-14T08:56:51.183Z",
+  "updatedAt": "2026-12-14T08:57:57.543Z",
   "problems": [
     {
       "frontendId": "204",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0204-count-primes/0204-count-primes.js",
           "sha": "aa69f3c9895f6e1aac7a746dce159b54def053b0",
           "lastSyncedAt": "2026-12-14T08:56:51.183Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3116",
+      "title": "Kth Smallest Amount With Single Denomination Combination",
+      "slug": "kth-smallest-amount-with-single-denomination-combination",
+      "problemName": "3116-kth-smallest-amount-with-single-denomination-combination",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/",
+      "folderPath": "Leetcode/3116-kth-smallest-amount-with-single-denomination-combination/",
+      "readmePath": "Leetcode/3116-kth-smallest-amount-with-single-denomination-combination/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3116-kth-smallest-amount-with-single-denomination-combination.java",
+          "path": "Leetcode/3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.java",
+          "sha": "3d4305fee6941590f3a5bdab27e543af8c7fc610",
+          "lastSyncedAt": "2026-12-14T08:57:57.543Z"
         }
       ]
     }
