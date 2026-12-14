@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T11:16:58.862Z",
+  "updatedAt": "2026-12-14T11:17:06.517Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1183,7 +1183,7 @@
           "filename": "1299-replace-elements-with-greatest-element-on-right-side.java",
           "path": "1299-replace-elements-with-greatest-element-on-right-side/1299-replace-elements-with-greatest-element-on-right-side.java",
           "sha": "a1232425f34c12342aa32a315a14721ffc7a98a9",
-          "lastSyncedAt": "2026-12-14T10:04:38.160Z"
+          "lastSyncedAt": "2026-12-14T11:17:06.517Z"
         }
       ]
     },
