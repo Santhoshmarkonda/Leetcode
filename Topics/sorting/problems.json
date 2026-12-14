@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T10:31:23.753Z",
+  "updatedAt": "2026-12-14T10:31:40.946Z",
   "problems": [
     {
       "frontendId": "15",
@@ -204,6 +204,26 @@
           "path": "0881-boats-to-save-people/0881-boats-to-save-people.java",
           "sha": "59bb0eafdfc0c0bd25d8630f4bcc203ed6b74aca",
           "lastSyncedAt": "2026-12-14T10:01:32.747Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0905-sort-array-by-parity.java",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.java",
+          "sha": "af2ee88ca55b1f2c9560cc6d9085c863ac72ef67",
+          "lastSyncedAt": "2026-12-14T10:31:40.946Z"
         }
       ]
     },
