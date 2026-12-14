@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:54:20.668Z",
+  "updatedAt": "2026-12-14T08:55:02.748Z",
   "problems": [
     {
       "frontendId": "5",
@@ -504,6 +504,26 @@
           "path": "Leetcode/2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "sha": "55399bc6c9c13176d7df3f443cd9438ab45a5f7a",
           "lastSyncedAt": "2026-12-14T08:49:45.702Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2824",
+      "title": "Count Pairs Whose Sum is Less than Target",
+      "slug": "count-pairs-whose-sum-is-less-than-target",
+      "problemName": "2824-count-pairs-whose-sum-is-less-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/",
+      "folderPath": "Leetcode/2824-count-pairs-whose-sum-is-less-than-target/",
+      "readmePath": "Leetcode/2824-count-pairs-whose-sum-is-less-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2824-count-pairs-whose-sum-is-less-than-target.java",
+          "path": "Leetcode/2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.java",
+          "sha": "4c9df828965c3a9f296cc8652e78565f7bd1cb88",
+          "lastSyncedAt": "2026-12-14T08:55:02.748Z"
         }
       ]
     },
