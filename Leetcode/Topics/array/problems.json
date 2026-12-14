@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:21:32.996Z",
+  "updatedAt": "2026-12-14T08:21:41.155Z",
   "problems": [
     {
       "frontendId": "11",
@@ -464,6 +464,26 @@
           "path": "Leetcode/1534-count-good-triplets/1534-count-good-triplets.java",
           "sha": "90e35ca66111fd1fda22da9d8845883d8344b425",
           "lastSyncedAt": "2026-12-14T08:19:36.253Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1732",
+      "title": "Find the Highest Altitude",
+      "slug": "find-the-highest-altitude",
+      "problemName": "1732-find-the-highest-altitude",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-highest-altitude/",
+      "folderPath": "Leetcode/1732-find-the-highest-altitude/",
+      "readmePath": "Leetcode/1732-find-the-highest-altitude/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1732-find-the-highest-altitude.java",
+          "path": "Leetcode/1732-find-the-highest-altitude/1732-find-the-highest-altitude.java",
+          "sha": "f20e5d1fe2560626ff4bd03a8ee6ab6468b7ef15",
+          "lastSyncedAt": "2026-12-14T08:21:41.155Z"
         }
       ]
     },
