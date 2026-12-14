@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T11:33:35.994Z",
+  "updatedAt": "2026-12-14T11:35:27.512Z",
   "problems": [
     {
       "frontendId": "15",
@@ -323,7 +323,7 @@
           "filename": "1385-find-the-distance-value-between-two-arrays.java",
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "f36bfa545fa8b20f2e856d256314a42a066aff9b",
-          "lastSyncedAt": "2026-12-14T11:29:02.819Z"
+          "lastSyncedAt": "2026-12-14T11:35:27.512Z"
         }
       ]
     },
