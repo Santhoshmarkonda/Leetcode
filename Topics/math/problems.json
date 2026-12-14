@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T10:08:01.312Z",
+  "updatedAt": "2026-12-14T10:08:11.919Z",
   "problems": [
     {
       "frontendId": "7",
@@ -124,6 +124,26 @@
           "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "7466c4dbe3c75a5f43d69c890541431acf86c402",
           "lastSyncedAt": "2026-12-14T09:51:49.848Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "836",
+      "title": "Rectangle Overlap",
+      "slug": "rectangle-overlap",
+      "problemName": "0836-rectangle-overlap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rectangle-overlap/",
+      "folderPath": "0836-rectangle-overlap/",
+      "readmePath": "0836-rectangle-overlap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0836-rectangle-overlap.java",
+          "path": "0836-rectangle-overlap/0836-rectangle-overlap.java",
+          "sha": "bacbbf37da77f026ae026fc839ab6a4f17bf84be",
+          "lastSyncedAt": "2026-12-14T10:08:11.919Z"
         }
       ]
     },
