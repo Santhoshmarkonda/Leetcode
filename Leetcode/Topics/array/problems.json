@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:54:07.763Z",
+  "updatedAt": "2026-12-14T08:55:02.748Z",
   "problems": [
     {
       "frontendId": "4",
@@ -1224,6 +1224,26 @@
           "path": "Leetcode/2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "cefe7e8ee363995ba70f7183813da8cb78bd56ef",
           "lastSyncedAt": "2026-12-14T08:39:17.149Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2824",
+      "title": "Count Pairs Whose Sum is Less than Target",
+      "slug": "count-pairs-whose-sum-is-less-than-target",
+      "problemName": "2824-count-pairs-whose-sum-is-less-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/",
+      "folderPath": "Leetcode/2824-count-pairs-whose-sum-is-less-than-target/",
+      "readmePath": "Leetcode/2824-count-pairs-whose-sum-is-less-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2824-count-pairs-whose-sum-is-less-than-target.java",
+          "path": "Leetcode/2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.java",
+          "sha": "4c9df828965c3a9f296cc8652e78565f7bd1cb88",
+          "lastSyncedAt": "2026-12-14T08:55:02.748Z"
         }
       ]
     },
