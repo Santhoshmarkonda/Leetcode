@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:34:06.961Z",
+  "updatedAt": "2026-12-14T08:36:22.368Z",
   "problems": [
     {
       "frontendId": "11",
@@ -283,7 +283,7 @@
           "filename": "2396-strictly-palindromic-number.js",
           "path": "Leetcode/2396-strictly-palindromic-number/2396-strictly-palindromic-number.js",
           "sha": "6d5f5398c320c5a43857042e1be00fe589509407",
-          "lastSyncedAt": "2026-12-14T08:22:17.266Z"
+          "lastSyncedAt": "2026-12-14T08:36:22.368Z"
         }
       ]
     },
