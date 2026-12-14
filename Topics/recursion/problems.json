@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-14T10:19:47.025Z",
+  "updatedAt": "2026-12-14T10:26:42.646Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "0394-decode-string/0394-decode-string.java",
           "sha": "3ca264969895b5ddbbb23d7bff7aae284c281390",
           "lastSyncedAt": "2026-12-14T10:19:47.025Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "486",
+      "title": "Predict the Winner",
+      "slug": "predict-the-winner",
+      "problemName": "0486-predict-the-winner",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/predict-the-winner/",
+      "folderPath": "0486-predict-the-winner/",
+      "readmePath": "0486-predict-the-winner/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0486-predict-the-winner.java",
+          "path": "0486-predict-the-winner/0486-predict-the-winner.java",
+          "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
+          "lastSyncedAt": "2026-12-14T10:26:42.646Z"
         }
       ]
     },
