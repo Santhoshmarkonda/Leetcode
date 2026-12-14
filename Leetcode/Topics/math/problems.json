@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:29:05.523Z",
+  "updatedAt": "2026-12-14T08:31:04.103Z",
   "problems": [
     {
       "frontendId": "67",
@@ -43,7 +43,7 @@
           "filename": "0069-sqrtx.java",
           "path": "Leetcode/0069-sqrtx/0069-sqrtx.java",
           "sha": "43e6e08c7b07370609ee8b74b7652e9a6c976d3d",
-          "lastSyncedAt": "2026-12-14T08:01:57.917Z"
+          "lastSyncedAt": "2026-12-14T08:31:04.103Z"
         }
       ]
     },
