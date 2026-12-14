@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T09:34:21.864Z",
+  "updatedAt": "2026-12-14T09:34:38.969Z",
   "problems": [
     {
       "frontendId": "37",
@@ -123,7 +123,7 @@
           "filename": "0424-longest-repeating-character-replacement.java",
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.java",
           "sha": "3d624ce8a6ac15adbecf8a6ad5d1355922d1372e",
-          "lastSyncedAt": "2026-12-14T07:51:06.369Z"
+          "lastSyncedAt": "2026-12-14T09:34:38.969Z"
         }
       ]
     },
