@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-14T08:59:36.461Z",
+  "updatedAt": "2026-12-14T09:11:58.074Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0148-sort-list/0148-sort-list.java",
           "sha": "9c85cbe18ca572647e801adf1dd368140dd75a45",
           "lastSyncedAt": "2026-12-14T08:58:19.364Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1669",
+      "title": "Merge In Between Linked Lists",
+      "slug": "merge-in-between-linked-lists",
+      "problemName": "1669-merge-in-between-linked-lists",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-in-between-linked-lists/",
+      "folderPath": "Leetcode/1669-merge-in-between-linked-lists/",
+      "readmePath": "Leetcode/1669-merge-in-between-linked-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1669-merge-in-between-linked-lists.java",
+          "path": "Leetcode/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java",
+          "sha": "d7e8afdf4fbeb7a8366671c2d386db40ed298b49",
+          "lastSyncedAt": "2026-12-14T09:11:58.074Z"
         }
       ]
     },
