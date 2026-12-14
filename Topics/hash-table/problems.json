@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T09:48:47.506Z",
+  "updatedAt": "2026-12-14T09:48:59.238Z",
   "problems": [
     {
       "frontendId": "37",
@@ -164,6 +164,26 @@
           "path": "0525-contiguous-array/0525-contiguous-array.java",
           "sha": "4e62eb5a19a5782857378674ce1a779414e77893",
           "lastSyncedAt": "2026-12-14T09:43:15.359Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1096",
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "problemName": "1096-brace-expansion-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/brace-expansion-ii/",
+      "folderPath": "1096-brace-expansion-ii/",
+      "readmePath": "1096-brace-expansion-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1096-brace-expansion-ii.java",
+          "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.java",
+          "sha": "5276744aa403a6799c9234bf32c81f1c0571b0ef",
+          "lastSyncedAt": "2026-12-14T09:48:59.238Z"
         }
       ]
     },
