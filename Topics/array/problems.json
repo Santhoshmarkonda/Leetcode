@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:19:39.785Z",
+  "updatedAt": "2026-12-14T07:19:52.069Z",
   "problems": [
     {
       "frontendId": "31",
@@ -64,6 +64,26 @@
           "path": "0134-gas-station/0134-gas-station.java",
           "sha": "1257bfb82636d7555856d9b454dfc99988b0497b",
           "lastSyncedAt": "2026-12-14T07:19:39.785Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0455-assign-cookies.java",
+          "path": "0455-assign-cookies/0455-assign-cookies.java",
+          "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
+          "lastSyncedAt": "2026-12-14T07:19:52.069Z"
         }
       ]
     }
