@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T08:02:45.844Z",
+  "updatedAt": "2026-12-14T08:23:58.008Z",
   "problems": [
     {
       "frontendId": "225",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "d682daf2a4fa13646852c820966826bea6855aa5",
           "lastSyncedAt": "2026-12-14T08:02:45.844Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2000",
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "problemName": "2000-reverse-prefix-of-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-prefix-of-word/",
+      "folderPath": "Leetcode/2000-reverse-prefix-of-word/",
+      "readmePath": "Leetcode/2000-reverse-prefix-of-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2000-reverse-prefix-of-word.java",
+          "path": "Leetcode/2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
+          "sha": "78607a851e51ae00bf0f2c54bac1c9cb63060791",
+          "lastSyncedAt": "2026-12-14T08:23:58.008Z"
         }
       ]
     }
