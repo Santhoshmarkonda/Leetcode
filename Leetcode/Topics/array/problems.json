@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:02:31.588Z",
+  "updatedAt": "2026-12-14T09:03:51.764Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1424,6 +1424,26 @@
           "path": "Leetcode/2206-divide-array-into-equal-pairs/2206-divide-array-into-equal-pairs.java",
           "sha": "a81c01c04d7fa32facd25bd8f576a389bc9c27d4",
           "lastSyncedAt": "2026-12-14T08:58:38.365Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2213",
+      "title": "Longest Substring of One Repeating Character",
+      "slug": "longest-substring-of-one-repeating-character",
+      "problemName": "2213-longest-substring-of-one-repeating-character",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-of-one-repeating-character/",
+      "folderPath": "Leetcode/2213-longest-substring-of-one-repeating-character/",
+      "readmePath": "Leetcode/2213-longest-substring-of-one-repeating-character/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2213-longest-substring-of-one-repeating-character.java",
+          "path": "Leetcode/2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.java",
+          "sha": "35e7aa530632f8d46c376ed94371459a8f372f70",
+          "lastSyncedAt": "2026-12-14T09:03:51.764Z"
         }
       ]
     },
