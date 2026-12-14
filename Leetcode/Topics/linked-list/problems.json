@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-14T09:13:32.106Z",
+  "updatedAt": "2026-12-14T09:13:44.978Z",
   "problems": [
     {
       "frontendId": "2",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "f0abb6f04707bb335a3f92d322bcb6ad72e88b4a",
           "lastSyncedAt": "2026-12-14T09:12:07.609Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "876",
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "problemName": "0876-middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "folderPath": "Leetcode/0876-middle-of-the-linked-list/",
+      "readmePath": "Leetcode/0876-middle-of-the-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0876-middle-of-the-linked-list.java",
+          "path": "Leetcode/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java",
+          "sha": "d813af109d2fbdcb29ee5165b79460daa4afa11b",
+          "lastSyncedAt": "2026-12-14T09:13:44.978Z"
         }
       ]
     },
