@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-14T09:27:39.080Z",
+  "updatedAt": "2026-12-14T09:28:17.475Z",
   "problems": [
     {
       "frontendId": "4",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.java",
           "sha": "c13e16154b118dcb6e35571d11d674c857d015e8",
           "lastSyncedAt": "2026-12-14T08:50:53.602Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "Leetcode/0033-search-in-rotated-sorted-array/",
+      "readmePath": "Leetcode/0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0033-search-in-rotated-sorted-array.java",
+          "path": "Leetcode/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
+          "sha": "898921e123613e06f2921cd699b67404a83f6da4",
+          "lastSyncedAt": "2026-12-14T09:28:17.475Z"
         }
       ]
     },
