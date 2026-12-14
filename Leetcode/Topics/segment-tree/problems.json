@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-14T08:24:08.436Z",
+  "updatedAt": "2026-12-14T08:35:14.308Z",
   "problems": [
     {
       "frontendId": "2913",
@@ -43,7 +43,7 @@
           "filename": "3719-longest-balanced-subarray-i.java",
           "path": "Leetcode/3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.java",
           "sha": "0a9c6fe064096bf837f50e858567a41285e0b64d",
-          "lastSyncedAt": "2026-12-14T08:20:43.843Z"
+          "lastSyncedAt": "2026-12-14T08:35:14.308Z"
         }
       ]
     }
