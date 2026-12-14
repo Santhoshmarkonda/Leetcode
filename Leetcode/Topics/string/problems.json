@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T09:01:04.020Z",
+  "updatedAt": "2026-12-14T09:01:25.858Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "Leetcode/0125-valid-palindrome/0125-valid-palindrome.js",
           "sha": "01b9a22a031370a5dd769910f9c3c6435b1791f2",
           "lastSyncedAt": "2026-12-14T08:48:44.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "227",
+      "title": "Basic Calculator II",
+      "slug": "basic-calculator-ii",
+      "problemName": "0227-basic-calculator-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/basic-calculator-ii/",
+      "folderPath": "Leetcode/0227-basic-calculator-ii/",
+      "readmePath": "Leetcode/0227-basic-calculator-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0227-basic-calculator-ii.java",
+          "path": "Leetcode/0227-basic-calculator-ii/0227-basic-calculator-ii.java",
+          "sha": "1b7d18297fc3262454ad50857f86a880212ad4d0",
+          "lastSyncedAt": "2026-12-14T09:01:25.858Z"
         }
       ]
     },
