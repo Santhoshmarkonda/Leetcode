@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T11:35:07.857Z",
+  "updatedAt": "2026-12-14T11:35:16.421Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1323,7 +1323,7 @@
           "filename": "3258-count-substrings-that-satisfy-k-constraint-i.java",
           "path": "3258-count-substrings-that-satisfy-k-constraint-i/3258-count-substrings-that-satisfy-k-constraint-i.java",
           "sha": "48f0a154c5201a7c654124debe47845dcc07a95e",
-          "lastSyncedAt": "2026-12-14T11:28:45.579Z"
+          "lastSyncedAt": "2026-12-14T11:35:16.421Z"
         }
       ]
     },
