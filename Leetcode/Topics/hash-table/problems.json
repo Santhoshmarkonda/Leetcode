@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T09:10:30.231Z",
+  "updatedAt": "2026-12-14T09:11:25.813Z",
   "problems": [
     {
       "frontendId": "1",
@@ -764,6 +764,26 @@
           "path": "Leetcode/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.java",
           "sha": "7dae028ef847fadcf065be84ad745fc5d29723c2",
           "lastSyncedAt": "2026-12-14T08:51:05.271Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3518",
+      "title": "Smallest Palindromic Rearrangement II",
+      "slug": "smallest-palindromic-rearrangement-ii",
+      "problemName": "3518-smallest-palindromic-rearrangement-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/",
+      "folderPath": "Leetcode/3518-smallest-palindromic-rearrangement-ii/",
+      "readmePath": "Leetcode/3518-smallest-palindromic-rearrangement-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3518-smallest-palindromic-rearrangement-ii.java",
+          "path": "Leetcode/3518-smallest-palindromic-rearrangement-ii/3518-smallest-palindromic-rearrangement-ii.java",
+          "sha": "52d7ac41b3a095db77e85f08dc669e2ae6fb1416",
+          "lastSyncedAt": "2026-12-14T09:11:25.813Z"
         }
       ]
     },
