@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2026-12-14T07:19:33.024Z",
+  "problems": [
+    {
+      "frontendId": "728",
+      "title": "Self Dividing Numbers",
+      "slug": "self-dividing-numbers",
+      "problemName": "0728-self-dividing-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/self-dividing-numbers/",
+      "folderPath": "0728-self-dividing-numbers/",
+      "readmePath": "0728-self-dividing-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0728-self-dividing-numbers.java",
+          "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.java",
+          "sha": "7466c4dbe3c75a5f43d69c890541431acf86c402",
+          "lastSyncedAt": "2026-12-14T07:19:33.024Z"
+        }
+      ]
+    }
+  ]
+}
