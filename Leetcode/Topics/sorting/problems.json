@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T08:50:40.121Z",
+  "updatedAt": "2026-12-14T08:54:07.763Z",
   "problems": [
     {
       "frontendId": "16",
@@ -344,6 +344,26 @@
           "path": "Leetcode/2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.java",
           "sha": "61018333f3b333f71351ff1095f853c8b180f0d4",
           "lastSyncedAt": "2026-12-14T08:39:27.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2948",
+      "title": "Make Lexicographically Smallest Array by Swapping Elements",
+      "slug": "make-lexicographically-smallest-array-by-swapping-elements",
+      "problemName": "2948-make-lexicographically-smallest-array-by-swapping-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/",
+      "folderPath": "Leetcode/2948-make-lexicographically-smallest-array-by-swapping-elements/",
+      "readmePath": "Leetcode/2948-make-lexicographically-smallest-array-by-swapping-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2948-make-lexicographically-smallest-array-by-swapping-elements.java",
+          "path": "Leetcode/2948-make-lexicographically-smallest-array-by-swapping-elements/2948-make-lexicographically-smallest-array-by-swapping-elements.java",
+          "sha": "f90a9152ea731d93acdf2144bff8bc82b337e32c",
+          "lastSyncedAt": "2026-12-14T08:54:07.763Z"
         }
       ]
     },
