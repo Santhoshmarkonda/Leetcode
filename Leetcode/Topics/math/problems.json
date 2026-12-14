@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:21:05.048Z",
+  "updatedAt": "2026-12-14T08:22:01.271Z",
   "problems": [
     {
       "frontendId": "67",
@@ -144,6 +144,26 @@
           "path": "Leetcode/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
           "sha": "1333761bc1d440562fb8b2781bd3ed3888b13eac",
           "lastSyncedAt": "2026-12-14T08:04:14.325Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2485",
+      "title": "Find the Pivot Integer",
+      "slug": "find-the-pivot-integer",
+      "problemName": "2485-find-the-pivot-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-pivot-integer/",
+      "folderPath": "Leetcode/2485-find-the-pivot-integer/",
+      "readmePath": "Leetcode/2485-find-the-pivot-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2485-find-the-pivot-integer.java",
+          "path": "Leetcode/2485-find-the-pivot-integer/2485-find-the-pivot-integer.java",
+          "sha": "329d9af519f41a4f0a943476dea450ee597c85d1",
+          "lastSyncedAt": "2026-12-14T08:22:01.271Z"
         }
       ]
     },
