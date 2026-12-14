@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T08:05:08.685Z",
+  "updatedAt": "2026-12-14T08:19:14.137Z",
   "problems": [
+    {
+      "frontendId": "16",
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
+      "problemName": "0016-3sum-closest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum-closest/",
+      "folderPath": "Leetcode/0016-3sum-closest/",
+      "readmePath": "Leetcode/0016-3sum-closest/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0016-3sum-closest.java",
+          "path": "Leetcode/0016-3sum-closest/0016-3sum-closest.java",
+          "sha": "7f59218a87d0285ecee1865432f1fb45f94617cc",
+          "lastSyncedAt": "2026-12-14T08:19:14.137Z"
+        }
+      ]
+    },
     {
       "frontendId": "49",
       "title": "Group Anagrams",
