@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:03:51.764Z",
+  "updatedAt": "2026-12-14T09:04:55.351Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1624,6 +1624,26 @@
           "path": "Leetcode/2948-make-lexicographically-smallest-array-by-swapping-elements/2948-make-lexicographically-smallest-array-by-swapping-elements.java",
           "sha": "f90a9152ea731d93acdf2144bff8bc82b337e32c",
           "lastSyncedAt": "2026-12-14T08:54:07.763Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2958",
+      "title": "Length of Longest Subarray With at Most K Frequency",
+      "slug": "length-of-longest-subarray-with-at-most-k-frequency",
+      "problemName": "2958-length-of-longest-subarray-with-at-most-k-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/",
+      "folderPath": "Leetcode/2958-length-of-longest-subarray-with-at-most-k-frequency/",
+      "readmePath": "Leetcode/2958-length-of-longest-subarray-with-at-most-k-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2958-length-of-longest-subarray-with-at-most-k-frequency.java",
+          "path": "Leetcode/2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.java",
+          "sha": "263837b9bca83207884cbd67fd3b0e22235b6d34",
+          "lastSyncedAt": "2026-12-14T09:04:55.351Z"
         }
       ]
     },
