@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T07:31:12.534Z",
+  "updatedAt": "2026-12-14T07:31:22.407Z",
   "problems": [
     {
       "frontendId": "11",
@@ -224,6 +224,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "f36bfa545fa8b20f2e856d256314a42a066aff9b",
           "lastSyncedAt": "2026-12-14T07:25:42.622Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2000",
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "problemName": "2000-reverse-prefix-of-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-prefix-of-word/",
+      "folderPath": "2000-reverse-prefix-of-word/",
+      "readmePath": "2000-reverse-prefix-of-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2000-reverse-prefix-of-word.java",
+          "path": "2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java",
+          "sha": "78607a851e51ae00bf0f2c54bac1c9cb63060791",
+          "lastSyncedAt": "2026-12-14T07:31:22.407Z"
         }
       ]
     },
