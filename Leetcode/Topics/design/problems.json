@@ -5,8 +5,28 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-14T09:05:33.145Z",
+  "updatedAt": "2026-12-14T09:05:45.122Z",
   "problems": [
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "Leetcode/0155-min-stack/",
+      "readmePath": "Leetcode/0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0155-min-stack.java",
+          "path": "Leetcode/0155-min-stack/0155-min-stack.java",
+          "sha": "fcd2fbc6a9d5f880006b3096e6871606a1070a1e",
+          "lastSyncedAt": "2026-12-14T09:05:45.122Z"
+        }
+      ]
+    },
     {
       "frontendId": "225",
       "title": "Implement Stack using Queues",
