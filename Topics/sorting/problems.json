@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-14T07:48:30.054Z",
+  "updatedAt": "2026-12-14T07:48:34.020Z",
   "problems": [
     {
       "frontendId": "16",
@@ -203,7 +203,7 @@
           "filename": "1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "path": "1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "sha": "6bf7d84abe06d3d0c657de0aadee394ff94da264",
-          "lastSyncedAt": "2026-12-14T07:46:28.478Z"
+          "lastSyncedAt": "2026-12-14T07:48:34.020Z"
         }
       ]
     },
