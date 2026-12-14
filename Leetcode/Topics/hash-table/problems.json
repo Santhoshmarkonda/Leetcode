@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T09:17:35.996Z",
+  "updatedAt": "2026-12-14T09:18:14.718Z",
   "problems": [
     {
       "frontendId": "1",
@@ -824,6 +824,26 @@
           "path": "Leetcode/3090-maximum-length-substring-with-two-occurrences/3090-maximum-length-substring-with-two-occurrences.java",
           "sha": "28d44625c39880c8ea79ba766f5ccdd3c0bb38e0",
           "lastSyncedAt": "2026-12-14T09:03:25.342Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3312",
+      "title": "Sorted GCD Pair Queries",
+      "slug": "sorted-gcd-pair-queries",
+      "problemName": "3312-sorted-gcd-pair-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sorted-gcd-pair-queries/",
+      "folderPath": "Leetcode/3312-sorted-gcd-pair-queries/",
+      "readmePath": "Leetcode/3312-sorted-gcd-pair-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3312-sorted-gcd-pair-queries.java",
+          "path": "Leetcode/3312-sorted-gcd-pair-queries/3312-sorted-gcd-pair-queries.java",
+          "sha": "29cfd9b414445ce80d20bb17e48079594705dfea",
+          "lastSyncedAt": "2026-12-14T09:18:14.718Z"
         }
       ]
     },
