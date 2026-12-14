@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-12-14T08:49:18.368Z",
+  "updatedAt": "2026-12-14T08:57:57.543Z",
   "problems": [
     {
       "frontendId": "1621",
@@ -24,6 +24,26 @@
           "path": "Leetcode/1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.java",
           "sha": "bc37a8d041c21907cc8e0887e1afcedc0844caf0",
           "lastSyncedAt": "2026-12-14T08:49:18.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3116",
+      "title": "Kth Smallest Amount With Single Denomination Combination",
+      "slug": "kth-smallest-amount-with-single-denomination-combination",
+      "problemName": "3116-kth-smallest-amount-with-single-denomination-combination",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/",
+      "folderPath": "Leetcode/3116-kth-smallest-amount-with-single-denomination-combination/",
+      "readmePath": "Leetcode/3116-kth-smallest-amount-with-single-denomination-combination/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3116-kth-smallest-amount-with-single-denomination-combination.java",
+          "path": "Leetcode/3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.java",
+          "sha": "3d4305fee6941590f3a5bdab27e543af8c7fc610",
+          "lastSyncedAt": "2026-12-14T08:57:57.543Z"
         }
       ]
     }
