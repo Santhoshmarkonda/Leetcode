@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:22:29.777Z",
+  "updatedAt": "2026-12-14T08:22:41.839Z",
   "problems": [
     {
       "frontendId": "49",
@@ -264,6 +264,26 @@
           "path": "Leetcode/3258-count-substrings-that-satisfy-k-constraint-i/3258-count-substrings-that-satisfy-k-constraint-i.java",
           "sha": "48f0a154c5201a7c654124debe47845dcc07a95e",
           "lastSyncedAt": "2026-12-14T08:04:49.907Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3775",
+      "title": "Reverse Words With Same Vowel Count",
+      "slug": "reverse-words-with-same-vowel-count",
+      "problemName": "3775-reverse-words-with-same-vowel-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-with-same-vowel-count/",
+      "folderPath": "Leetcode/3775-reverse-words-with-same-vowel-count/",
+      "readmePath": "Leetcode/3775-reverse-words-with-same-vowel-count/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3775-reverse-words-with-same-vowel-count.java",
+          "path": "Leetcode/3775-reverse-words-with-same-vowel-count/3775-reverse-words-with-same-vowel-count.java",
+          "sha": "0736270f8788a57909296fa6cdaf20ffc3b993da",
+          "lastSyncedAt": "2026-12-14T08:22:41.839Z"
         }
       ]
     }
