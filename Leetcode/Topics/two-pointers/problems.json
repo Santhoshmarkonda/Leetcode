@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T08:26:55.226Z",
+  "updatedAt": "2026-12-14T08:27:19.544Z",
   "problems": [
     {
       "frontendId": "11",
@@ -163,7 +163,7 @@
           "filename": "0455-assign-cookies.java",
           "path": "Leetcode/0455-assign-cookies/0455-assign-cookies.java",
           "sha": "ca999e46c1ee274068baaa60fb869c2ae93b6ae4",
-          "lastSyncedAt": "2026-12-14T07:58:52.363Z"
+          "lastSyncedAt": "2026-12-14T08:27:19.544Z"
         }
       ]
     },
