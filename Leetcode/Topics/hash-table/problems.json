@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T08:24:36.086Z",
+  "updatedAt": "2026-12-14T08:25:29.349Z",
   "problems": [
     {
       "frontendId": "37",
@@ -244,6 +244,26 @@
           "path": "Leetcode/1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "0e258f3ec7a9e57be315e912b34f44cb8f829b2e",
           "lastSyncedAt": "2026-12-14T08:04:35.822Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2897",
+      "title": "Apply Operations on Array to Maximize Sum of Squares",
+      "slug": "apply-operations-on-array-to-maximize-sum-of-squares",
+      "problemName": "2897-apply-operations-on-array-to-maximize-sum-of-squares",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/",
+      "folderPath": "Leetcode/2897-apply-operations-on-array-to-maximize-sum-of-squares/",
+      "readmePath": "Leetcode/2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
+          "path": "Leetcode/2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.java",
+          "sha": "e9845c81d71afad5c2388bcf777e0c32e150af06",
+          "lastSyncedAt": "2026-12-14T08:25:29.349Z"
         }
       ]
     },
