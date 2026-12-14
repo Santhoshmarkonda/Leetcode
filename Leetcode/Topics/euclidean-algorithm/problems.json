@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "euclidean-algorithm",
+    "name": "Euclidean Algorithm",
+    "tagId": "89463"
+  },
+  "updatedAt": "2026-12-14T09:18:14.718Z",
+  "problems": [
+    {
+      "frontendId": "3312",
+      "title": "Sorted GCD Pair Queries",
+      "slug": "sorted-gcd-pair-queries",
+      "problemName": "3312-sorted-gcd-pair-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sorted-gcd-pair-queries/",
+      "folderPath": "Leetcode/3312-sorted-gcd-pair-queries/",
+      "readmePath": "Leetcode/3312-sorted-gcd-pair-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3312-sorted-gcd-pair-queries.java",
+          "path": "Leetcode/3312-sorted-gcd-pair-queries/3312-sorted-gcd-pair-queries.java",
+          "sha": "29cfd9b414445ce80d20bb17e48079594705dfea",
+          "lastSyncedAt": "2026-12-14T09:18:14.718Z"
+        }
+      ]
+    }
+  ]
+}
