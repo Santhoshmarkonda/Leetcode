@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:22:01.271Z",
+  "updatedAt": "2026-12-14T08:22:17.266Z",
   "problems": [
     {
       "frontendId": "67",
@@ -144,6 +144,26 @@
           "path": "Leetcode/2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
           "sha": "1333761bc1d440562fb8b2781bd3ed3888b13eac",
           "lastSyncedAt": "2026-12-14T08:04:14.325Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2396",
+      "title": "Strictly Palindromic Number",
+      "slug": "strictly-palindromic-number",
+      "problemName": "2396-strictly-palindromic-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/strictly-palindromic-number/",
+      "folderPath": "Leetcode/2396-strictly-palindromic-number/",
+      "readmePath": "Leetcode/2396-strictly-palindromic-number/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2396-strictly-palindromic-number.js",
+          "path": "Leetcode/2396-strictly-palindromic-number/2396-strictly-palindromic-number.js",
+          "sha": "6d5f5398c320c5a43857042e1be00fe589509407",
+          "lastSyncedAt": "2026-12-14T08:22:17.266Z"
         }
       ]
     },
