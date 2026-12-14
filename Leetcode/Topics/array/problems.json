@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:43:35.529Z",
+  "updatedAt": "2026-12-14T08:44:29.285Z",
   "problems": [
     {
       "frontendId": "11",
@@ -844,6 +844,26 @@
           "path": "Leetcode/2176-count-equal-and-divisible-pairs-in-an-array/2176-count-equal-and-divisible-pairs-in-an-array.java",
           "sha": "e02e58bfa1c1585490393b3d378802528ba01833",
           "lastSyncedAt": "2026-12-14T08:34:23.776Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2267",
+      "title": " Check if There Is a Valid Parentheses String Path",
+      "slug": "check-if-there-is-a-valid-parentheses-string-path",
+      "problemName": "2267-check-if-there-is-a-valid-parentheses-string-path",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/",
+      "folderPath": "Leetcode/2267-check-if-there-is-a-valid-parentheses-string-path/",
+      "readmePath": "Leetcode/2267-check-if-there-is-a-valid-parentheses-string-path/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2267-check-if-there-is-a-valid-parentheses-string-path.java",
+          "path": "Leetcode/2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.java",
+          "sha": "d6855e86f55ea538209c132e8f7ab2204777467c",
+          "lastSyncedAt": "2026-12-14T08:44:29.285Z"
         }
       ]
     },
