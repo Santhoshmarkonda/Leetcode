@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:26:27.509Z",
+  "updatedAt": "2026-12-14T09:26:39.773Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1184,6 +1184,26 @@
           "path": "Leetcode/0881-boats-to-save-people/0881-boats-to-save-people.java",
           "sha": "59bb0eafdfc0c0bd25d8630f4bcc203ed6b74aca",
           "lastSyncedAt": "2026-12-14T08:41:15.131Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "896",
+      "title": "Monotonic Array",
+      "slug": "monotonic-array",
+      "problemName": "0896-monotonic-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/monotonic-array/",
+      "folderPath": "Leetcode/0896-monotonic-array/",
+      "readmePath": "Leetcode/0896-monotonic-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0896-monotonic-array.java",
+          "path": "Leetcode/0896-monotonic-array/0896-monotonic-array.java",
+          "sha": "4cd9cccde7879698f8527591bce9704a3eead48b",
+          "lastSyncedAt": "2026-12-14T09:26:39.773Z"
         }
       ]
     },
