@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T07:23:49.848Z",
+  "updatedAt": "2026-12-14T07:24:37.474Z",
   "problems": [
     {
       "frontendId": "31",
@@ -284,6 +284,26 @@
           "path": "1502-can-make-arithmetic-progression-from-sequence/1502-can-make-arithmetic-progression-from-sequence.java",
           "sha": "656d8d36978dd847ee0a8d3f03816e9bd5cc2c4d",
           "lastSyncedAt": "2026-12-14T07:20:42.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "1512-number-of-good-pairs/",
+      "readmePath": "1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1512-number-of-good-pairs.java",
+          "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.java",
+          "sha": "18acad6190c290a479af0c56238f724747bc8c0a",
+          "lastSyncedAt": "2026-12-14T07:24:37.474Z"
         }
       ]
     }
