@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-14T08:46:11.884Z",
+  "updatedAt": "2026-12-14T08:47:38.531Z",
   "problems": [
     {
       "frontendId": "54",
@@ -124,6 +124,26 @@
           "path": "Leetcode/3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "627e13e72f8a7fe0be82e8e189d418fd433b9a04",
           "lastSyncedAt": "2026-12-14T08:31:13.646Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3498",
+      "title": "Reverse Degree of a String",
+      "slug": "reverse-degree-of-a-string",
+      "problemName": "3498-reverse-degree-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-degree-of-a-string/",
+      "folderPath": "Leetcode/3498-reverse-degree-of-a-string/",
+      "readmePath": "Leetcode/3498-reverse-degree-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3498-reverse-degree-of-a-string.java",
+          "path": "Leetcode/3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.java",
+          "sha": "84b836f24c91d053f168d5b4c148cd8bfe89fac0",
+          "lastSyncedAt": "2026-12-14T08:47:38.531Z"
         }
       ]
     },
