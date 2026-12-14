@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T10:21:22.538Z",
+  "updatedAt": "2026-12-14T10:21:36.366Z",
   "problems": [
     {
       "frontendId": "20",
@@ -384,6 +384,26 @@
           "path": "1249-minimum-remove-to-make-valid-parentheses/1249-minimum-remove-to-make-valid-parentheses.java",
           "sha": "69014248afed9580b8434e9ffe3a03f98ac0982c",
           "lastSyncedAt": "2026-12-14T10:20:16.510Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1381",
+      "title": "Design a Stack With Increment Operation",
+      "slug": "design-a-stack-with-increment-operation",
+      "problemName": "1381-design-a-stack-with-increment-operation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-a-stack-with-increment-operation/",
+      "folderPath": "1381-design-a-stack-with-increment-operation/",
+      "readmePath": "1381-design-a-stack-with-increment-operation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1381-design-a-stack-with-increment-operation.java",
+          "path": "1381-design-a-stack-with-increment-operation/1381-design-a-stack-with-increment-operation.java",
+          "sha": "eaa345fcdc80d9f7d8c62a0a1deed3e8a62c216b",
+          "lastSyncedAt": "2026-12-14T10:21:36.366Z"
         }
       ]
     },
