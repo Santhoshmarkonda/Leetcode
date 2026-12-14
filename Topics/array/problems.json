@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:56:07.650Z",
+  "updatedAt": "2026-12-14T09:56:17.599Z",
   "problems": [
     {
       "frontendId": "11",
@@ -883,7 +883,7 @@
           "filename": "2176-count-equal-and-divisible-pairs-in-an-array.java",
           "path": "2176-count-equal-and-divisible-pairs-in-an-array/2176-count-equal-and-divisible-pairs-in-an-array.java",
           "sha": "e02e58bfa1c1585490393b3d378802528ba01833",
-          "lastSyncedAt": "2026-12-14T09:40:44.267Z"
+          "lastSyncedAt": "2026-12-14T09:56:17.599Z"
         }
       ]
     },
