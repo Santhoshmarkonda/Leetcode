@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T10:28:02.515Z",
+  "updatedAt": "2026-12-14T10:28:27.448Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.js",
           "sha": "01b9a22a031370a5dd769910f9c3c6435b1791f2",
           "lastSyncedAt": "2026-12-14T10:06:53.052Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "0143-reorder-list/",
+      "readmePath": "0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0143-reorder-list.java",
+          "path": "0143-reorder-list/0143-reorder-list.java",
+          "sha": "b060fe677e95323d75cf39bf5c7e698dd871a69c",
+          "lastSyncedAt": "2026-12-14T10:28:27.448Z"
         }
       ]
     },
