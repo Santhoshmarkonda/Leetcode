@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-14T08:40:59.452Z",
+  "updatedAt": "2026-12-14T08:45:17.505Z",
   "problems": [
     {
       "frontendId": "301",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.java",
           "sha": "15f42cb6920aac4fa8c024703a2333eb55ed338c",
           "lastSyncedAt": "2026-12-14T08:40:59.452Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1096",
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "problemName": "1096-brace-expansion-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/brace-expansion-ii/",
+      "folderPath": "Leetcode/1096-brace-expansion-ii/",
+      "readmePath": "Leetcode/1096-brace-expansion-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1096-brace-expansion-ii.java",
+          "path": "Leetcode/1096-brace-expansion-ii/1096-brace-expansion-ii.java",
+          "sha": "5276744aa403a6799c9234bf32c81f1c0571b0ef",
+          "lastSyncedAt": "2026-12-14T08:45:17.505Z"
         }
       ]
     }
