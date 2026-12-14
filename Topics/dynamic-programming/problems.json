@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T10:17:53.951Z",
+  "updatedAt": "2026-12-14T10:18:58.773Z",
   "problems": [
     {
       "frontendId": "5",
@@ -184,6 +184,26 @@
           "path": "0213-house-robber-ii/0213-house-robber-ii.java",
           "sha": "a7a571f7258ffda1622a9476ff803105a992b84a",
           "lastSyncedAt": "2026-12-14T10:07:35.932Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "338",
+      "title": "Counting Bits",
+      "slug": "counting-bits",
+      "problemName": "0338-counting-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/counting-bits/",
+      "folderPath": "0338-counting-bits/",
+      "readmePath": "0338-counting-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0338-counting-bits.java",
+          "path": "0338-counting-bits/0338-counting-bits.java",
+          "sha": "020f247d2d0bb683ca500879325d53ce28ea2c7d",
+          "lastSyncedAt": "2026-12-14T10:18:58.773Z"
         }
       ]
     },
