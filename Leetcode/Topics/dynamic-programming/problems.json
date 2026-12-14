@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T09:20:38.398Z",
+  "updatedAt": "2026-12-14T09:27:24.334Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
           "lastSyncedAt": "2026-12-14T08:43:35.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "Leetcode/0053-maximum-subarray/",
+      "readmePath": "Leetcode/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0053-maximum-subarray.java",
+          "path": "Leetcode/0053-maximum-subarray/0053-maximum-subarray.java",
+          "sha": "ae33905ed0428c75621c8142c581c98f22ac3f7b",
+          "lastSyncedAt": "2026-12-14T09:27:24.334Z"
         }
       ]
     },
