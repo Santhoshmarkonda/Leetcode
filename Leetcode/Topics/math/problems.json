@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T08:50:18.579Z",
+  "updatedAt": "2026-12-14T08:51:57.823Z",
   "problems": [
     {
       "frontendId": "7",
@@ -384,6 +384,26 @@
           "path": "Leetcode/3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.java",
           "sha": "3f82d7a2dfc8efcdf3d5f0c2d1e92bcad509b7b3",
           "lastSyncedAt": "2026-12-14T08:38:34.162Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3871",
+      "title": "Count Commas in Range II",
+      "slug": "count-commas-in-range-ii",
+      "problemName": "3871-count-commas-in-range-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-commas-in-range-ii/",
+      "folderPath": "Leetcode/3871-count-commas-in-range-ii/",
+      "readmePath": "Leetcode/3871-count-commas-in-range-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3871-count-commas-in-range-ii.java",
+          "path": "Leetcode/3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.java",
+          "sha": "6381eb985cc855c09f461e6dc04a16c9328381a2",
+          "lastSyncedAt": "2026-12-14T08:51:57.823Z"
         }
       ]
     }
