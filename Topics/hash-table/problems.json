@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hash-table",
+    "name": "Hash Table",
+    "tagId": "6"
+  },
+  "updatedAt": "2026-12-14T07:20:52.596Z",
+  "problems": [
+    {
+      "frontendId": "1460",
+      "title": "Make Two Arrays Equal by Reversing Subarrays",
+      "slug": "make-two-arrays-equal-by-reversing-subarrays",
+      "problemName": "1460-make-two-arrays-equal-by-reversing-subarrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/",
+      "folderPath": "1460-make-two-arrays-equal-by-reversing-subarrays/",
+      "readmePath": "1460-make-two-arrays-equal-by-reversing-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1460-make-two-arrays-equal-by-reversing-subarrays.java",
+          "path": "1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
+          "sha": "6bf7d84abe06d3d0c657de0aadee394ff94da264",
+          "lastSyncedAt": "2026-12-14T07:20:52.596Z"
+        }
+      ]
+    }
+  ]
+}
