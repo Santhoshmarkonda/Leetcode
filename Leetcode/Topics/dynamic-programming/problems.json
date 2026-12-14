@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T08:51:39.674Z",
+  "updatedAt": "2026-12-14T08:51:49.199Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
           "lastSyncedAt": "2026-12-14T08:43:35.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "198",
+      "title": "House Robber",
+      "slug": "house-robber",
+      "problemName": "0198-house-robber",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/house-robber/",
+      "folderPath": "Leetcode/0198-house-robber/",
+      "readmePath": "Leetcode/0198-house-robber/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0198-house-robber.java",
+          "path": "Leetcode/0198-house-robber/0198-house-robber.java",
+          "sha": "ec34e37aad099f780c84b7a6b575a79a34a3f415",
+          "lastSyncedAt": "2026-12-14T08:51:49.199Z"
         }
       ]
     },
