@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T09:11:43.626Z",
+  "updatedAt": "2026-12-14T09:16:23.525Z",
   "problems": [
     {
       "frontendId": "5",
@@ -904,6 +904,26 @@
           "path": "Leetcode/1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "e368349ef75ab1f28a57078b3143a866280c2d5f",
           "lastSyncedAt": "2026-12-14T08:42:07.367Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "Leetcode/1768-merge-strings-alternately/",
+      "readmePath": "Leetcode/1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1768-merge-strings-alternately.java",
+          "path": "Leetcode/1768-merge-strings-alternately/1768-merge-strings-alternately.java",
+          "sha": "3d9713b3b1aa766a32de7cd056308cb1911737ed",
+          "lastSyncedAt": "2026-12-14T09:16:23.525Z"
         }
       ]
     },
