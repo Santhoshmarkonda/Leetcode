@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:46:52.740Z",
+  "updatedAt": "2026-12-14T08:47:05.344Z",
   "problems": [
     {
       "frontendId": "11",
@@ -364,6 +364,26 @@
           "path": "Leetcode/0238-product-of-array-except-self/0238-product-of-array-except-self.java",
           "sha": "62603767f6c61f91115c19192bb7b1977b936ff0",
           "lastSyncedAt": "2026-12-14T08:35:06.473Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "416",
+      "title": "Partition Equal Subset Sum",
+      "slug": "partition-equal-subset-sum",
+      "problemName": "0416-partition-equal-subset-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/",
+      "folderPath": "Leetcode/0416-partition-equal-subset-sum/",
+      "readmePath": "Leetcode/0416-partition-equal-subset-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0416-partition-equal-subset-sum.java",
+          "path": "Leetcode/0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java",
+          "sha": "5a39c44bbedcda6f48dd997641b3e0b7bb221cb6",
+          "lastSyncedAt": "2026-12-14T08:47:05.344Z"
         }
       ]
     },
