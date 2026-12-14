@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:01:16.315Z",
+  "updatedAt": "2026-12-14T09:01:37.812Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1044,6 +1044,26 @@
           "path": "Leetcode/1534-count-good-triplets/1534-count-good-triplets.java",
           "sha": "90e35ca66111fd1fda22da9d8845883d8344b425",
           "lastSyncedAt": "2026-12-14T08:34:28.696Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1563",
+      "title": "Stone Game V",
+      "slug": "stone-game-v",
+      "problemName": "1563-stone-game-v",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-v/",
+      "folderPath": "Leetcode/1563-stone-game-v/",
+      "readmePath": "Leetcode/1563-stone-game-v/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1563-stone-game-v.java",
+          "path": "Leetcode/1563-stone-game-v/1563-stone-game-v.java",
+          "sha": "b1c0618bf77c971f055efd5f1434fd459c3f208b",
+          "lastSyncedAt": "2026-12-14T09:01:37.812Z"
         }
       ]
     },
