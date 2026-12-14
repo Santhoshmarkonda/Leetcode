@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T11:54:51.223Z",
+  "updatedAt": "2026-12-14T11:55:02.267Z",
   "problems": [
     {
       "frontendId": "5",
@@ -623,7 +623,7 @@
           "filename": "0856-score-of-parentheses.java",
           "path": "0856-score-of-parentheses/0856-score-of-parentheses.java",
           "sha": "933feb7a3d11758fc82983673e6e07fd9f95f3fb",
-          "lastSyncedAt": "2026-12-14T11:13:53.591Z"
+          "lastSyncedAt": "2026-12-14T11:55:02.267Z"
         }
       ]
     },
