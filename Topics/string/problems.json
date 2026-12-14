@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T11:18:24.215Z",
+  "updatedAt": "2026-12-14T11:18:40.188Z",
   "problems": [
     {
       "frontendId": "5",
@@ -843,7 +843,7 @@
           "filename": "1520-maximum-number-of-non-overlapping-substrings.java",
           "path": "1520-maximum-number-of-non-overlapping-substrings/1520-maximum-number-of-non-overlapping-substrings.java",
           "sha": "20a21fb834288d357f3fc7f57c8fd84934fb0afc",
-          "lastSyncedAt": "2026-12-14T10:06:13.409Z"
+          "lastSyncedAt": "2026-12-14T11:18:40.188Z"
         }
       ]
     },
