@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T09:10:51.089Z",
+  "updatedAt": "2026-12-14T09:14:41.259Z",
   "problems": [
     {
       "frontendId": "5",
@@ -344,6 +344,26 @@
           "path": "Leetcode/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.java",
           "sha": "88986b7d8fdf568274036869b503ef8b8fa03b84",
           "lastSyncedAt": "2026-12-14T08:51:39.674Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "845",
+      "title": "Longest Mountain in Array",
+      "slug": "longest-mountain-in-array",
+      "problemName": "0845-longest-mountain-in-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-mountain-in-array/",
+      "folderPath": "Leetcode/0845-longest-mountain-in-array/",
+      "readmePath": "Leetcode/0845-longest-mountain-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0845-longest-mountain-in-array.java",
+          "path": "Leetcode/0845-longest-mountain-in-array/0845-longest-mountain-in-array.java",
+          "sha": "7ffc7c9d45d27e615385ab3a499f3765de9022e7",
+          "lastSyncedAt": "2026-12-14T09:14:41.259Z"
         }
       ]
     },
