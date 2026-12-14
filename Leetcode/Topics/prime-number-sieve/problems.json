@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prime-number-sieve",
+    "name": "Prime Number Sieve",
+    "tagId": "122049"
+  },
+  "updatedAt": "2026-12-14T08:56:51.183Z",
+  "problems": [
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "Leetcode/0204-count-primes/",
+      "readmePath": "Leetcode/0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0204-count-primes.js",
+          "path": "Leetcode/0204-count-primes/0204-count-primes.js",
+          "sha": "aa69f3c9895f6e1aac7a746dce159b54def053b0",
+          "lastSyncedAt": "2026-12-14T08:56:51.183Z"
+        }
+      ]
+    }
+  ]
+}
