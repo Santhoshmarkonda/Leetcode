@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T11:15:03.616Z",
+  "updatedAt": "2026-12-14T11:15:46.012Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1883,7 +1883,7 @@
           "filename": "2267-check-if-there-is-a-valid-parentheses-string-path.java",
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.java",
           "sha": "d6855e86f55ea538209c132e8f7ab2204777467c",
-          "lastSyncedAt": "2026-12-14T10:03:32.318Z"
+          "lastSyncedAt": "2026-12-14T11:15:46.012Z"
         }
       ]
     },
