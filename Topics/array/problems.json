@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T12:00:23.928Z",
+  "updatedAt": "2026-12-15T05:47:23.077Z",
   "problems": [
     {
       "frontendId": "1",
@@ -684,6 +684,26 @@
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "9d02ff6cd77cfa05740e9da406ed28269d64898e",
           "lastSyncedAt": "2026-12-14T10:28:02.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "d95255d6f338321cb2a9293763dff2d0ab2a01fe",
+          "lastSyncedAt": "2026-12-15T05:47:23.077Z"
         }
       ]
     },
