@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-14T11:58:06.263Z",
+  "updatedAt": "2026-12-15T05:47:23.077Z",
   "problems": [
     {
       "frontendId": "4",
@@ -44,6 +44,26 @@
           "path": "0148-sort-list/0148-sort-list.java",
           "sha": "9c85cbe18ca572647e801adf1dd368140dd75a45",
           "lastSyncedAt": "2026-12-14T10:14:56.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "d95255d6f338321cb2a9293763dff2d0ab2a01fe",
+          "lastSyncedAt": "2026-12-15T05:47:23.077Z"
         }
       ]
     },
