@@ -6,30 +6,31 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 234 | 111 | 99 | 24 |
+| 2 | 1 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 1 |
+| 2 days | 2 days | 2 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-15 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 1 | 0% |
-| Bucket Sort | 1 | 0% |
-| Counting | 1 | 0% |
-| Divide and Conquer | 1 | 0% |
-| Hash Table | 1 | 0% |
-| Heap (Priority Queue) | 1 | 0% |
-| Quickselect | 1 | 0% |
-| Sorting | 1 | 0% |
+| Array | 2 | 100% |
+| Counting | 2 | 100% |
+| Hash Table | 2 | 100% |
+| Bucket Sort | 1 | 50% |
+| Divide and Conquer | 1 | 50% |
+| Heap (Priority Queue) | 1 | 50% |
+| Quickselect | 1 | 50% |
+| Sorting | 1 | 50% |
 
 ## Topics
 
@@ -37,7 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 123 |
+| [Array](Topics/array/) | 124 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 22 |
@@ -49,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
-| [Counting](Topics/counting/) | 10 |
+| [Counting](Topics/counting/) | 11 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 3 |
@@ -63,7 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Geometry](Topics/geometry/) | 2 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 24 |
-| [Hash Table](Topics/hash-table/) | 49 |
+| [Hash Table](Topics/hash-table/) | 50 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
