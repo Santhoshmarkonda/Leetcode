@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:27:28.493Z",
+  "updatedAt": "2026-12-17T02:27:35.559Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2443,7 +2443,7 @@
           "filename": "3876-construct-uniform-parity-array-ii.java",
           "path": "3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.java",
           "sha": "21f7e94ab1ad8f471f3d98d04e1e6777ac096dad",
-          "lastSyncedAt": "2026-12-14T11:22:34.102Z"
+          "lastSyncedAt": "2026-12-17T02:27:35.559Z"
         }
       ]
     },
