@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T02:24:17.411Z",
+  "updatedAt": "2026-12-17T02:24:24.033Z",
   "problems": [
     {
       "frontendId": "5",
@@ -23,7 +23,7 @@
           "filename": "0005-longest-palindromic-substring.java",
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "ed72f013a2d7bde01a70130b03c06fdeb626544f",
-          "lastSyncedAt": "2026-12-14T11:19:32.726Z"
+          "lastSyncedAt": "2026-12-17T02:24:24.033Z"
         }
       ]
     },
