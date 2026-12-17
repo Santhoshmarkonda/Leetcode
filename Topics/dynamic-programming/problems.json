@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T02:23:43.310Z",
+  "updatedAt": "2026-12-17T02:23:52.040Z",
   "problems": [
     {
       "frontendId": "5",
@@ -483,7 +483,7 @@
           "filename": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java",
           "path": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java",
           "sha": "cd0c8e18386377b2e9e582e7ef4ea2b606bfeec6",
-          "lastSyncedAt": "2026-12-14T11:19:02.303Z"
+          "lastSyncedAt": "2026-12-17T02:23:52.040Z"
         }
       ]
     },
