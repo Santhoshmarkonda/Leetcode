@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:24:12.190Z",
+  "updatedAt": "2026-12-17T03:24:32.937Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.java",
           "sha": "41510562e8c4f1247750054aa721ba1d37cf7088",
           "lastSyncedAt": "2026-12-17T02:48:43.505Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "0014-longest-common-prefix/",
+      "readmePath": "0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0014-longest-common-prefix.java",
+          "path": "0014-longest-common-prefix/0014-longest-common-prefix.java",
+          "sha": "df83f40f5c6620ed237f19b3cc826cd1ad44dd0c",
+          "lastSyncedAt": "2026-12-17T03:24:32.937Z"
         }
       ]
     },
