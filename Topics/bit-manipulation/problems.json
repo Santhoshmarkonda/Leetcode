@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T03:04:38.851Z",
+  "updatedAt": "2026-12-17T03:05:13.993Z",
   "problems": [
     {
       "frontendId": "67",
@@ -103,7 +103,7 @@
           "filename": "1386-cinema-seat-allocation.java",
           "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.java",
           "sha": "518549efbff52236618dba0582a84b96039dbd7b",
-          "lastSyncedAt": "2026-12-17T02:33:21.487Z"
+          "lastSyncedAt": "2026-12-17T03:05:13.993Z"
         }
       ]
     },
