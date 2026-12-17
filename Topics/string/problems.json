@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:34:19.238Z",
+  "updatedAt": "2026-12-17T02:34:36.128Z",
   "problems": [
     {
       "frontendId": "5",
@@ -223,7 +223,7 @@
           "filename": "0227-basic-calculator-ii.java",
           "path": "0227-basic-calculator-ii/0227-basic-calculator-ii.java",
           "sha": "1b7d18297fc3262454ad50857f86a880212ad4d0",
-          "lastSyncedAt": "2026-12-14T10:17:42.275Z"
+          "lastSyncedAt": "2026-12-17T02:34:36.128Z"
         }
       ]
     },
