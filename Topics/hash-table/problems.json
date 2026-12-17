@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T03:23:01.733Z",
+  "updatedAt": "2026-12-17T03:23:12.947Z",
   "problems": [
     {
       "frontendId": "1",
@@ -904,6 +904,26 @@
           "path": "2150-find-all-lonely-numbers-in-the-array/2150-find-all-lonely-numbers-in-the-array.java",
           "sha": "8f030b37833360b6786217113730f90b3082a2b0",
           "lastSyncedAt": "2026-12-17T03:23:01.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2190",
+      "title": "Most Frequent Number Following Key In an Array",
+      "slug": "most-frequent-number-following-key-in-an-array",
+      "problemName": "2190-most-frequent-number-following-key-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-frequent-number-following-key-in-an-array/",
+      "folderPath": "2190-most-frequent-number-following-key-in-an-array/",
+      "readmePath": "2190-most-frequent-number-following-key-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2190-most-frequent-number-following-key-in-an-array.java",
+          "path": "2190-most-frequent-number-following-key-in-an-array/2190-most-frequent-number-following-key-in-an-array.java",
+          "sha": "63a3121fa6dd4299e14566f3f32f715e6fb2519d",
+          "lastSyncedAt": "2026-12-17T03:23:12.947Z"
         }
       ]
     },
