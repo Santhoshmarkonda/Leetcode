@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:27:49.686Z",
+  "updatedAt": "2026-12-17T02:28:13.042Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1783,7 +1783,7 @@
           "filename": "2091-removing-minimum-and-maximum-from-array.java",
           "path": "2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.java",
           "sha": "4b05e65ac459657dc4ea9b51f03f1d2d9a57362c",
-          "lastSyncedAt": "2026-12-14T10:11:16.882Z"
+          "lastSyncedAt": "2026-12-17T02:28:13.042Z"
         }
       ]
     },
