@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-17T02:26:12.968Z",
+  "updatedAt": "2026-12-17T03:00:14.114Z",
   "problems": [
     {
       "frontendId": "2265",
@@ -23,7 +23,7 @@
           "filename": "2265-count-nodes-equal-to-average-of-subtree.java",
           "path": "2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.java",
           "sha": "ab96b0b1340f84e20ff26e0b59169724eb999f22",
-          "lastSyncedAt": "2026-12-17T02:26:12.968Z"
+          "lastSyncedAt": "2026-12-17T03:00:14.114Z"
         }
       ]
     }
