@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T02:39:09.852Z",
+  "updatedAt": "2026-12-17T02:39:46.724Z",
   "problems": [
     {
       "frontendId": "2",
@@ -743,7 +743,7 @@
           "filename": "3345-smallest-divisible-digit-product-i.java",
           "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.java",
           "sha": "a3e22a1a935b022227e8ae4b7b78d17242dbbf0f",
-          "lastSyncedAt": "2026-12-14T10:23:54.920Z"
+          "lastSyncedAt": "2026-12-17T02:39:46.724Z"
         }
       ]
     },
