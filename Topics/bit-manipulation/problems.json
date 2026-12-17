@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T02:09:32.779Z",
+  "updatedAt": "2026-12-17T02:13:36.329Z",
   "problems": [
     {
       "frontendId": "67",
@@ -23,7 +23,7 @@
           "filename": "0067-add-binary.java",
           "path": "0067-add-binary/0067-add-binary.java",
           "sha": "5314781de3f4451169268fca6f204b8901400f98",
-          "lastSyncedAt": "2026-12-14T11:49:18.811Z"
+          "lastSyncedAt": "2026-12-17T02:13:36.329Z"
         }
       ]
     },
