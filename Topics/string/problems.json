@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:47:44.114Z",
+  "updatedAt": "2026-12-17T02:47:50.378Z",
   "problems": [
     {
       "frontendId": "5",
@@ -443,7 +443,7 @@
           "filename": "0424-longest-repeating-character-replacement.java",
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.java",
           "sha": "3d624ce8a6ac15adbecf8a6ad5d1355922d1372e",
-          "lastSyncedAt": "2026-12-17T02:10:43.680Z"
+          "lastSyncedAt": "2026-12-17T02:47:50.378Z"
         }
       ]
     },
