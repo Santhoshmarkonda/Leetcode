@@ -5,7 +5,7 @@
     "name": "Sprague–Grundy Theorem",
     "tagId": "122056"
   },
-  "updatedAt": "2026-12-17T02:38:18.267Z",
+  "updatedAt": "2026-12-17T03:08:58.846Z",
   "problems": [
     {
       "frontendId": "1510",
@@ -23,7 +23,7 @@
           "filename": "1510-stone-game-iv.java",
           "path": "1510-stone-game-iv/1510-stone-game-iv.java",
           "sha": "85fcefbd61355fd91d81541dcb2fbf2cec6ec6c2",
-          "lastSyncedAt": "2026-12-17T02:38:18.267Z"
+          "lastSyncedAt": "2026-12-17T03:08:58.846Z"
         }
       ]
     }
