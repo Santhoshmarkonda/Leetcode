@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:07:33.965Z",
+  "updatedAt": "2026-12-17T03:08:13.735Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2103,7 +2103,7 @@
           "filename": "2958-length-of-longest-subarray-with-at-most-k-frequency.java",
           "path": "2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.java",
           "sha": "263837b9bca83207884cbd67fd3b0e22235b6d34",
-          "lastSyncedAt": "2026-12-17T02:37:26.648Z"
+          "lastSyncedAt": "2026-12-17T03:08:13.735Z"
         }
       ]
     },
