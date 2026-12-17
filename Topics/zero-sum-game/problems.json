@@ -5,7 +5,7 @@
     "name": "Zero-Sum Game",
     "tagId": "122082"
   },
-  "updatedAt": "2026-12-17T03:11:23.706Z",
+  "updatedAt": "2026-12-17T03:11:50.536Z",
   "problems": [
     {
       "frontendId": "486",
@@ -23,7 +23,7 @@
           "filename": "0486-predict-the-winner.java",
           "path": "0486-predict-the-winner/0486-predict-the-winner.java",
           "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
-          "lastSyncedAt": "2026-12-17T02:41:57.903Z"
+          "lastSyncedAt": "2026-12-17T03:11:50.536Z"
         }
       ]
     },
