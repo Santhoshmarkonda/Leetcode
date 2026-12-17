@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T02:56:25.321Z",
+  "updatedAt": "2026-12-17T03:01:39.254Z",
   "problems": [
     {
       "frontendId": "301",
@@ -83,7 +83,7 @@
           "filename": "3568-minimum-moves-to-clean-the-classroom.java",
           "path": "3568-minimum-moves-to-clean-the-classroom/3568-minimum-moves-to-clean-the-classroom.java",
           "sha": "37ab6c1d5c337ad0acb10503390cb4b3ad36132f",
-          "lastSyncedAt": "2026-12-17T02:27:49.686Z"
+          "lastSyncedAt": "2026-12-17T03:01:39.254Z"
         }
       ]
     }
