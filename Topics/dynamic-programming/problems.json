@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T03:14:15.828Z",
+  "updatedAt": "2026-12-17T03:17:53.062Z",
   "problems": [
     {
       "frontendId": "5",
@@ -644,6 +644,26 @@
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.java",
           "sha": "394650fd0cee867afdb5c8158a021a34ca08ceb2",
           "lastSyncedAt": "2026-12-17T03:09:29.019Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3336",
+      "title": "Find the Number of Subsequences With Equal GCD",
+      "slug": "find-the-number-of-subsequences-with-equal-gcd",
+      "problemName": "3336-find-the-number-of-subsequences-with-equal-gcd",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-number-of-subsequences-with-equal-gcd/",
+      "folderPath": "3336-find-the-number-of-subsequences-with-equal-gcd/",
+      "readmePath": "3336-find-the-number-of-subsequences-with-equal-gcd/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3336-find-the-number-of-subsequences-with-equal-gcd.java",
+          "path": "3336-find-the-number-of-subsequences-with-equal-gcd/3336-find-the-number-of-subsequences-with-equal-gcd.java",
+          "sha": "a2ac3521c28ef82987e0a62ffe3f9cd4a10194a3",
+          "lastSyncedAt": "2026-12-17T03:17:53.062Z"
         }
       ]
     },
