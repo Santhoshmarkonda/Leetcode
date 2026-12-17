@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T02:55:28.962Z",
+  "updatedAt": "2026-12-17T02:55:51.294Z",
   "problems": [
     {
       "frontendId": "5",
@@ -603,7 +603,7 @@
           "filename": "2267-check-if-there-is-a-valid-parentheses-string-path.java",
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.java",
           "sha": "d6855e86f55ea538209c132e8f7ab2204777467c",
-          "lastSyncedAt": "2026-12-17T02:20:47.159Z"
+          "lastSyncedAt": "2026-12-17T02:55:51.294Z"
         }
       ]
     },
