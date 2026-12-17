@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T03:22:22.070Z",
+  "updatedAt": "2026-12-17T03:23:01.733Z",
   "problems": [
     {
       "frontendId": "1",
@@ -884,6 +884,26 @@
           "path": "2006-count-number-of-pairs-with-absolute-difference-k/2006-count-number-of-pairs-with-absolute-difference-k.java",
           "sha": "d91f28a02f5d2a5555b6d4ff4002e65567236fa2",
           "lastSyncedAt": "2026-12-17T02:44:12.770Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2150",
+      "title": "Find All Lonely Numbers in the Array",
+      "slug": "find-all-lonely-numbers-in-the-array",
+      "problemName": "2150-find-all-lonely-numbers-in-the-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-lonely-numbers-in-the-array/",
+      "folderPath": "2150-find-all-lonely-numbers-in-the-array/",
+      "readmePath": "2150-find-all-lonely-numbers-in-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2150-find-all-lonely-numbers-in-the-array.java",
+          "path": "2150-find-all-lonely-numbers-in-the-array/2150-find-all-lonely-numbers-in-the-array.java",
+          "sha": "8f030b37833360b6786217113730f90b3082a2b0",
+          "lastSyncedAt": "2026-12-17T03:23:01.733Z"
         }
       ]
     },
