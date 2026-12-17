@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:42:39.680Z",
+  "updatedAt": "2026-12-17T02:44:41.646Z",
   "problems": [
     {
       "frontendId": "5",
@@ -483,7 +483,7 @@
           "filename": "0443-string-compression.java",
           "path": "0443-string-compression/0443-string-compression.java",
           "sha": "751b74605c2847073663debe744a0e3675e9a709",
-          "lastSyncedAt": "2026-12-17T02:07:16.250Z"
+          "lastSyncedAt": "2026-12-17T02:44:41.646Z"
         }
       ]
     },
