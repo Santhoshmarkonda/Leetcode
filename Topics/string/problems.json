@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T03:08:21.933Z",
+  "updatedAt": "2026-12-17T03:08:27.952Z",
   "problems": [
     {
       "frontendId": "5",
@@ -603,7 +603,7 @@
           "filename": "0844-backspace-string-compare.java",
           "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
           "sha": "c8b66bceaaf77216fb9f6cf0d0a253470de85009",
-          "lastSyncedAt": "2026-12-17T02:37:43.843Z"
+          "lastSyncedAt": "2026-12-17T03:08:27.952Z"
         }
       ]
     },
