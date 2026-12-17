@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T02:29:34.758Z",
+  "updatedAt": "2026-12-17T02:30:30.359Z",
   "problems": [
     {
       "frontendId": "5",
@@ -403,7 +403,7 @@
           "filename": "0283-move-zeroes.js",
           "path": "0283-move-zeroes/0283-move-zeroes.js",
           "sha": "818e8fc70258f2571a6749336333027dedb5ac9b",
-          "lastSyncedAt": "2026-12-14T10:13:32.999Z"
+          "lastSyncedAt": "2026-12-17T02:30:30.359Z"
         }
       ]
     },
