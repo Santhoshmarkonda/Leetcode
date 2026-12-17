@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T03:08:27.952Z",
+  "updatedAt": "2026-12-17T03:09:29.019Z",
   "problems": [
     {
       "frontendId": "5",
@@ -983,7 +983,7 @@
           "filename": "3302-find-the-lexicographically-smallest-valid-sequence.java",
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.java",
           "sha": "394650fd0cee867afdb5c8158a021a34ca08ceb2",
-          "lastSyncedAt": "2026-12-17T02:38:57.573Z"
+          "lastSyncedAt": "2026-12-17T03:09:29.019Z"
         }
       ]
     },
