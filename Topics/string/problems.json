@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:20:59.878Z",
+  "updatedAt": "2026-12-17T02:21:07.466Z",
   "problems": [
     {
       "frontendId": "5",
@@ -783,7 +783,7 @@
           "filename": "1190-reverse-substrings-between-each-pair-of-parentheses.java",
           "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.java",
           "sha": "cafbca56ef73d6c962b6c2d32acae09f92e2848f",
-          "lastSyncedAt": "2026-12-14T11:16:10.340Z"
+          "lastSyncedAt": "2026-12-17T02:21:07.466Z"
         }
       ]
     },
