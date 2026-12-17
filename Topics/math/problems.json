@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T02:33:42.983Z",
+  "updatedAt": "2026-12-17T02:34:11.257Z",
   "problems": [
     {
       "frontendId": "2",
@@ -383,7 +383,7 @@
           "filename": "0989-add-to-array-form-of-integer.java",
           "path": "0989-add-to-array-form-of-integer/0989-add-to-array-form-of-integer.java",
           "sha": "09bc1a977a6cd78c88047017cae386a325a0cc58",
-          "lastSyncedAt": "2026-12-14T10:17:12.787Z"
+          "lastSyncedAt": "2026-12-17T02:34:11.257Z"
         }
       ]
     },
