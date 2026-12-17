@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T03:16:57.269Z",
+  "updatedAt": "2026-12-17T03:19:05.130Z",
   "problems": [
     {
       "frontendId": "4",
@@ -184,6 +184,26 @@
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "9d02ff6cd77cfa05740e9da406ed28269d64898e",
           "lastSyncedAt": "2026-12-17T03:12:43.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "0350-intersection-of-two-arrays-ii/",
+      "readmePath": "0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0350-intersection-of-two-arrays-ii.java",
+          "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
+          "sha": "507dbf40d4a0251737de0fc41b726004ca688e4f",
+          "lastSyncedAt": "2026-12-17T03:19:05.130Z"
         }
       ]
     },
