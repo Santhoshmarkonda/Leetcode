@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T02:35:10.232Z",
+  "updatedAt": "2026-12-17T02:38:57.573Z",
   "problems": [
     {
       "frontendId": "11",
@@ -403,7 +403,7 @@
           "filename": "3302-find-the-lexicographically-smallest-valid-sequence.java",
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.java",
           "sha": "394650fd0cee867afdb5c8158a021a34ca08ceb2",
-          "lastSyncedAt": "2026-12-14T10:22:56.235Z"
+          "lastSyncedAt": "2026-12-17T02:38:57.573Z"
         }
       ]
     },
