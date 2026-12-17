@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-17T02:54:21.949Z",
+  "updatedAt": "2026-12-17T02:54:31.778Z",
   "problems": [
     {
       "frontendId": "20",
@@ -103,7 +103,7 @@
           "filename": "0856-score-of-parentheses.java",
           "path": "0856-score-of-parentheses/0856-score-of-parentheses.java",
           "sha": "933feb7a3d11758fc82983673e6e07fd9f95f3fb",
-          "lastSyncedAt": "2026-12-17T02:19:18.009Z"
+          "lastSyncedAt": "2026-12-17T02:54:31.778Z"
         }
       ]
     },
