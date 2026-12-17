@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:05:39.846Z",
+  "updatedAt": "2026-12-17T03:05:47.688Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1083,7 +1083,7 @@
           "filename": "0989-add-to-array-form-of-integer.java",
           "path": "0989-add-to-array-form-of-integer/0989-add-to-array-form-of-integer.java",
           "sha": "09bc1a977a6cd78c88047017cae386a325a0cc58",
-          "lastSyncedAt": "2026-12-17T02:34:11.257Z"
+          "lastSyncedAt": "2026-12-17T03:05:47.688Z"
         }
       ]
     },
