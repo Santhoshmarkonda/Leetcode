@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T02:17:23.985Z",
+  "updatedAt": "2026-12-17T02:19:27.366Z",
   "problems": [
     {
       "frontendId": "5",
@@ -323,7 +323,7 @@
           "filename": "0678-valid-parenthesis-string.java",
           "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
           "sha": "284141d9abefe89e63f3573c0dfab7d7dc66848b",
-          "lastSyncedAt": "2026-12-14T11:55:19.785Z"
+          "lastSyncedAt": "2026-12-17T02:19:27.366Z"
         }
       ]
     },
