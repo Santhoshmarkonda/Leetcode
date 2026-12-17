@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:57:23.643Z",
+  "updatedAt": "2026-12-17T02:57:37.659Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2263,7 +2263,7 @@
           "filename": "3525-find-x-value-of-array-ii.java",
           "path": "3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.java",
           "sha": "9f78472cae2869e632de77e88d9193e21cc03277",
-          "lastSyncedAt": "2026-12-17T02:22:42.193Z"
+          "lastSyncedAt": "2026-12-17T02:57:37.659Z"
         }
       ]
     },
