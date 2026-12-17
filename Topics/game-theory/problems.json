@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-12-17T02:30:04.565Z",
+  "updatedAt": "2026-12-17T02:34:45.960Z",
   "problems": [
     {
       "frontendId": "486",
@@ -123,7 +123,7 @@
           "filename": "1563-stone-game-v.java",
           "path": "1563-stone-game-v/1563-stone-game-v.java",
           "sha": "b1c0618bf77c971f055efd5f1434fd459c3f208b",
-          "lastSyncedAt": "2026-12-14T10:17:53.951Z"
+          "lastSyncedAt": "2026-12-17T02:34:45.960Z"
         }
       ]
     },
