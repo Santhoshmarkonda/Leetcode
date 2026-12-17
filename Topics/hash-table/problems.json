@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T03:02:19.569Z",
+  "updatedAt": "2026-12-17T03:02:45.388Z",
   "problems": [
     {
       "frontendId": "1",
@@ -943,7 +943,7 @@
           "filename": "3718-smallest-missing-multiple-of-k.java",
           "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.java",
           "sha": "a3a6ec6d6ae2a6ba84fc92241a33dff2cc2e9caa",
-          "lastSyncedAt": "2026-12-17T02:29:24.925Z"
+          "lastSyncedAt": "2026-12-17T03:02:45.388Z"
         }
       ]
     },
