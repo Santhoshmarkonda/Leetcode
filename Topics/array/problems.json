@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:55:51.294Z",
+  "updatedAt": "2026-12-17T02:56:14.090Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1643,7 +1643,7 @@
           "filename": "1807-evaluate-the-bracket-pairs-of-a-string.java",
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.java",
           "sha": "76ee87d1542a18759c30f3b1fdfabd55f901fcf1",
-          "lastSyncedAt": "2026-12-17T02:21:15.292Z"
+          "lastSyncedAt": "2026-12-17T02:56:14.090Z"
         }
       ]
     },
