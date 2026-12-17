@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T03:18:15.518Z",
+  "updatedAt": "2026-12-17T03:20:32.970Z",
   "problems": [
     {
       "frontendId": "4",
@@ -64,6 +64,26 @@
           "path": "0169-majority-element/0169-majority-element.java",
           "sha": "43bb4f68f683c0e9e47a907886d427c882dc7793",
           "lastSyncedAt": "2026-12-17T03:18:15.518Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "problemName": "0191-number-of-1-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+      "folderPath": "0191-number-of-1-bits/",
+      "readmePath": "0191-number-of-1-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0191-number-of-1-bits.java",
+          "path": "0191-number-of-1-bits/0191-number-of-1-bits.java",
+          "sha": "6f9209f0630470ce1a866b2b3adc43188d6a264e",
+          "lastSyncedAt": "2026-12-17T03:20:32.970Z"
         }
       ]
     },
