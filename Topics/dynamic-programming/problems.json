@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T02:59:15.625Z",
+  "updatedAt": "2026-12-17T02:59:19.600Z",
   "problems": [
     {
       "frontendId": "5",
@@ -623,7 +623,7 @@
           "filename": "2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "sha": "55399bc6c9c13176d7df3f443cd9438ab45a5f7a",
-          "lastSyncedAt": "2026-12-17T02:24:56.329Z"
+          "lastSyncedAt": "2026-12-17T02:59:19.600Z"
         }
       ]
     },
