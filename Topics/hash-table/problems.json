@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T03:01:39.254Z",
+  "updatedAt": "2026-12-17T03:02:19.569Z",
   "problems": [
     {
       "frontendId": "1",
@@ -983,7 +983,7 @@
           "filename": "3720-lexicographically-smallest-permutation-greater-than-target.java",
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.java",
           "sha": "300ea5279cf0a0916eba61c7cc606308733b753d",
-          "lastSyncedAt": "2026-12-17T02:28:46.845Z"
+          "lastSyncedAt": "2026-12-17T03:02:19.569Z"
         }
       ]
     },
