@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T02:49:07.058Z",
+  "updatedAt": "2026-12-17T02:49:59.612Z",
   "problems": [
     {
       "frontendId": "238",
@@ -23,7 +23,7 @@
           "filename": "0238-product-of-array-except-self.java",
           "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.java",
           "sha": "62603767f6c61f91115c19192bb7b1977b936ff0",
-          "lastSyncedAt": "2026-12-17T02:13:15.084Z"
+          "lastSyncedAt": "2026-12-17T02:49:59.612Z"
         }
       ]
     },
