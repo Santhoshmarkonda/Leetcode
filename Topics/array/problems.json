@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:47:56.316Z",
+  "updatedAt": "2026-12-17T02:48:11.939Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1983,7 +1983,7 @@
           "filename": "2760-longest-even-odd-subarray-with-threshold.java",
           "path": "2760-longest-even-odd-subarray-with-threshold/2760-longest-even-odd-subarray-with-threshold.java",
           "sha": "baa567806ac1d4e2a9f7809949741b5098fbf265",
-          "lastSyncedAt": "2026-12-17T02:11:07.730Z"
+          "lastSyncedAt": "2026-12-17T02:48:11.939Z"
         }
       ]
     },
