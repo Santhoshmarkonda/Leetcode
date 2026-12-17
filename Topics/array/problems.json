@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:13:15.084Z",
+  "updatedAt": "2026-12-17T02:13:21.053Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2363,7 +2363,7 @@
           "filename": "3719-longest-balanced-subarray-i.java",
           "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.java",
           "sha": "0a9c6fe064096bf837f50e858567a41285e0b64d",
-          "lastSyncedAt": "2026-12-14T11:49:02.834Z"
+          "lastSyncedAt": "2026-12-17T02:13:21.053Z"
         }
       ]
     },
