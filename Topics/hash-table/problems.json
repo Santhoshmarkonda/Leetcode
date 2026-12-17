@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T02:58:14.505Z",
+  "updatedAt": "2026-12-17T02:58:33.360Z",
   "problems": [
     {
       "frontendId": "1",
@@ -543,7 +543,7 @@
           "filename": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java",
           "path": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java",
           "sha": "cd0c8e18386377b2e9e582e7ef4ea2b606bfeec6",
-          "lastSyncedAt": "2026-12-17T02:23:52.040Z"
+          "lastSyncedAt": "2026-12-17T02:58:33.360Z"
         }
       ]
     },
