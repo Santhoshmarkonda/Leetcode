@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T02:49:07.058Z",
+  "updatedAt": "2026-12-17T02:49:48.852Z",
   "problems": [
     {
       "frontendId": "2",
@@ -243,7 +243,7 @@
           "filename": "0367-valid-perfect-square.java",
           "path": "0367-valid-perfect-square/0367-valid-perfect-square.java",
           "sha": "0c9289680b6242ece87f2b063b2712b81845495a",
-          "lastSyncedAt": "2026-12-17T02:13:02.478Z"
+          "lastSyncedAt": "2026-12-17T02:49:48.852Z"
         }
       ]
     },
