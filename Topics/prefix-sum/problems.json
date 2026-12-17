@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T02:57:23.643Z",
+  "updatedAt": "2026-12-17T02:59:06.186Z",
   "problems": [
     {
       "frontendId": "238",
@@ -183,7 +183,7 @@
           "filename": "1621-number-of-sets-of-k-non-overlapping-line-segments.java",
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.java",
           "sha": "bc37a8d041c21907cc8e0887e1afcedc0844caf0",
-          "lastSyncedAt": "2026-12-17T02:24:35.842Z"
+          "lastSyncedAt": "2026-12-17T02:59:06.186Z"
         }
       ]
     },
