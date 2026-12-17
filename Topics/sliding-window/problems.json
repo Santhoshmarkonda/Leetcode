@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T03:08:13.735Z",
+  "updatedAt": "2026-12-17T03:09:50.456Z",
   "problems": [
     {
       "frontendId": "219",
@@ -63,7 +63,7 @@
           "filename": "0438-find-all-anagrams-in-a-string.java",
           "path": "0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java",
           "sha": "3949534be579b203e229e966704011d6745a0ede",
-          "lastSyncedAt": "2026-12-17T02:39:25.527Z"
+          "lastSyncedAt": "2026-12-17T03:09:50.456Z"
         }
       ]
     },
