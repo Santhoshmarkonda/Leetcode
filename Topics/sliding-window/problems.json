@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T02:48:16.483Z",
+  "updatedAt": "2026-12-17T02:48:24.144Z",
   "problems": [
     {
       "frontendId": "219",
@@ -483,7 +483,7 @@
           "filename": "3258-count-substrings-that-satisfy-k-constraint-i.java",
           "path": "3258-count-substrings-that-satisfy-k-constraint-i/3258-count-substrings-that-satisfy-k-constraint-i.java",
           "sha": "48f0a154c5201a7c654124debe47845dcc07a95e",
-          "lastSyncedAt": "2026-12-17T02:11:19.561Z"
+          "lastSyncedAt": "2026-12-17T02:48:24.144Z"
         }
       ]
     }
