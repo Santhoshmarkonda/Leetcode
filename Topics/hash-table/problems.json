@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T02:44:12.770Z",
+  "updatedAt": "2026-12-17T02:44:20.331Z",
   "problems": [
     {
       "frontendId": "1",
@@ -263,7 +263,7 @@
           "filename": "0347-top-k-frequent-elements.java",
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
           "sha": "d95255d6f338321cb2a9293763dff2d0ab2a01fe",
-          "lastSyncedAt": "2026-12-17T02:06:53.877Z"
+          "lastSyncedAt": "2026-12-17T02:44:20.331Z"
         }
       ]
     },
