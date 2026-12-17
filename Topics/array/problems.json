@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:13:48.129Z",
+  "updatedAt": "2026-12-17T03:13:58.042Z",
   "problems": [
     {
       "frontendId": "1",
@@ -343,7 +343,7 @@
           "filename": "0074-search-a-2d-matrix.java",
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
           "sha": "5def0d59f616ebb71b31ebbbaa79e112d62abfc0",
-          "lastSyncedAt": "2026-12-14T10:29:48.205Z"
+          "lastSyncedAt": "2026-12-17T03:13:58.042Z"
         }
       ]
     },
