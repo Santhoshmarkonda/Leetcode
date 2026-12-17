@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:25:11.786Z",
+  "updatedAt": "2026-12-17T02:26:50.098Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1163,7 +1163,7 @@
           "filename": "2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
           "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
           "sha": "017c0921806403cb142561ce4300238b4257b68b",
-          "lastSyncedAt": "2026-12-14T11:21:50.152Z"
+          "lastSyncedAt": "2026-12-17T02:26:50.098Z"
         }
       ]
     },
