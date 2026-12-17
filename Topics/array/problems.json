@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:16:57.269Z",
+  "updatedAt": "2026-12-17T03:17:29.624Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2484,6 +2484,26 @@
           "path": "3731-find-missing-elements/3731-find-missing-elements.java",
           "sha": "5a964744adc4cd9b4f831344d911b7a66e7867c4",
           "lastSyncedAt": "2026-12-17T03:10:35.189Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3867",
+      "title": "Sum of GCD of Formed Pairs",
+      "slug": "sum-of-gcd-of-formed-pairs",
+      "problemName": "3867-sum-of-gcd-of-formed-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/",
+      "folderPath": "3867-sum-of-gcd-of-formed-pairs/",
+      "readmePath": "3867-sum-of-gcd-of-formed-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3867-sum-of-gcd-of-formed-pairs.java",
+          "path": "3867-sum-of-gcd-of-formed-pairs/3867-sum-of-gcd-of-formed-pairs.java",
+          "sha": "e26f7e84f50dabe98ef4dbcc1813d54a3aef894a",
+          "lastSyncedAt": "2026-12-17T03:17:29.624Z"
         }
       ]
     },
