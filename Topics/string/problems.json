@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:58:46.895Z",
+  "updatedAt": "2026-12-17T02:58:52.168Z",
   "problems": [
     {
       "frontendId": "5",
@@ -283,7 +283,7 @@
           "filename": "0344-reverse-string.js",
           "path": "0344-reverse-string/0344-reverse-string.js",
           "sha": "e9f44d3b4a5223f5d680249706cd50dd6c35378c",
-          "lastSyncedAt": "2026-12-17T02:24:17.411Z"
+          "lastSyncedAt": "2026-12-17T02:58:52.168Z"
         }
       ]
     },
