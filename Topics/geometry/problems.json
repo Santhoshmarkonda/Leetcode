@@ -5,7 +5,7 @@
     "name": "Geometry",
     "tagId": "38"
   },
-  "updatedAt": "2026-12-17T02:23:23.363Z",
+  "updatedAt": "2026-12-17T02:25:21.315Z",
   "problems": [
     {
       "frontendId": "836",
@@ -23,7 +23,7 @@
           "filename": "0836-rectangle-overlap.java",
           "path": "0836-rectangle-overlap/0836-rectangle-overlap.java",
           "sha": "bacbbf37da77f026ae026fc839ab6a4f17bf84be",
-          "lastSyncedAt": "2026-12-14T11:20:25.539Z"
+          "lastSyncedAt": "2026-12-17T02:25:21.315Z"
         }
       ]
     },
