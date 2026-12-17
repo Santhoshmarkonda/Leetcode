@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T03:17:53.062Z",
+  "updatedAt": "2026-12-17T03:18:35.920Z",
   "problems": [
     {
       "frontendId": "2",
@@ -964,6 +964,26 @@
           "path": "3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.java",
           "sha": "3f82d7a2dfc8efcdf3d5f0c2d1e92bcad509b7b3",
           "lastSyncedAt": "2026-12-17T02:52:35.968Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3754",
+      "title": "Concatenate Non-Zero Digits and Multiply by Sum I",
+      "slug": "concatenate-non-zero-digits-and-multiply-by-sum-i",
+      "problemName": "3754-concatenate-non-zero-digits-and-multiply-by-sum-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/",
+      "folderPath": "3754-concatenate-non-zero-digits-and-multiply-by-sum-i/",
+      "readmePath": "3754-concatenate-non-zero-digits-and-multiply-by-sum-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3754-concatenate-non-zero-digits-and-multiply-by-sum-i.java",
+          "path": "3754-concatenate-non-zero-digits-and-multiply-by-sum-i/3754-concatenate-non-zero-digits-and-multiply-by-sum-i.java",
+          "sha": "4f02034d9817c7fa6f5dcacb821fbe19971c1b4f",
+          "lastSyncedAt": "2026-12-17T03:18:35.920Z"
         }
       ]
     },
