@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T02:43:38.629Z",
+  "updatedAt": "2026-12-17T02:44:12.770Z",
   "problems": [
     {
       "frontendId": "1",
@@ -703,7 +703,7 @@
           "filename": "2006-count-number-of-pairs-with-absolute-difference-k.java",
           "path": "2006-count-number-of-pairs-with-absolute-difference-k/2006-count-number-of-pairs-with-absolute-difference-k.java",
           "sha": "d91f28a02f5d2a5555b6d4ff4002e65567236fa2",
-          "lastSyncedAt": "2026-12-17T02:06:43.996Z"
+          "lastSyncedAt": "2026-12-17T02:44:12.770Z"
         }
       ]
     },
