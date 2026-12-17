@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T02:38:08.450Z",
+  "updatedAt": "2026-12-17T02:40:28.807Z",
   "problems": [
     {
       "frontendId": "15",
@@ -643,7 +643,7 @@
           "filename": "3731-find-missing-elements.java",
           "path": "3731-find-missing-elements/3731-find-missing-elements.java",
           "sha": "5a964744adc4cd9b4f831344d911b7a66e7867c4",
-          "lastSyncedAt": "2026-12-14T10:24:45.603Z"
+          "lastSyncedAt": "2026-12-17T02:40:28.807Z"
         }
       ]
     }
