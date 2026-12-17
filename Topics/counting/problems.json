@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T03:18:15.518Z",
+  "updatedAt": "2026-12-17T03:23:01.733Z",
   "problems": [
     {
       "frontendId": "169",
@@ -164,6 +164,26 @@
           "path": "2029-stone-game-ix/2029-stone-game-ix.java",
           "sha": "512700272385c08d317ff96e05631919f6407e9b",
           "lastSyncedAt": "2026-12-17T03:06:31.298Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2150",
+      "title": "Find All Lonely Numbers in the Array",
+      "slug": "find-all-lonely-numbers-in-the-array",
+      "problemName": "2150-find-all-lonely-numbers-in-the-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-lonely-numbers-in-the-array/",
+      "folderPath": "2150-find-all-lonely-numbers-in-the-array/",
+      "readmePath": "2150-find-all-lonely-numbers-in-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2150-find-all-lonely-numbers-in-the-array.java",
+          "path": "2150-find-all-lonely-numbers-in-the-array/2150-find-all-lonely-numbers-in-the-array.java",
+          "sha": "8f030b37833360b6786217113730f90b3082a2b0",
+          "lastSyncedAt": "2026-12-17T03:23:01.733Z"
         }
       ]
     },
