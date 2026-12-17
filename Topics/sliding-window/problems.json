@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T03:00:48.061Z",
+  "updatedAt": "2026-12-17T03:01:18.658Z",
   "problems": [
     {
       "frontendId": "219",
@@ -283,7 +283,7 @@
           "filename": "1652-defuse-the-bomb.java",
           "path": "1652-defuse-the-bomb/1652-defuse-the-bomb.java",
           "sha": "34bec2e2e5ac0c3d445c1be00ff1b1913f603554",
-          "lastSyncedAt": "2026-12-17T02:27:28.493Z"
+          "lastSyncedAt": "2026-12-17T03:01:18.658Z"
         }
       ]
     },
