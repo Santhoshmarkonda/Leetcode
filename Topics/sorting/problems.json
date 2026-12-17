@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T02:54:09.047Z",
+  "updatedAt": "2026-12-17T02:55:00.379Z",
   "problems": [
     {
       "frontendId": "15",
@@ -63,7 +63,7 @@
           "filename": "0018-4sum.java",
           "path": "0018-4sum/0018-4sum.java",
           "sha": "39ec7016f2398f5d6caf39f24e10ff816dfb4a79",
-          "lastSyncedAt": "2026-12-17T02:19:43.840Z"
+          "lastSyncedAt": "2026-12-17T02:55:00.379Z"
         }
       ]
     },
