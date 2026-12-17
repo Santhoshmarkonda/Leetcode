@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T02:41:57.903Z",
+  "updatedAt": "2026-12-17T02:52:51.015Z",
   "problems": [
     {
       "frontendId": "5",
@@ -503,7 +503,7 @@
           "filename": "1493-longest-subarray-of-1s-after-deleting-one-element.java",
           "path": "1493-longest-subarray-of-1s-after-deleting-one-element/1493-longest-subarray-of-1s-after-deleting-one-element.java",
           "sha": "ae742970380ab4a7e62113ca2e3ecffb702e2861",
-          "lastSyncedAt": "2026-12-17T02:17:23.985Z"
+          "lastSyncedAt": "2026-12-17T02:52:51.015Z"
         }
       ]
     },
