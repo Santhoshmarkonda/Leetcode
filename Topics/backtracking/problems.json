@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-17T02:39:09.852Z",
+  "updatedAt": "2026-12-17T02:48:51.015Z",
   "problems": [
     {
       "frontendId": "22",
@@ -43,7 +43,7 @@
           "filename": "0037-sudoku-solver.java",
           "path": "0037-sudoku-solver/0037-sudoku-solver.java",
           "sha": "93de9955d9a8fc935813f94e83b6ea2c1785dac2",
-          "lastSyncedAt": "2026-12-17T02:11:50.081Z"
+          "lastSyncedAt": "2026-12-17T02:48:51.015Z"
         }
       ]
     },
