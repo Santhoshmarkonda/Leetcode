@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T02:25:38.523Z",
+  "updatedAt": "2026-12-17T02:28:23.828Z",
   "problems": [
     {
       "frontendId": "15",
@@ -523,7 +523,7 @@
           "filename": "2948-make-lexicographically-smallest-array-by-swapping-elements.java",
           "path": "2948-make-lexicographically-smallest-array-by-swapping-elements/2948-make-lexicographically-smallest-array-by-swapping-elements.java",
           "sha": "f90a9152ea731d93acdf2144bff8bc82b337e32c",
-          "lastSyncedAt": "2026-12-14T10:11:26.530Z"
+          "lastSyncedAt": "2026-12-17T02:28:23.828Z"
         }
       ]
     },
