@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T03:05:13.993Z",
+  "updatedAt": "2026-12-17T03:06:51.110Z",
   "problems": [
     {
       "frontendId": "67",
@@ -203,7 +203,7 @@
           "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.java",
           "path": "3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.java",
           "sha": "f87aa2f362301a8894ca6186c7e18f8a141e433e",
-          "lastSyncedAt": "2026-12-17T02:35:47.424Z"
+          "lastSyncedAt": "2026-12-17T03:06:51.110Z"
         }
       ]
     }
