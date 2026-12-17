@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:14:27.593Z",
+  "updatedAt": "2026-12-17T03:14:34.169Z",
   "problems": [
     {
       "frontendId": "1",
@@ -943,7 +943,7 @@
           "filename": "0875-koko-eating-bananas.java",
           "path": "0875-koko-eating-bananas/0875-koko-eating-bananas.java",
           "sha": "10efb3b0560dd4c6d033a0809334306c7e005b34",
-          "lastSyncedAt": "2026-12-14T10:30:36.142Z"
+          "lastSyncedAt": "2026-12-17T03:14:34.169Z"
         }
       ]
     },
