@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T03:08:27.952Z",
+  "updatedAt": "2026-12-17T03:16:46.124Z",
   "problems": [
     {
       "frontendId": "54",
@@ -104,6 +104,26 @@
           "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
           "sha": "c8b66bceaaf77216fb9f6cf0d0a253470de85009",
           "lastSyncedAt": "2026-12-17T03:08:27.952Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1260",
+      "title": "Shift 2D Grid",
+      "slug": "shift-2d-grid",
+      "problemName": "1260-shift-2d-grid",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shift-2d-grid/",
+      "folderPath": "1260-shift-2d-grid/",
+      "readmePath": "1260-shift-2d-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1260-shift-2d-grid.java",
+          "path": "1260-shift-2d-grid/1260-shift-2d-grid.java",
+          "sha": "f6502aa8aa52b11d1f664811d6f5daea9b3594e4",
+          "lastSyncedAt": "2026-12-17T03:16:46.124Z"
         }
       ]
     },
