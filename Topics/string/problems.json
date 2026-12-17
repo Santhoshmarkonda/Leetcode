@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T03:09:50.456Z",
+  "updatedAt": "2026-12-17T03:09:58.737Z",
   "problems": [
     {
       "frontendId": "5",
@@ -523,7 +523,7 @@
           "filename": "0567-permutation-in-string.java",
           "path": "0567-permutation-in-string/0567-permutation-in-string.java",
           "sha": "77e2a027fc823cfe0aa930e4d4f832ed28af9295",
-          "lastSyncedAt": "2026-12-17T02:39:35.053Z"
+          "lastSyncedAt": "2026-12-17T03:09:58.737Z"
         }
       ]
     },
