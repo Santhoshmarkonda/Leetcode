@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T02:18:01.697Z",
+  "updatedAt": "2026-12-17T02:18:55.144Z",
   "problems": [
     {
       "frontendId": "11",
@@ -123,7 +123,7 @@
           "filename": "0881-boats-to-save-people.java",
           "path": "0881-boats-to-save-people/0881-boats-to-save-people.java",
           "sha": "59bb0eafdfc0c0bd25d8630f4bcc203ed6b74aca",
-          "lastSyncedAt": "2026-12-14T11:54:35.233Z"
+          "lastSyncedAt": "2026-12-17T02:18:55.144Z"
         }
       ]
     },
