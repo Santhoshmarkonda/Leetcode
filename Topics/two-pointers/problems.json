@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T03:14:15.828Z",
+  "updatedAt": "2026-12-17T03:15:07.875Z",
   "problems": [
     {
       "frontendId": "5",
@@ -743,7 +743,7 @@
           "filename": "0922-sort-array-by-parity-ii.java",
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "0b21ff840e61441f236c8ee57f5334fe47fd1da5",
-          "lastSyncedAt": "2026-12-14T10:31:23.753Z"
+          "lastSyncedAt": "2026-12-17T03:15:07.875Z"
         }
       ]
     },
