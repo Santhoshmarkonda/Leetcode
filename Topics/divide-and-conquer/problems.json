@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T02:59:54.876Z",
+  "updatedAt": "2026-12-17T03:04:26.629Z",
   "problems": [
     {
       "frontendId": "4",
@@ -43,7 +43,7 @@
           "filename": "0148-sort-list.java",
           "path": "0148-sort-list/0148-sort-list.java",
           "sha": "9c85cbe18ca572647e801adf1dd368140dd75a45",
-          "lastSyncedAt": "2026-12-17T02:31:53.321Z"
+          "lastSyncedAt": "2026-12-17T03:04:26.629Z"
         }
       ]
     },
