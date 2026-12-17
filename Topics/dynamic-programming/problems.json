@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T02:19:53.470Z",
+  "updatedAt": "2026-12-17T02:20:04.582Z",
   "problems": [
     {
       "frontendId": "5",
@@ -83,7 +83,7 @@
           "filename": "0042-trapping-rain-water.java",
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
-          "lastSyncedAt": "2026-12-14T11:15:03.616Z"
+          "lastSyncedAt": "2026-12-17T02:20:04.582Z"
         }
       ]
     },
