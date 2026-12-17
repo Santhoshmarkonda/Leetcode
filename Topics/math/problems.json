@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T02:34:45.960Z",
+  "updatedAt": "2026-12-17T02:34:58.569Z",
   "problems": [
     {
       "frontendId": "2",
@@ -163,7 +163,7 @@
           "filename": "0150-evaluate-reverse-polish-notation.java",
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "7f41e22e5b895c8d58b4dfa3330c5549a8c6ed4e",
-          "lastSyncedAt": "2026-12-14T10:18:09.611Z"
+          "lastSyncedAt": "2026-12-17T02:34:58.569Z"
         }
       ]
     },
