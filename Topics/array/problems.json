@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:18:15.518Z",
+  "updatedAt": "2026-12-17T03:18:41.973Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1264,6 +1264,26 @@
           "path": "1260-shift-2d-grid/1260-shift-2d-grid.java",
           "sha": "f6502aa8aa52b11d1f664811d6f5daea9b3594e4",
           "lastSyncedAt": "2026-12-17T03:16:46.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1288",
+      "title": "Remove Covered Intervals",
+      "slug": "remove-covered-intervals",
+      "problemName": "1288-remove-covered-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-covered-intervals/",
+      "folderPath": "1288-remove-covered-intervals/",
+      "readmePath": "1288-remove-covered-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1288-remove-covered-intervals.java",
+          "path": "1288-remove-covered-intervals/1288-remove-covered-intervals.java",
+          "sha": "0ddb305950f3c314e12ea0fb7b094e55f0c808dd",
+          "lastSyncedAt": "2026-12-17T03:18:41.973Z"
         }
       ]
     },
