@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T02:16:40.912Z",
+  "updatedAt": "2026-12-17T02:17:23.985Z",
   "problems": [
     {
       "frontendId": "219",
@@ -263,7 +263,7 @@
           "filename": "1493-longest-subarray-of-1s-after-deleting-one-element.java",
           "path": "1493-longest-subarray-of-1s-after-deleting-one-element/1493-longest-subarray-of-1s-after-deleting-one-element.java",
           "sha": "ae742970380ab4a7e62113ca2e3ecffb702e2861",
-          "lastSyncedAt": "2026-12-14T11:52:44.740Z"
+          "lastSyncedAt": "2026-12-17T02:17:23.985Z"
         }
       ]
     },
