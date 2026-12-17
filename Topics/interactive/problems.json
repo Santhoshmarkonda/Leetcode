@@ -5,7 +5,7 @@
     "name": "Interactive",
     "tagId": "61059"
   },
-  "updatedAt": "2026-12-17T03:14:53.031Z",
+  "updatedAt": "2026-12-17T03:15:00.574Z",
   "problems": [
     {
       "frontendId": "278",
@@ -23,7 +23,7 @@
           "filename": "0278-first-bad-version.java",
           "path": "0278-first-bad-version/0278-first-bad-version.java",
           "sha": "941dbaf2e4eed67ff371e1b4918037c9da9bd614",
-          "lastSyncedAt": "2026-12-14T10:31:12.698Z"
+          "lastSyncedAt": "2026-12-17T03:15:00.574Z"
         }
       ]
     },
