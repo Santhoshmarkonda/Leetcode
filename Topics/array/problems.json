@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:08:37.877Z",
+  "updatedAt": "2026-12-17T03:08:51.111Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2123,7 +2123,7 @@
           "filename": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum.java",
           "path": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum/2996-smallest-missing-integer-greater-than-sequential-prefix-sum.java",
           "sha": "8b29115fde515d4247ad7a2e7bf9f8cce5095172",
-          "lastSyncedAt": "2026-12-17T02:38:08.450Z"
+          "lastSyncedAt": "2026-12-17T03:08:51.111Z"
         }
       ]
     },
