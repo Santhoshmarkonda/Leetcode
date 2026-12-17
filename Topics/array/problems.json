@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:31:25.131Z",
+  "updatedAt": "2026-12-17T02:31:34.873Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2163,7 +2163,7 @@
           "filename": "3116-kth-smallest-amount-with-single-denomination-combination.java",
           "path": "3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.java",
           "sha": "3d4305fee6941590f3a5bdab27e543af8c7fc610",
-          "lastSyncedAt": "2026-12-14T10:14:38.519Z"
+          "lastSyncedAt": "2026-12-17T02:31:34.873Z"
         }
       ]
     },
