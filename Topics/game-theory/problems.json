@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-12-17T02:29:41.215Z",
+  "updatedAt": "2026-12-17T02:30:04.565Z",
   "problems": [
     {
       "frontendId": "486",
@@ -163,7 +163,7 @@
           "filename": "1927-sum-game.java",
           "path": "1927-sum-game/1927-sum-game.java",
           "sha": "d0513e507e80e44ff5f50c7a53eb4da954622a2a",
-          "lastSyncedAt": "2026-12-14T10:13:08.426Z"
+          "lastSyncedAt": "2026-12-17T02:30:04.565Z"
         }
       ]
     },
