@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-14T11:54:25.038Z",
+  "updatedAt": "2026-12-17T02:18:46.726Z",
   "problems": [
     {
       "frontendId": "301",
@@ -23,7 +23,7 @@
           "filename": "0301-remove-invalid-parentheses.java",
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.java",
           "sha": "15f42cb6920aac4fa8c024703a2333eb55ed338c",
-          "lastSyncedAt": "2026-12-14T11:54:25.038Z"
+          "lastSyncedAt": "2026-12-17T02:18:46.726Z"
         }
       ]
     },
