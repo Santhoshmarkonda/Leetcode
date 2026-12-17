@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T02:55:00.379Z",
+  "updatedAt": "2026-12-17T02:55:17.382Z",
   "problems": [
     {
       "frontendId": "5",
@@ -203,7 +203,7 @@
           "filename": "0042-trapping-rain-water.java",
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
-          "lastSyncedAt": "2026-12-17T02:20:04.582Z"
+          "lastSyncedAt": "2026-12-17T02:55:17.382Z"
         }
       ]
     },
