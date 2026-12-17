@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:21:27.266Z",
+  "updatedAt": "2026-12-17T03:22:00.714Z",
   "problems": [
     {
       "frontendId": "1",
@@ -704,6 +704,26 @@
           "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.java",
           "sha": "62603767f6c61f91115c19192bb7b1977b936ff0",
           "lastSyncedAt": "2026-12-17T02:49:59.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0268-missing-number.java",
+          "path": "0268-missing-number/0268-missing-number.java",
+          "sha": "82b23f2be66f065c2fdc44a24c68ca0cdcea7445",
+          "lastSyncedAt": "2026-12-17T03:22:00.714Z"
         }
       ]
     },
