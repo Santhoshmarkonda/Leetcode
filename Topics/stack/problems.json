@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T02:18:39.907Z",
+  "updatedAt": "2026-12-17T02:19:08.046Z",
   "problems": [
     {
       "frontendId": "20",
@@ -303,7 +303,7 @@
           "filename": "0921-minimum-add-to-make-parentheses-valid.java",
           "path": "0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.java",
           "sha": "4637cd0a3263b2ec9d475bfb805de6db6041f090",
-          "lastSyncedAt": "2026-12-14T11:54:51.223Z"
+          "lastSyncedAt": "2026-12-17T02:19:08.046Z"
         }
       ]
     },
