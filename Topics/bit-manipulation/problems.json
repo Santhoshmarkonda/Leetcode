@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T03:20:32.970Z",
+  "updatedAt": "2026-12-17T03:21:03.422Z",
   "problems": [
     {
       "frontendId": "67",
@@ -104,6 +104,26 @@
           "path": "0338-counting-bits/0338-counting-bits.java",
           "sha": "020f247d2d0bb683ca500879325d53ce28ea2c7d",
           "lastSyncedAt": "2026-12-17T03:06:56.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0342-power-of-four.java",
+          "path": "0342-power-of-four/0342-power-of-four.java",
+          "sha": "e4eb1370c8a5105fc4773544329d25330ec31c10",
+          "lastSyncedAt": "2026-12-17T03:21:03.422Z"
         }
       ]
     },
