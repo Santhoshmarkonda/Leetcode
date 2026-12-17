@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T03:12:43.668Z",
+  "updatedAt": "2026-12-17T03:19:58.234Z",
   "problems": [
     {
       "frontendId": "67",
@@ -84,6 +84,26 @@
           "path": "0338-counting-bits/0338-counting-bits.java",
           "sha": "020f247d2d0bb683ca500879325d53ce28ea2c7d",
           "lastSyncedAt": "2026-12-17T03:06:56.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "461",
+      "title": "Hamming Distance",
+      "slug": "hamming-distance",
+      "problemName": "0461-hamming-distance",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/hamming-distance/",
+      "folderPath": "0461-hamming-distance/",
+      "readmePath": "0461-hamming-distance/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0461-hamming-distance.java",
+          "path": "0461-hamming-distance/0461-hamming-distance.java",
+          "sha": "3fd6634b8acb1f4792ac71fb6663fb9086ece3bc",
+          "lastSyncedAt": "2026-12-17T03:19:58.234Z"
         }
       ]
     },
