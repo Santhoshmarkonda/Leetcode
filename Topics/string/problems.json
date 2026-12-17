@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:24:24.033Z",
+  "updatedAt": "2026-12-17T02:24:56.329Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1183,7 +1183,7 @@
           "filename": "2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "sha": "55399bc6c9c13176d7df3f443cd9438ab45a5f7a",
-          "lastSyncedAt": "2026-12-14T11:20:02.166Z"
+          "lastSyncedAt": "2026-12-17T02:24:56.329Z"
         }
       ]
     },
