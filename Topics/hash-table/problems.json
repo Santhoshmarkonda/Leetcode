@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T03:20:04.220Z",
+  "updatedAt": "2026-12-17T03:20:40.389Z",
   "problems": [
     {
       "frontendId": "1",
@@ -504,6 +504,26 @@
           "path": "0567-permutation-in-string/0567-permutation-in-string.java",
           "sha": "77e2a027fc823cfe0aa930e4d4f832ed28af9295",
           "lastSyncedAt": "2026-12-17T03:09:58.737Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "575",
+      "title": "Distribute Candies",
+      "slug": "distribute-candies",
+      "problemName": "0575-distribute-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-candies/",
+      "folderPath": "0575-distribute-candies/",
+      "readmePath": "0575-distribute-candies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0575-distribute-candies.java",
+          "path": "0575-distribute-candies/0575-distribute-candies.java",
+          "sha": "aec550c7190f1304d2403e5173803e7fd64a58df",
+          "lastSyncedAt": "2026-12-17T03:20:40.389Z"
         }
       ]
     },
