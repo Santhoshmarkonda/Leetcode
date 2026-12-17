@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T02:40:57.688Z",
+  "updatedAt": "2026-12-17T02:41:11.507Z",
   "problems": [
     {
       "frontendId": "4",
@@ -223,7 +223,7 @@
           "filename": "0713-subarray-product-less-than-k.java",
           "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.java",
           "sha": "30c1cc61f4caeb4ef86b50e42b1f44b498d39975",
-          "lastSyncedAt": "2026-12-14T10:25:36.610Z"
+          "lastSyncedAt": "2026-12-17T02:41:11.507Z"
         }
       ]
     },
