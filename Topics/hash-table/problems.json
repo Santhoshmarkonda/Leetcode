@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T03:02:45.388Z",
+  "updatedAt": "2026-12-17T03:03:50.039Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0387-first-unique-character-in-a-string.js",
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.js",
           "sha": "39f19264ab45d61616f55383eaf01712168158ac",
-          "lastSyncedAt": "2026-12-17T02:31:05.395Z"
+          "lastSyncedAt": "2026-12-17T03:03:50.039Z"
         }
       ]
     },
