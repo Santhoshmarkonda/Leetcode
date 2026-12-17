@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T02:38:57.573Z",
+  "updatedAt": "2026-12-17T02:39:35.053Z",
   "problems": [
     {
       "frontendId": "5",
@@ -563,7 +563,7 @@
           "filename": "0567-permutation-in-string.java",
           "path": "0567-permutation-in-string/0567-permutation-in-string.java",
           "sha": "77e2a027fc823cfe0aa930e4d4f832ed28af9295",
-          "lastSyncedAt": "2026-12-14T10:23:41.396Z"
+          "lastSyncedAt": "2026-12-17T02:39:35.053Z"
         }
       ]
     },
