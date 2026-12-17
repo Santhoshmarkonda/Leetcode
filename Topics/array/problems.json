@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:13:21.053Z",
+  "updatedAt": "2026-12-17T02:13:47.919Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1703,7 +1703,7 @@
           "filename": "1991-find-the-middle-index-in-array.java",
           "path": "1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.java",
           "sha": "05c3ff45a935624efcc5fb170820e2c68ce19482",
-          "lastSyncedAt": "2026-12-14T11:49:43.710Z"
+          "lastSyncedAt": "2026-12-17T02:13:47.919Z"
         }
       ]
     },
