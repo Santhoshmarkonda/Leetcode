@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T02:41:42.237Z",
+  "updatedAt": "2026-12-17T02:42:39.680Z",
   "problems": [
     {
       "frontendId": "15",
@@ -603,7 +603,7 @@
           "filename": "3517-smallest-palindromic-rearrangement-i.java",
           "path": "3517-smallest-palindromic-rearrangement-i/3517-smallest-palindromic-rearrangement-i.java",
           "sha": "fa626e010b2c685b09a72a573cbf140558523777",
-          "lastSyncedAt": "2026-12-14T10:27:30.797Z"
+          "lastSyncedAt": "2026-12-17T02:42:39.680Z"
         }
       ]
     },
