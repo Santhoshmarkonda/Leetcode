@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T02:29:41.215Z",
+  "updatedAt": "2026-12-17T02:38:40.979Z",
   "problems": [
     {
       "frontendId": "238",
@@ -123,7 +123,7 @@
           "filename": "1140-stone-game-ii.java",
           "path": "1140-stone-game-ii/1140-stone-game-ii.java",
           "sha": "8167493b1c891281c71a05d1234634630640ea12",
-          "lastSyncedAt": "2026-12-14T10:22:36.280Z"
+          "lastSyncedAt": "2026-12-17T02:38:40.979Z"
         }
       ]
     },
