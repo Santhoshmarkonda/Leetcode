@@ -5,7 +5,7 @@
     "name": "Zero-Sum Game",
     "tagId": "122082"
   },
-  "updatedAt": "2026-12-17T02:38:40.979Z",
+  "updatedAt": "2026-12-17T02:40:39.259Z",
   "problems": [
     {
       "frontendId": "486",
@@ -83,7 +83,7 @@
           "filename": "1406-stone-game-iii.java",
           "path": "1406-stone-game-iii/1406-stone-game-iii.java",
           "sha": "1c42e9be44feff8ff83a95fac5489cbb6ee46cc1",
-          "lastSyncedAt": "2026-12-14T10:24:58.197Z"
+          "lastSyncedAt": "2026-12-17T02:40:39.259Z"
         }
       ]
     },
