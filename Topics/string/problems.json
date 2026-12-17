@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T02:58:52.168Z",
+  "updatedAt": "2026-12-17T02:58:56.522Z",
   "problems": [
     {
       "frontendId": "5",
@@ -23,7 +23,7 @@
           "filename": "0005-longest-palindromic-substring.java",
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "ed72f013a2d7bde01a70130b03c06fdeb626544f",
-          "lastSyncedAt": "2026-12-17T02:24:24.033Z"
+          "lastSyncedAt": "2026-12-17T02:58:56.522Z"
         }
       ]
     },
