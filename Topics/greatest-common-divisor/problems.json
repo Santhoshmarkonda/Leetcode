@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "greatest-common-divisor",
+    "name": "Greatest Common Divisor",
+    "tagId": "98781"
+  },
+  "updatedAt": "2026-12-17T03:16:57.269Z",
+  "problems": [
+    {
+      "frontendId": "3312",
+      "title": "Sorted GCD Pair Queries",
+      "slug": "sorted-gcd-pair-queries",
+      "problemName": "3312-sorted-gcd-pair-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sorted-gcd-pair-queries/",
+      "folderPath": "3312-sorted-gcd-pair-queries/",
+      "readmePath": "3312-sorted-gcd-pair-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3312-sorted-gcd-pair-queries.java",
+          "path": "3312-sorted-gcd-pair-queries/3312-sorted-gcd-pair-queries.java",
+          "sha": "29cfd9b414445ce80d20bb17e48079594705dfea",
+          "lastSyncedAt": "2026-12-17T03:16:57.269Z"
+        }
+      ]
+    }
+  ]
+}
