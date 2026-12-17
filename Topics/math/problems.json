@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T02:17:08.723Z",
+  "updatedAt": "2026-12-17T02:21:50.252Z",
   "problems": [
     {
       "frontendId": "2",
@@ -43,7 +43,7 @@
           "filename": "0007-reverse-integer.java",
           "path": "0007-reverse-integer/0007-reverse-integer.java",
           "sha": "46cb408bec23b7c0fa0da290626ae43e7fb9a7f1",
-          "lastSyncedAt": "2026-12-14T11:16:52.372Z"
+          "lastSyncedAt": "2026-12-17T02:21:50.252Z"
         }
       ]
     },
