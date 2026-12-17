@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T02:53:12.137Z",
+  "updatedAt": "2026-12-17T02:54:09.047Z",
   "problems": [
     {
       "frontendId": "15",
@@ -223,7 +223,7 @@
           "filename": "0881-boats-to-save-people.java",
           "path": "0881-boats-to-save-people/0881-boats-to-save-people.java",
           "sha": "59bb0eafdfc0c0bd25d8630f4bcc203ed6b74aca",
-          "lastSyncedAt": "2026-12-17T02:18:55.144Z"
+          "lastSyncedAt": "2026-12-17T02:54:09.047Z"
         }
       ]
     },
