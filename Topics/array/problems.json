@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T02:25:29.606Z",
+  "updatedAt": "2026-12-17T02:25:38.523Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2183,7 +2183,7 @@
           "filename": "3414-maximum-score-of-non-overlapping-intervals.java",
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.java",
           "sha": "bed2a010a9c0e5c0c4dc38b51aee6df9f699d267",
-          "lastSyncedAt": "2026-12-14T11:20:39.945Z"
+          "lastSyncedAt": "2026-12-17T02:25:38.523Z"
         }
       ]
     },
