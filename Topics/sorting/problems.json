@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T02:51:37.194Z",
+  "updatedAt": "2026-12-17T02:52:42.153Z",
   "problems": [
     {
       "frontendId": "15",
@@ -623,7 +623,7 @@
           "filename": "3727-maximum-alternating-sum-of-squares.java",
           "path": "3727-maximum-alternating-sum-of-squares/3727-maximum-alternating-sum-of-squares.java",
           "sha": "6412e80fc16d1abad0361e80ba9c4ecd884a8756",
-          "lastSyncedAt": "2026-12-17T02:17:16.118Z"
+          "lastSyncedAt": "2026-12-17T02:52:42.153Z"
         }
       ]
     },
