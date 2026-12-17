@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-17T03:12:59.349Z",
+  "updatedAt": "2026-12-17T03:18:52.005Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0486-predict-the-winner/0486-predict-the-winner.java",
           "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
           "lastSyncedAt": "2026-12-17T03:11:50.536Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "0509-fibonacci-number/",
+      "readmePath": "0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0509-fibonacci-number.java",
+          "path": "0509-fibonacci-number/0509-fibonacci-number.java",
+          "sha": "290f4fdf852c23da3cffeae5534ca8ccce3b1d15",
+          "lastSyncedAt": "2026-12-17T03:18:52.005Z"
         }
       ]
     },
