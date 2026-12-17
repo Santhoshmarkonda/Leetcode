@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T02:45:45.526Z",
+  "updatedAt": "2026-12-17T02:45:52.490Z",
   "problems": [
     {
       "frontendId": "15",
@@ -263,7 +263,7 @@
           "filename": "0912-sort-an-array.java",
           "path": "0912-sort-an-array/0912-sort-an-array.java",
           "sha": "1c5fe9ec7061773da7dc363c493e30eb97dadb12",
-          "lastSyncedAt": "2026-12-17T02:08:36.497Z"
+          "lastSyncedAt": "2026-12-17T02:45:52.490Z"
         }
       ]
     },
