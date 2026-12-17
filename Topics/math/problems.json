@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T02:30:41.117Z",
+  "updatedAt": "2026-12-17T02:31:19.753Z",
   "problems": [
     {
       "frontendId": "2",
@@ -883,7 +883,7 @@
           "filename": "3622-check-divisibility-by-digit-sum-and-product.java",
           "path": "3622-check-divisibility-by-digit-sum-and-product/3622-check-divisibility-by-digit-sum-and-product.java",
           "sha": "d4fee838a1ad985add083d3e533c9ab96762de5b",
-          "lastSyncedAt": "2026-12-14T10:14:20.319Z"
+          "lastSyncedAt": "2026-12-17T02:31:19.753Z"
         }
       ]
     },
