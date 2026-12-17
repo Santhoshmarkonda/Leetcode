@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T02:32:11.437Z",
+  "updatedAt": "2026-12-17T02:33:21.487Z",
   "problems": [
     {
       "frontendId": "1",
@@ -503,7 +503,7 @@
           "filename": "1386-cinema-seat-allocation.java",
           "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.java",
           "sha": "518549efbff52236618dba0582a84b96039dbd7b",
-          "lastSyncedAt": "2026-12-14T10:16:10.113Z"
+          "lastSyncedAt": "2026-12-17T02:33:21.487Z"
         }
       ]
     },
