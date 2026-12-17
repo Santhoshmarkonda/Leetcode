@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T03:10:28.390Z",
+  "updatedAt": "2026-12-17T03:10:35.189Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2403,7 +2403,7 @@
           "filename": "3731-find-missing-elements.java",
           "path": "3731-find-missing-elements/3731-find-missing-elements.java",
           "sha": "5a964744adc4cd9b4f831344d911b7a66e7867c4",
-          "lastSyncedAt": "2026-12-17T02:40:28.807Z"
+          "lastSyncedAt": "2026-12-17T03:10:35.189Z"
         }
       ]
     },
