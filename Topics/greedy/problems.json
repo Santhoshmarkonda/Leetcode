@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T02:59:19.600Z",
+  "updatedAt": "2026-12-17T03:01:57.803Z",
   "problems": [
     {
       "frontendId": "11",
@@ -263,7 +263,7 @@
           "filename": "2091-removing-minimum-and-maximum-from-array.java",
           "path": "2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.java",
           "sha": "4b05e65ac459657dc4ea9b51f03f1d2d9a57362c",
-          "lastSyncedAt": "2026-12-17T02:28:13.042Z"
+          "lastSyncedAt": "2026-12-17T03:01:57.803Z"
         }
       ]
     },
