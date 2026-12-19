@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T03:24:20.642Z",
+  "updatedAt": "2026-12-19T11:54:01.507Z",
   "problems": [
     {
       "frontendId": "67",
@@ -284,6 +284,26 @@
           "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.java",
           "sha": "518549efbff52236618dba0582a84b96039dbd7b",
           "lastSyncedAt": "2026-12-17T03:05:13.993Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1720",
+      "title": "Decode XORed Array",
+      "slug": "decode-xored-array",
+      "problemName": "1720-decode-xored-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-xored-array/",
+      "folderPath": "1720-decode-xored-array/",
+      "readmePath": "1720-decode-xored-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1720-decode-xored-array.java",
+          "path": "1720-decode-xored-array/1720-decode-xored-array.java",
+          "sha": "2a63c8709422cf4ecae4e196f08d633d3cdc20f6",
+          "lastSyncedAt": "2026-12-19T11:54:01.507Z"
         }
       ]
     },
