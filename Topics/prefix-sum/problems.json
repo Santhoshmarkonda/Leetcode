@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T03:22:22.070Z",
+  "updatedAt": "2026-12-19T11:54:14.691Z",
   "problems": [
     {
       "frontendId": "209",
@@ -184,6 +184,26 @@
           "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "e50b2191beaaacb11b30583aad78a4935f09c834",
           "lastSyncedAt": "2026-12-17T02:49:07.058Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1413",
+      "title": "Minimum Value to Get Positive Step by Step Sum",
+      "slug": "minimum-value-to-get-positive-step-by-step-sum",
+      "problemName": "1413-minimum-value-to-get-positive-step-by-step-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/",
+      "folderPath": "1413-minimum-value-to-get-positive-step-by-step-sum/",
+      "readmePath": "1413-minimum-value-to-get-positive-step-by-step-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1413-minimum-value-to-get-positive-step-by-step-sum.java",
+          "path": "1413-minimum-value-to-get-positive-step-by-step-sum/1413-minimum-value-to-get-positive-step-by-step-sum.java",
+          "sha": "e4ac342fc05d9747ee1b45d0ac203b9c3b5ad33a",
+          "lastSyncedAt": "2026-12-19T11:54:14.691Z"
         }
       ]
     },
