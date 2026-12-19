@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:45:36.088Z",
+  "updatedAt": "2026-12-19T11:54:01.507Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2064,6 +2064,26 @@
           "path": "1695-maximum-erasure-value/1695-maximum-erasure-value.java",
           "sha": "9a672ad2d9b6ce9736813abc26a069e0b59724f9",
           "lastSyncedAt": "2026-12-17T03:10:21.495Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1720",
+      "title": "Decode XORed Array",
+      "slug": "decode-xored-array",
+      "problemName": "1720-decode-xored-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-xored-array/",
+      "folderPath": "1720-decode-xored-array/",
+      "readmePath": "1720-decode-xored-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1720-decode-xored-array.java",
+          "path": "1720-decode-xored-array/1720-decode-xored-array.java",
+          "sha": "2a63c8709422cf4ecae4e196f08d633d3cdc20f6",
+          "lastSyncedAt": "2026-12-19T11:54:01.507Z"
         }
       ]
     },
