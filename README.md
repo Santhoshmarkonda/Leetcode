@@ -6,19 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 291 | 152 | 113 | 26 |
+| 295 | 155 | 114 | 26 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 54 days | 142 |
+| 1 days | 54 days | 145 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-08 | 1 |
-| 2026-11-09 | 2 |
-| 2026-11-10 | 1 |
 | 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
@@ -30,20 +27,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-18 | 1 |
+| 2026-12-19 | 2 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 152 | 52% |
-| String | 81 | 28% |
+| Array | 155 | 53% |
+| String | 82 | 28% |
 | Math | 65 | 22% |
-| Hash Table | 63 | 22% |
+| Hash Table | 63 | 21% |
 | Two Pointers | 61 | 21% |
 | Sorting | 41 | 14% |
 | Dynamic Programming | 37 | 13% |
 | Binary Search | 31 | 11% |
-| Stack | 28 | 10% |
+| Stack | 28 | 9% |
 | Sliding Window | 26 | 9% |
 
 ## Topics
@@ -52,12 +52,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 152 |
+| [Array](Topics/array/) | 155 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 31 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 19 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 20 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
@@ -90,7 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Linked List](Topics/linked-list/) | 14 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 65 |
-| [Matrix](Topics/matrix/) | 8 |
+| [Matrix](Topics/matrix/) | 9 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
@@ -100,7 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Number Theory](Topics/number-theory/) | 7 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 21 |
+| [Prefix Sum](Topics/prefix-sum/) | 22 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 3 |
@@ -110,12 +110,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Recursion](Topics/recursion/) | 13 |
 | [Segment Tree](Topics/segment-tree/) | 4 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 15 |
+| [Simulation](Topics/simulation/) | 16 |
 | [Sliding Window](Topics/sliding-window/) | 26 |
 | [Sorting](Topics/sorting/) | 41 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 28 |
-| [String](Topics/string/) | 81 |
+| [String](Topics/string/) | 82 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Tree](Topics/tree/) | 1 |
