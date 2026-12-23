@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-23T10:49:06.357Z",
+  "updatedAt": "2026-12-23T10:49:10.949Z",
   "problems": [
     {
       "frontendId": "5",
@@ -203,7 +203,7 @@
           "filename": "0031-next-permutation.java",
           "path": "0031-next-permutation/0031-next-permutation.java",
           "sha": "055e76e921b1e9cc4a35ae9f5eb7167993696a17",
-          "lastSyncedAt": "2026-12-19T11:55:37.441Z"
+          "lastSyncedAt": "2026-12-23T10:49:10.949Z"
         }
       ]
     },
