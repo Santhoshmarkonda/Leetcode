@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-19T11:58:11.380Z",
+  "updatedAt": "2026-12-23T10:48:10.567Z",
   "problems": [
     {
       "frontendId": "67",
@@ -303,7 +303,7 @@
           "filename": "1720-decode-xored-array.java",
           "path": "1720-decode-xored-array/1720-decode-xored-array.java",
           "sha": "2a63c8709422cf4ecae4e196f08d633d3cdc20f6",
-          "lastSyncedAt": "2026-12-19T11:54:01.507Z"
+          "lastSyncedAt": "2026-12-23T10:48:10.567Z"
         }
       ]
     },
