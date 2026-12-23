@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T10:48:10.567Z",
+  "updatedAt": "2026-12-23T10:48:15.776Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1803,7 +1803,7 @@
           "filename": "1413-minimum-value-to-get-positive-step-by-step-sum.java",
           "path": "1413-minimum-value-to-get-positive-step-by-step-sum/1413-minimum-value-to-get-positive-step-by-step-sum.java",
           "sha": "e4ac342fc05d9747ee1b45d0ac203b9c3b5ad33a",
-          "lastSyncedAt": "2026-12-19T11:54:14.691Z"
+          "lastSyncedAt": "2026-12-23T10:48:15.776Z"
         }
       ]
     },
