@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-23T10:49:25.160Z",
+  "updatedAt": "2026-12-24T03:33:06.483Z",
   "problems": [
     {
       "frontendId": "2",
@@ -84,6 +84,26 @@
           "path": "0013-roman-to-integer/0013-roman-to-integer.java",
           "sha": "4fb117ae0711ccf4e48438fd2f928d3e2f3e7de7",
           "lastSyncedAt": "2026-12-17T02:59:28.703Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "0048-rotate-image/",
+      "readmePath": "0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0048-rotate-image.java",
+          "path": "0048-rotate-image/0048-rotate-image.java",
+          "sha": "2bee9fb60f816bc32998728500dacfc71c836012",
+          "lastSyncedAt": "2026-12-24T03:33:06.483Z"
         }
       ]
     },
