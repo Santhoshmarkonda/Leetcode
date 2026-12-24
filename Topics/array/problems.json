@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T10:49:33.658Z",
+  "updatedAt": "2026-12-24T03:33:06.483Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "201939cdb8550488df254df9df77e28a405aa7e9",
           "lastSyncedAt": "2026-12-17T02:55:17.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "0048-rotate-image/",
+      "readmePath": "0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0048-rotate-image.java",
+          "path": "0048-rotate-image/0048-rotate-image.java",
+          "sha": "2bee9fb60f816bc32998728500dacfc71c836012",
+          "lastSyncedAt": "2026-12-24T03:33:06.483Z"
         }
       ]
     },
