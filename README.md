@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 295 | 155 | 114 | 26 |
+| 296 | 155 | 115 | 26 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 54 days | 145 |
+| 2 days | 54 days | 146 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-25 | 1 |
@@ -30,19 +29,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-18 | 1 |
 | 2026-12-19 | 2 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 155 | 53% |
+| Array | 156 | 53% |
 | String | 82 | 28% |
-| Math | 65 | 22% |
+| Math | 66 | 22% |
 | Hash Table | 63 | 21% |
 | Two Pointers | 61 | 21% |
 | Sorting | 41 | 14% |
 | Dynamic Programming | 37 | 13% |
-| Binary Search | 31 | 11% |
+| Binary Search | 31 | 10% |
 | Stack | 28 | 9% |
 | Sliding Window | 26 | 9% |
 
@@ -52,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 155 |
+| [Array](Topics/array/) | 156 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 31 |
@@ -89,8 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 65 |
-| [Matrix](Topics/matrix/) | 9 |
+| [Math](Topics/math/) | 66 |
+| [Matrix](Topics/matrix/) | 10 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
