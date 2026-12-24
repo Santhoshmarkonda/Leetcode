@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-23T10:49:17.709Z",
+  "updatedAt": "2026-12-24T03:33:06.483Z",
   "problems": [
     {
       "frontendId": "37",
@@ -24,6 +24,26 @@
           "path": "0037-sudoku-solver/0037-sudoku-solver.java",
           "sha": "93de9955d9a8fc935813f94e83b6ea2c1785dac2",
           "lastSyncedAt": "2026-12-17T02:48:51.015Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "0048-rotate-image/",
+      "readmePath": "0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0048-rotate-image.java",
+          "path": "0048-rotate-image/0048-rotate-image.java",
+          "sha": "2bee9fb60f816bc32998728500dacfc71c836012",
+          "lastSyncedAt": "2026-12-24T03:33:06.483Z"
         }
       ]
     },
