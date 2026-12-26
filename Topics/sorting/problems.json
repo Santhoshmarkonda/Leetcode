@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-23T10:49:33.658Z",
+  "updatedAt": "2026-12-26T06:04:07.690Z",
   "problems": [
     {
       "frontendId": "15",
@@ -764,6 +764,26 @@
           "path": "3517-smallest-palindromic-rearrangement-i/3517-smallest-palindromic-rearrangement-i.java",
           "sha": "fa626e010b2c685b09a72a573cbf140558523777",
           "lastSyncedAt": "2026-12-17T03:12:26.912Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "sha": "f3180b0733f7c6ed1ce382c6ed5f2e98be67755c",
+          "lastSyncedAt": "2026-12-26T06:04:07.690Z"
         }
       ]
     },
