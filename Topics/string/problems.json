@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T10:49:06.357Z",
+  "updatedAt": "2026-12-26T05:56:33.758Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1104,6 +1104,26 @@
           "path": "1927-sum-game/1927-sum-game.java",
           "sha": "d0513e507e80e44ff5f50c7a53eb4da954622a2a",
           "lastSyncedAt": "2026-12-17T03:03:12.509Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.java",
+          "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
+          "sha": "f4d06e86bec143720f8ad8676d34bc93b2536df8",
+          "lastSyncedAt": "2026-12-26T05:56:33.758Z"
         }
       ]
     },
