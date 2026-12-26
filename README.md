@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 297 | 155 | 116 | 26 |
+| 298 | 156 | 116 | 26 |
 
 ## Activity
 
@@ -29,17 +29,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-19 | 2 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
-| 2026-12-26 | 1 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 157 | 53% |
-| String | 82 | 28% |
+| Array | 158 | 53% |
+| String | 83 | 28% |
 | Math | 66 | 22% |
 | Hash Table | 63 | 21% |
-| Two Pointers | 61 | 21% |
+| Two Pointers | 62 | 21% |
 | Sorting | 41 | 14% |
 | Dynamic Programming | 37 | 12% |
 | Binary Search | 31 | 10% |
@@ -52,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 157 |
+| [Array](Topics/array/) | 158 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 31 |
@@ -115,12 +115,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sorting](Topics/sorting/) | 41 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 28 |
-| [String](Topics/string/) | 82 |
+| [String](Topics/string/) | 83 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Tree](Topics/tree/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 61 |
+| [Two Pointers](Topics/two-pointers/) | 62 |
 | [Union-Find](Topics/union-find/) | 2 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 7 |
