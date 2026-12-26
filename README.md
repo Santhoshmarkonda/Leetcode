@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 298 | 156 | 116 | 26 |
+| 299 | 157 | 116 | 26 |
 
 ## Activity
 
@@ -29,18 +29,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-19 | 2 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
-| 2026-12-26 | 2 |
+| 2026-12-26 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 158 | 53% |
-| String | 83 | 28% |
+| String | 84 | 28% |
 | Math | 66 | 22% |
-| Hash Table | 63 | 21% |
+| Hash Table | 64 | 21% |
 | Two Pointers | 62 | 21% |
-| Sorting | 41 | 14% |
+| Sorting | 42 | 14% |
 | Dynamic Programming | 37 | 12% |
 | Binary Search | 31 | 10% |
 | Stack | 28 | 9% |
@@ -66,7 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Combinatorics](Topics/combinatorics/) | 4 |
-| [Counting](Topics/counting/) | 15 |
+| [Counting](Topics/counting/) | 16 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 3 |
@@ -81,8 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Geometry](Topics/geometry/) | 2 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
-| [Greedy](Topics/greedy/) | 24 |
-| [Hash Table](Topics/hash-table/) | 63 |
+| [Greedy](Topics/greedy/) | 25 |
+| [Hash Table](Topics/hash-table/) | 64 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
@@ -112,10 +112,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 16 |
 | [Sliding Window](Topics/sliding-window/) | 26 |
-| [Sorting](Topics/sorting/) | 41 |
+| [Sorting](Topics/sorting/) | 42 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 28 |
-| [String](Topics/string/) | 83 |
+| [String](Topics/string/) | 84 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Tree](Topics/tree/) | 1 |
