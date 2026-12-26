@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 299 | 157 | 116 | 26 |
+| 300 | 157 | 117 | 26 |
 
 ## Activity
 
@@ -29,13 +29,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-19 | 2 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
-| 2026-12-26 | 3 |
+| 2026-12-26 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 158 | 53% |
+| Array | 159 | 53% |
 | String | 84 | 28% |
 | Math | 66 | 22% |
 | Hash Table | 64 | 21% |
@@ -52,8 +52,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 158 |
-| [Backtracking](Topics/backtracking/) | 5 |
+| [Array](Topics/array/) | 159 |
+| [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 31 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
