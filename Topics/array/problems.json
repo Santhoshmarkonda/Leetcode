@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:19:06.357Z",
+  "updatedAt": "2026-12-29T10:19:15.795Z",
   "problems": [
     {
       "frontendId": "1",
@@ -983,7 +983,7 @@
           "filename": "0347-top-k-frequent-elements.java",
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
           "sha": "d95255d6f338321cb2a9293763dff2d0ab2a01fe",
-          "lastSyncedAt": "2026-12-23T10:48:46.730Z"
+          "lastSyncedAt": "2026-12-29T10:19:15.795Z"
         }
       ]
     },
