@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-29T10:18:34.327Z",
+  "updatedAt": "2026-12-29T10:21:47.928Z",
   "problems": [
     {
       "frontendId": "67",
@@ -43,7 +43,7 @@
           "filename": "0136-single-number.java",
           "path": "0136-single-number/0136-single-number.java",
           "sha": "3080683c883c643a1e54434328fdac625761d0a9",
-          "lastSyncedAt": "2026-12-19T11:58:11.380Z"
+          "lastSyncedAt": "2026-12-29T10:21:47.928Z"
         }
       ]
     },
