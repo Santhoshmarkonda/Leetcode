@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-29T10:20:16.286Z",
+  "updatedAt": "2026-12-29T10:20:25.224Z",
   "problems": [
     {
       "frontendId": "20",
@@ -143,7 +143,7 @@
           "filename": "0225-implement-stack-using-queues.java",
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "effa28b510677386e0d96f63993d45f485602d93",
-          "lastSyncedAt": "2026-12-23T10:49:51.841Z"
+          "lastSyncedAt": "2026-12-29T10:20:25.224Z"
         }
       ]
     },
