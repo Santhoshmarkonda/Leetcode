@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 300 | 157 | 117 | 26 |
+| 301 | 157 | 118 | 26 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 54 days | 147 |
+| 1 days | 54 days | 148 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-19 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-12-01 | 1 |
@@ -30,21 +29,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-26 | 4 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 159 | 53% |
+| Array | 160 | 53% |
 | String | 84 | 28% |
 | Math | 66 | 22% |
 | Hash Table | 64 | 21% |
 | Two Pointers | 62 | 21% |
 | Sorting | 42 | 14% |
-| Dynamic Programming | 37 | 12% |
+| Dynamic Programming | 38 | 13% |
 | Binary Search | 31 | 10% |
 | Stack | 28 | 9% |
-| Sliding Window | 26 | 9% |
+| Greedy | 26 | 9% |
 
 ## Topics
 
@@ -52,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 159 |
+| [Array](Topics/array/) | 160 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 31 |
@@ -73,7 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 37 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 38 |
 | [Enumeration](Topics/enumeration/) | 10 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
@@ -81,7 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Geometry](Topics/geometry/) | 2 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
-| [Greedy](Topics/greedy/) | 25 |
+| [Greedy](Topics/greedy/) | 26 |
 | [Hash Table](Topics/hash-table/) | 64 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Interactive](Topics/interactive/) | 2 |
