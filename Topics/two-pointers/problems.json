@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-29T10:27:45.425Z",
+  "updatedAt": "2026-12-29T10:27:58.110Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1183,7 +1183,7 @@
           "filename": "3775-reverse-words-with-same-vowel-count.java",
           "path": "3775-reverse-words-with-same-vowel-count/3775-reverse-words-with-same-vowel-count.java",
           "sha": "0736270f8788a57909296fa6cdaf20ffc3b993da",
-          "lastSyncedAt": "2026-12-17T02:51:19.856Z"
+          "lastSyncedAt": "2026-12-29T10:27:58.110Z"
         }
       ]
     },
