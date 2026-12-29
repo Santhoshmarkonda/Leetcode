@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T10:09:42.386Z",
+  "updatedAt": "2026-12-29T10:17:23.014Z",
   "problems": [
     {
       "frontendId": "5",
@@ -123,7 +123,7 @@
           "filename": "0055-jump-game.java",
           "path": "0055-jump-game/0055-jump-game.java",
           "sha": "37eab025970aa528d10ae34ff309a185404df9c3",
-          "lastSyncedAt": "2026-12-29T10:09:42.386Z"
+          "lastSyncedAt": "2026-12-29T10:17:23.014Z"
         }
       ]
     },
