@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 301 | 157 | 118 | 26 |
+| 302 | 157 | 119 | 26 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 54 days | 148 |
+| 1 days | 54 days | 149 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-03 | 8 |
@@ -30,12 +29,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-24 | 1 |
 | 2026-12-26 | 4 |
 | 2026-12-29 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 160 | 53% |
+| Array | 161 | 53% |
 | String | 84 | 28% |
 | Math | 66 | 22% |
 | Hash Table | 64 | 21% |
@@ -43,7 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Sorting | 42 | 14% |
 | Dynamic Programming | 38 | 13% |
 | Binary Search | 31 | 10% |
-| Stack | 28 | 9% |
+| Stack | 29 | 10% |
 | Greedy | 26 | 9% |
 
 ## Topics
@@ -52,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 160 |
+| [Array](Topics/array/) | 161 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 31 |
@@ -94,7 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 3 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Nim Game](Topics/nim-game/) | 2 |
 | [Number Theory](Topics/number-theory/) | 7 |
@@ -114,7 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 26 |
 | [Sorting](Topics/sorting/) | 42 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
-| [Stack](Topics/stack/) | 28 |
+| [Stack](Topics/stack/) | 29 |
 | [String](Topics/string/) | 84 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
