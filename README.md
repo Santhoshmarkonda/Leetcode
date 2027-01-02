@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 302 | 157 | 119 | 26 |
+| 303 | 158 | 119 | 26 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 54 days | 149 |
+| 1 days | 54 days | 150 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-26 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-03 | 8 |
 | 2026-12-09 | 1 |
@@ -30,16 +29,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-26 | 4 |
 | 2026-12-29 | 1 |
 | 2026-12-31 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 161 | 53% |
-| String | 84 | 28% |
+| String | 85 | 28% |
 | Math | 66 | 22% |
-| Hash Table | 64 | 21% |
-| Two Pointers | 62 | 21% |
+| Hash Table | 65 | 21% |
+| Two Pointers | 62 | 20% |
 | Sorting | 42 | 14% |
 | Dynamic Programming | 38 | 13% |
 | Binary Search | 31 | 10% |
@@ -82,7 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 26 |
-| [Hash Table](Topics/hash-table/) | 64 |
+| [Hash Table](Topics/hash-table/) | 65 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
@@ -115,7 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sorting](Topics/sorting/) | 42 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 29 |
-| [String](Topics/string/) | 84 |
+| [String](Topics/string/) | 85 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Tree](Topics/tree/) | 1 |
