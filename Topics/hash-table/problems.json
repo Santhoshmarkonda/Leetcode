@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T11:33:01.080Z",
+  "updatedAt": "2027-01-02T06:03:48.259Z",
   "problems": [
     {
       "frontendId": "1",
@@ -844,6 +844,26 @@
           "path": "1695-maximum-erasure-value/1695-maximum-erasure-value.java",
           "sha": "9a672ad2d9b6ce9736813abc26a069e0b59724f9",
           "lastSyncedAt": "2026-12-17T03:10:21.495Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "problemName": "1796-second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+      "folderPath": "1796-second-largest-digit-in-a-string/",
+      "readmePath": "1796-second-largest-digit-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1796-second-largest-digit-in-a-string.java",
+          "path": "1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java",
+          "sha": "c329565f1e77ede1cbbf2f3b36b357a4914cb33d",
+          "lastSyncedAt": "2027-01-02T06:03:48.259Z"
         }
       ]
     },
